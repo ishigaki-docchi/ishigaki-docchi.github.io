@@ -7,15 +7,14 @@ out={}
 for k,l,cut in CATS:
   r=[x for x in rows if x[0]==k and x[4]>=cut]
   r.sort(key=lambda x:(-x[3],-x[4]))
-  out[k]=[{"n":x[1],"a":x[2],"id":x[5]} for x in r[:10]]
+  out[k]=[{"n":x[1],"a":x[2],"id":x[5]} for x in r]
 E=html.escape
 def q(s): 
   import urllib.parse; return urllib.parse.quote(s)
 tabs="".join(f'<button data-c="{k}" aria-pressed="{"true" if i==0 else "false"}">{E(l)}</button>' for i,(k,l,c) in enumerate(CATS))
 secs=""
-for i,(k,l,cut) in enumerate(CATS):
-  items="".join(f'<li><span class="rk{" top" if j<3 else ""}">{j+1}</span><span class="nm">{E(d["n"])}<small>{E(d["a"])}</small></span><a href="https://www.google.com/maps/search/?api=1&amp;query={q(d["n"]+" 石垣")}&amp;query_place_id={E(d["id"])}" target="_blank" rel="noopener">地図</a></li>' for j,d in enumerate(out[k]))
-  secs+=f'<section class="cat" id="{k}"{"" if i==0 else " hidden"}><h2>石垣島 {E(l)} ベスト{len(out[k])}</h2><p class="cut">対象：Googleマップの口コミ{cut}件以上の店</p><ol>{items}</ol></section>'
+data_js=json.dumps({k:out[k] for k,_,_ in CATS},ensure_ascii=False).replace("</","<\\/")
+cuts_js=json.dumps({k:[l,c] for k,l,c in CATS},ensure_ascii=False)
 page=f'''<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>石垣島グルメ ベスト10｜石垣島、どっち？</title>
 <meta name="description" content="石垣島のそば・レストラン・焼肉・居酒屋・イタリアン・町中華・定食・カフェのベスト10。Googleマップの評価をもとに毎週更新。">
@@ -39,17 +38,30 @@ li{{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center
 .rk{{font:900 26px "Zen Maru Gothic",sans-serif;text-align:center}}.rk.top{{color:var(--sun)}}
 .nm{{font-weight:700;font-size:17px;line-height:1.35;overflow-wrap:anywhere}}.nm small{{display:block;font-weight:400;font-size:13px;color:var(--sub)}}
 li a{{color:var(--sun);font-weight:700;font-size:14px;text-decoration:none;padding:8px}}
+.areas{{padding-top:0}}.areas button{{min-height:40px;font-size:14px}}.areas button[aria-pressed=true]{{background:var(--green);border-color:var(--green);color:var(--cream)}}
 footer{{margin:28px 0 40px;font-size:13px;color:var(--sub)}}footer p{{margin:6px 0}}footer a{{color:var(--sun)}}
 </style></head><body>
 <header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ<br>ベスト10</h1><div class="asof">{E(asof)}時点・毎週水曜更新</div></div></header>
-<main class="wrap"><nav role="group" aria-label="部門">{tabs}</nav>{secs}</main>
+<main class="wrap"><nav role="group" aria-label="部門" id="cats">{tabs}</nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p></section></main>
 <footer class="wrap">
 <p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」の店は「町中華・定食」、先頭が「レストラン」だけの店と、そば・和食の店は「そば・レストラン」）。</p>
 <p>出典：Googleマップ（{E(asof)}時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
 <p>※運営者と関係のある店舗がランキングに入っている場合があります（順位は全店同一ルールで算出）。</p>
 <p>Instagram：<a href="https://www.instagram.com/ishigaki_docchi/">@ishigaki_docchi</a></p>
 </footer>
-<script>{{const b=document.querySelectorAll("nav button");function show(k){{b.forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===k));document.querySelectorAll(".cat").forEach(s=>s.hidden=s.id!==k)}}b.forEach(x=>x.addEventListener("click",()=>{{show(x.dataset.c);history.replaceState(null,"","#"+x.dataset.c)}}));const h=location.hash.slice(1);if(document.getElementById(h))show(h)}}</script>
+<script>{{const D={data_js},C={cuts_js},A=["全域","市街地","白保","米原・川平","北部（伊原間・平久保）"];let cat="soba",area="全域";
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}}[c]));
+function render(){{const [l,c]=C[cat];const r=D[cat].filter(d=>area==="全域"||d.a===area).slice(0,10);
+document.querySelectorAll("#cats button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===cat));
+document.getElementById("areas").innerHTML=A.map(a=>`<button data-a="${{a}}" aria-pressed="${{a===area}}">${{a}}</button>`).join("");
+document.getElementById("h").textContent=`石垣島 ${{l}} ベスト${{r.length}}`+(area==="全域"?"":`（${{area}}）`);
+document.getElementById("cut").textContent=`対象：Googleマップの口コミ${{c}}件以上の店`;
+document.getElementById("list").innerHTML=r.map((d,j)=>`<li><span class="rk${{j<3?" top":""}}">${{j+1}}</span><span class="nm">${{esc(d.n)}}<small>${{esc(d.a)}}</small></span><a href="https://www.google.com/maps/search/?api=1&amp;query=${{encodeURIComponent(d.n+" 石垣")}}&amp;query_place_id=${{esc(d.id)}}" target="_blank" rel="noopener">地図</a></li>`).join("");
+document.getElementById("note").textContent=r.length?"":"このエリアに対象店はありません";
+try{{history.replaceState(null,"","#"+cat)}}catch(e){{}}}}
+document.getElementById("cats").addEventListener("click",e=>{{const b=e.target.closest("button");if(b){{cat=b.dataset.c;render()}}}});
+document.getElementById("areas").addEventListener("click",e=>{{const b=e.target.closest("button");if(b){{area=b.dataset.a;render()}}}});
+const h=location.hash.slice(1);if(C[h])cat=h;render()}}</script>
 </body></html>'''
 open("index.html","w").write(page)
 print({k:len(v) for k,v in out.items()})
