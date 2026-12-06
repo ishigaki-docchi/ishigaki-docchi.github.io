@@ -2,7 +2,7 @@
 # 公開ページには順位・店名・エリア・Googleマップへのリンクだけを載せる（★・口コミ件数・営業時間は載せない）
 import json,sys,html
 rows=json.load(open(sys.argv[1])); asof=sys.argv[2]
-CATS=[("soba","そば・レストラン",100),("yaki","焼肉・ステーキ",100),("izakaya","居酒屋",100),("yoshoku","イタリアン・ビストロ・フレンチ",50),("chuka","町中華",100),("cafe","カフェ",100)]
+CATS=[("soba","そば・レストラン",100),("yaki","焼肉・ステーキ",100),("izakaya","居酒屋",100),("yoshoku","イタリアン・ビストロ・フレンチ",50),("chuka","町中華・定食",100),("cafe","カフェ",100)]
 out={}
 for k,l,cut in CATS:
   r=[x for x in rows if x[0]==k and x[4]>=cut]
@@ -18,7 +18,7 @@ for i,(k,l,cut) in enumerate(CATS):
   secs+=f'<section class="cat" id="{k}"{"" if i==0 else " hidden"}><h2>石垣島 {E(l)} ベスト{len(out[k])}</h2><p class="cut">対象：Googleマップの口コミ{cut}件以上の店</p><ol>{items}</ol></section>'
 page=f'''<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>石垣島グルメ ベスト10｜石垣島、どっち？</title>
-<meta name="description" content="石垣島のそば・レストラン・焼肉・居酒屋・イタリアン・町中華・カフェのベスト10。Googleマップの評価をもとに毎週更新。">
+<meta name="description" content="石垣島のそば・レストラン・焼肉・居酒屋・イタリアン・町中華・定食・カフェのベスト10。Googleマップの評価をもとに毎週更新。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{{--bg:#f6f1e4;--card:#fffdf6;--ink:#18261f;--sub:#5b6a61;--green:#1f3b2d;--cream:#f3ead2;--sun:#f08a2c;--line:#e2d9c2}}
@@ -44,7 +44,7 @@ footer{{margin:28px 0 40px;font-size:13px;color:var(--sub)}}footer p{{margin:6px
 <header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ<br>ベスト10</h1><div class="asof">{E(asof)}時点・毎週水曜更新</div></div></header>
 <main class="wrap"><nav role="group" aria-label="部門">{tabs}</nav>{secs}</main>
 <footer class="wrap">
-<p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。1店は1部門のみ（Googleマップのジャンルの先頭で決める。先頭が「レストラン」だけの店と、そば・和食の店は「そば・レストラン」）。</p>
+<p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」の店は「町中華・定食」、先頭が「レストラン」だけの店と、そば・和食の店は「そば・レストラン」）。</p>
 <p>出典：Googleマップ（{E(asof)}時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
 <p>※運営者と関係のある店舗がランキングに入っている場合があります（順位は全店同一ルールで算出）。</p>
 <p>Instagram：<a href="https://www.instagram.com/ishigaki_docchi/">@ishigaki_docchi</a></p>
