@@ -3,14 +3,14 @@
 <meta name="description" content="石垣島のそば・焼肉・居酒屋・イタリアン・町中華・定食・カフェ、ビーチ、ホテル・民宿のベスト10。Googleマップの評価をもとに毎週更新。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f1e4;--card:#fffdf6;--ink:#18261f;--sub:#5b6a61;--green:#1f3b2d;--cream:#f3ead2;--sun:#f08a2c;--line:#e2d9c2}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1d17;--card:#172a21;--ink:#efe8d6;--sub:#a9b5ad;--line:#2a4236}}
+:root{--bg:#eef7f8;--card:#ffffff;--ink:#12303a;--sub:#4f6b73;--green:#0f6f86;--cream:#ffffff;--sun:#f08a2c;--line:#cfe5e9;--link:#0b5f73}
+@media (prefers-color-scheme:dark){:root{--bg:#0b2a33;--card:#103a46;--ink:#eaf6f8;--sub:#a9c6cc;--line:#1d4b57;--link:#ffd166}}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif}
 .wrap{max-width:720px;margin:0 auto;padding:0 16px}
 header{background:var(--green);color:var(--cream);padding:28px 0 24px;position:relative;overflow:hidden}
 header::after{content:"";position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;background:radial-gradient(#ffc36b,#f08a2c)}
 .brand{font-size:14px;opacity:.9;position:relative;z-index:1}
-h1{font:900 clamp(32px,9vw,46px)/1.1 "Zen Maru Gothic",sans-serif;margin:10px 0;position:relative;z-index:1}
+h1{word-break:keep-all;font:900 clamp(28px,8vw,46px)/1.1 "Zen Maru Gothic",sans-serif;margin:10px 0;position:relative;z-index:1}
 .asof{font-size:14px;opacity:.85;position:relative;z-index:1}
 nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0}
 nav button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 15px "Noto Sans JP",sans-serif;cursor:pointer}
@@ -20,13 +20,13 @@ ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 li{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .rk{font:900 26px "Zen Maru Gothic",sans-serif;text-align:center}.rk.top{color:var(--sun)}
 .nm{font-weight:700;font-size:17px;line-height:1.35;overflow-wrap:anywhere}.nm small{display:block;font-weight:400;font-size:13px;color:var(--sub)}
-li a{color:var(--sun);font-weight:700;font-size:14px;text-decoration:none;padding:8px}
+li a{color:var(--link);font-weight:700;font-size:14px;text-decoration:none;padding:8px}
 .areas{padding-top:0}.areas button{min-height:40px;font-size:14px}.areas button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--cream)}
-footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}footer a{color:var(--sun)}
+footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}footer a{color:var(--link)}
 .pick{margin:16px 0 0;padding:14px 16px;border:2px dashed var(--sun);border-radius:14px;background:var(--card)}.pick h3{margin:0 0 6px;font:900 18px "Zen Maru Gothic",sans-serif;color:var(--sun)}.pick li{border:0;padding:0;background:none}.pick p{margin:6px 0 0;font-size:12px;color:var(--sub)}
 .err{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 </style></head><body>
-<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ・ビーチ・宿<br>ベスト10</h1><div class="asof" id="asof">部門ごとに毎週更新</div></div></header>
+<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島<br>グルメ・ビーチ・宿<br>ベスト10</h1><div class="asof" id="asof">部門ごとに毎週更新</div></div></header>
 <main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button><button data-c="beach" aria-pressed="false">ビーチ</button><button data-c="hotel" aria-pressed="false">ホテル・リゾート</button><button data-c="yado" aria-pressed="false">民宿・小さな宿</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
 <footer class="wrap">
 <p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。</p>

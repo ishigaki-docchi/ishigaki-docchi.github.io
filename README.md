@@ -2,6 +2,9 @@
 
 公開サイト: https://ishigaki-docchi.github.io/
 
+## 週次更新
+毎週の手順は `tools/WEEKLY.md`。投稿一式（カルーセル画像・リール動画・キャプション）は `tools/make_post.py`、サイト更新は `tools/update_category.py`。順位のルールは `tools/ranking.py`、部門ごとの表記は `tools/categories.json`、投稿のデザイン（配色A：石垣ブルー）は `tools/post.html`。
+
 ## しくみ
 - `index.html` は表示だけを担当し、順位データは `data/<部門>.json` から読み込みます。
 - 部門: `soba`（そば）、`yaki`（焼肉・ステーキ）、`izakaya`（居酒屋）、`yoshoku`（イタリアン・ビストロ・フレンチ）、`chuka`（町中華・定食）、`cafe`（カフェ）、`beach`（ビーチ、口コミ50件以上）、`hotel`（ホテル・リゾート）、`yado`（民宿・小さな宿、口コミ50件以上）
