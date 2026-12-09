@@ -1,0 +1,240 @@
+{
+ "category": "taiken",
+ "label": "ものづくり体験",
+ "mode": "list",
+ "min_reviews": 20,
+ "types": [
+  "シーサー・陶芸",
+  "レジンアート",
+  "ガラス",
+  "アクセサリー",
+  "織物",
+  "香り・キャンドル",
+  "三線",
+  "いろいろ作れる"
+ ],
+ "asof": "2026-12-09",
+ "items": [
+  {
+   "order": 1,
+   "name": "石垣島レジンアートくくる屋",
+   "area": "市街地",
+   "place": "大川",
+   "types": [
+    "レジンアート"
+   ],
+   "place_id": "ChIJNXeUnI7fXzQRFNyvnOjunvg"
+  },
+  {
+   "order": 2,
+   "name": "石垣島レジンアートショップ SEALLY.",
+   "area": "市街地",
+   "place": "大川",
+   "types": [
+    "レジンアート"
+   ],
+   "place_id": "ChIJkak_JF4LYDQRBQkghL1mnxk"
+  },
+  {
+   "order": 3,
+   "name": "みんさー工芸館",
+   "area": "市街地",
+   "place": "登野城",
+   "types": [
+    "織物"
+   ],
+   "place_id": "ChIJmzywO6EKYDQR2PwbiiR7Wtk"
+  },
+  {
+   "order": 4,
+   "name": "石垣島レジンアート体験専門店 とぅもーる",
+   "area": "市街地",
+   "place": "石垣",
+   "types": [
+    "レジンアート"
+   ],
+   "place_id": "ChIJMWZmlZjhXzQRL2U3upneEXQ"
+  },
+  {
+   "order": 5,
+   "name": "手作り体験工房ゆんたく",
+   "area": "市街地",
+   "place": "登野城",
+   "types": [
+    "いろいろ作れる"
+   ],
+   "place_id": "ChIJPaAOZLAKYDQRiw4jEsnJT4s"
+  },
+  {
+   "order": 6,
+   "name": "ガラス工房PONTE 石垣島店",
+   "area": "市街地",
+   "place": "新川",
+   "types": [
+    "ガラス"
+   ],
+   "place_id": "ChIJC_ZDUJvfXzQRlO7fNAd0gxc"
+  },
+  {
+   "order": 7,
+   "name": "石垣焼窯元",
+   "area": "西部",
+   "place": "名蔵",
+   "types": [
+    "シーサー・陶芸"
+   ],
+   "place_id": "ChIJqYf7OT7eXzQRwnDwbDbLdEg"
+  },
+  {
+   "order": 8,
+   "name": "石垣島香水作りとjewelryの店〜MK LABO〜",
+   "area": "市街地",
+   "place": "新川",
+   "types": [
+    "アクセサリー",
+    "香り・キャンドル"
+   ],
+   "place_id": "ChIJF1CeZhvfXzQRZIEQFcSaGt0"
+  },
+  {
+   "order": 9,
+   "name": "やちむん館工房",
+   "area": "白保",
+   "place": "",
+   "types": [
+    "シーサー・陶芸"
+   ],
+   "place_id": "ChIJYxGxV9njXzQRnzFCVeoqnJs"
+  },
+  {
+   "order": 10,
+   "name": "体験工房 石垣島のガラス館",
+   "area": "市街地",
+   "place": "美崎町",
+   "types": [
+    "ガラス"
+   ],
+   "place_id": "ChIJPciLjK0KYDQRLqYkcai7ZJs"
+  },
+  {
+   "order": 11,
+   "name": "川平焼 凜火",
+   "area": "米原・川平",
+   "place": "川平",
+   "types": [
+    "シーサー・陶芸"
+   ],
+   "place_id": "ChIJa2czb1vnXzQR5mrC6Frv-Ok"
+  },
+  {
+   "order": 12,
+   "name": "手作り体験工房Three little birds",
+   "area": "市街地",
+   "place": "大川",
+   "types": [
+    "いろいろ作れる"
+   ],
+   "place_id": "ChIJMc9r2q0KYDQRyJ89mC2bsBA"
+  },
+  {
+   "order": 13,
+   "name": "かえる屋 -シーサー作り体験-",
+   "area": "市街地",
+   "place": "大川",
+   "types": [
+    "シーサー・陶芸"
+   ],
+   "place_id": "ChIJK9Nels0LYDQRpRiN9Uz-ahs"
+  },
+  {
+   "order": 14,
+   "name": "琉球まぶやーお土産と手作り体験工房",
+   "area": "市街地",
+   "place": "大川",
+   "types": [
+    "いろいろ作れる"
+   ],
+   "place_id": "ChIJJ-sclq0KYDQRUFEpQxBXK4Q"
+  },
+  {
+   "order": 15,
+   "name": "石垣島シーサー絵付け体験工房",
+   "area": "市街地",
+   "place": "新川",
+   "types": [
+    "シーサー・陶芸"
+   ],
+   "place_id": "ChIJQdjUx1LfXzQR8ckmyr4YjBs"
+  },
+  {
+   "order": 16,
+   "name": "石垣島三線体験教室",
+   "area": "市街地",
+   "place": "石垣",
+   "types": [
+    "三線"
+   ],
+   "place_id": "ChIJUdPRP_nfXzQRiZIsZGs2Elk"
+  },
+  {
+   "order": 17,
+   "name": "yooful ハーブバスソルト手作り体験工房",
+   "area": "市街地",
+   "place": "新川",
+   "types": [
+    "香り・キャンドル"
+   ],
+   "place_id": "ChIJsfinjD7fXzQRmA-k9Y0-r5s"
+  },
+  {
+   "order": 18,
+   "name": "RING⭐RING.",
+   "area": "米原・川平",
+   "place": "川平",
+   "types": [
+    "アクセサリー"
+   ],
+   "place_id": "ChIJ18vbSF_nXzQRYdDmhuBIizE"
+  },
+  {
+   "order": 19,
+   "name": "Shellfie ISHIGAKI",
+   "area": "市街地",
+   "place": "登野城",
+   "types": [
+    "レジンアート"
+   ],
+   "place_id": "ChIJ4WL75GkLYDQRkLNrtJyDHHA"
+  },
+  {
+   "order": 20,
+   "name": "手作り工房 KUMA",
+   "area": "市街地",
+   "place": "大川",
+   "types": [
+    "香り・キャンドル"
+   ],
+   "place_id": "ChIJL2s-9sx1YDQREFqms2re7jk"
+  },
+  {
+   "order": 21,
+   "name": "【れじこら工房】石垣島レジン",
+   "area": "市街地",
+   "place": "平得",
+   "types": [
+    "レジンアート"
+   ],
+   "place_id": "ChIJ8Rw-ZdoLYDQRsYStpeWrG14"
+  },
+  {
+   "order": 22,
+   "name": "ishigaki atelier_ma-ru.",
+   "area": "市街地",
+   "place": "石垣",
+   "types": [
+    "シーサー・陶芸"
+   ],
+   "place_id": "ChIJHxR7560KYDQRb61jQAHfxmc"
+  }
+ ]
+}
