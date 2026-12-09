@@ -1,0 +1,63 @@
+{
+ "category": "yaki",
+ "label": "焼肉・ステーキ",
+ "min_reviews": 100,
+ "asof": "2026-12-06",
+ "items": [
+  {
+   "name": "YAKINIKU USHIGAKI",
+   "area": "市街地",
+   "place_id": "ChIJReHChaMLYDQRkIemy4cex0E"
+  },
+  {
+   "name": "St.Elmo",
+   "area": "市街地",
+   "place_id": "ChIJDepbVoHfXzQR-dZVfMSuW78"
+  },
+  {
+   "name": "Jumbo Steak Rodeo Boy Ishigaki",
+   "area": "市街地",
+   "place_id": "ChIJc6bmfq0KYDQRcJrO-eZ0zh0"
+  },
+  {
+   "name": "もみだれ焼肉 獅子楼石垣島店",
+   "area": "市街地",
+   "place_id": "ChIJAR1ZgQMLYDQR8GuuUx5_Adk"
+  },
+  {
+   "name": "石垣牛MARU",
+   "area": "市街地",
+   "place_id": "ChIJm2465rEKYDQRoaCWltu2cPw"
+  },
+  {
+   "name": "焼肉 おおつか 本店",
+   "area": "市街地",
+   "place_id": "ChIJo511f0wLYDQRzMoXL7UW5CQ"
+  },
+  {
+   "name": "Kabira Tei",
+   "area": "市街地",
+   "place_id": "ChIJb6hfHf3dXzQRdIWlAXH5-VY"
+  },
+  {
+   "name": "石垣牛焼肉専門店まる本店",
+   "area": "市街地",
+   "place_id": "ChIJu8muwz4LYDQRnIrX8G1zPKs"
+  },
+  {
+   "name": "MEAT BAR BUTCHER Trico",
+   "area": "市街地",
+   "place_id": "ChIJ5Rz3t1QLYDQRKhgipFLXAEQ"
+  },
+  {
+   "name": "Sumibi-yakiniku Yamamoto",
+   "area": "市街地",
+   "place_id": "ChIJc9G3QlJ1YDQR_VvYv5AIn60"
+  },
+  {
+   "name": "88 Ishigakijimamise Steak House",
+   "area": "市街地",
+   "place_id": "ChIJl4trdER1YDQRSzomgrzI2vE"
+  }
+ ]
+}

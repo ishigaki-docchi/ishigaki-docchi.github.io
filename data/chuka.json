@@ -1,0 +1,83 @@
+{
+ "category": "chuka",
+ "label": "町中華・定食",
+ "min_reviews": 100,
+ "asof": "2026-12-06",
+ "items": [
+  {
+   "name": "喫茶ダイヤ",
+   "area": "北部（伊原間・平久保）",
+   "place_id": "ChIJ74C--r_vXzQRuQpL7r4dnBQ"
+  },
+  {
+   "name": "明石食堂",
+   "area": "北部（伊原間・平久保）",
+   "place_id": "ChIJl6gni0LuXzQRh8z0C9_pMZ0"
+  },
+  {
+   "name": "キミ食堂",
+   "area": "市街地",
+   "place_id": "ChIJ51_XeqYKYDQRM8oWGoH9n8o"
+  },
+  {
+   "name": "三川食堂",
+   "area": "市街地",
+   "place_id": "ChIJ4e2hOPLhXzQRhxNX1kASNok"
+  },
+  {
+   "name": "大山さんちの中華そば",
+   "area": "市街地",
+   "place_id": "ChIJj0cPCbd1YDQRDSUJqm_Pn00"
+  },
+  {
+   "name": "あらかわ食堂",
+   "area": "市街地",
+   "place_id": "ChIJh8y6RlZ1YDQRil83IP9oa7E"
+  },
+  {
+   "name": "かぶさ食堂",
+   "area": "市街地",
+   "place_id": "ChIJbX8JF6UKYDQRb0V_oqPtW64"
+  },
+  {
+   "name": "お食事処ソムリエ 離島ターミナル店",
+   "area": "市街地",
+   "place_id": "ChIJURS187IKYDQRSUDH76dQK6I"
+  },
+  {
+   "name": "知花食堂",
+   "area": "米原・川平",
+   "place_id": "ChIJ-9zCBa0KYDQR9_U29woLhbo"
+  },
+  {
+   "name": "公園茶屋",
+   "area": "米原・川平",
+   "place_id": "ChIJl8g1843dXzQRbdXAZ82FgDs"
+  },
+  {
+   "name": "中国飯店 大富",
+   "area": "市街地",
+   "place_id": "ChIJwRQBlboKYDQRsoO9iJ8P7tM"
+  },
+  {
+   "name": "Kosan-no-mise",
+   "area": "市街地",
+   "place_id": "ChIJd22dWa4KYDQRzn1bik4M3Vo"
+  },
+  {
+   "name": "太門（たいもん）",
+   "area": "市街地",
+   "place_id": "ChIJT08km60KYDQRQxhp_10zfYI"
+  },
+  {
+   "name": "なかよし食堂",
+   "area": "市街地",
+   "place_id": "ChIJJdkFoVR1YDQR6gnNEFhx5Ug"
+  },
+  {
+   "name": "かーら家食堂",
+   "area": "北部（伊原間・平久保）",
+   "place_id": "ChIJk_nmJVfuXzQRohsiN7jxlTI"
+  }
+ ]
+}

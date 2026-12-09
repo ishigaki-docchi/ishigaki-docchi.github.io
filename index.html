@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>石垣島グルメ ベスト10｜石垣島、どっち？</title>
-<meta name="description" content="石垣島のそば・レストラン・焼肉・居酒屋・イタリアン・町中華・定食・カフェのベスト10。Googleマップの評価をもとに毎週更新。">
+<meta name="description" content="石垣島のそば・焼肉・居酒屋・イタリアン・町中華・定食・カフェのベスト10。Googleマップの評価をもとに毎週更新。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f1e4;--card:#fffdf6;--ink:#18261f;--sub:#5b6a61;--green:#1f3b2d;--cream:#f3ead2;--sun:#f08a2c;--line:#e2d9c2}
@@ -23,26 +23,48 @@ li{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;
 li a{color:var(--sun);font-weight:700;font-size:14px;text-decoration:none;padding:8px}
 .areas{padding-top:0}.areas button{min-height:40px;font-size:14px}.areas button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--cream)}
 footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}footer a{color:var(--sun)}
+.err{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 </style></head><body>
-<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ<br>ベスト10</h1><div class="asof">2026年12月6日時点・毎週水曜更新</div></div></header>
-<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば・レストラン</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p></section></main>
+<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ<br>ベスト10</h1><div class="asof" id="asof">毎週水曜更新</div></div></header>
+<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p></section></main>
 <footer class="wrap">
-<p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」の店は「町中華・定食」、先頭が「レストラン」だけの店と、そば・和食の店は「そば・レストラン」）。</p>
-<p>出典：Googleマップ（2026年12月6日時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
+<p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。</p>
+<p>そば部門の対象：八重山そば・ソーキそば・牛そばなどを出していることが確認できた、そば店・食堂・定食屋・郷土料理店・レストラン。居酒屋・焼肉・ステーキ・グリル・カフェ・ラーメン（中華そば・まぜそば）と閉業した店は除く。</p>
+<p>その他の部門：1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」の店は「町中華・定食」）。</p>
+<p>出典：Googleマップ（<span id="src"></span>時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
 <p>※運営者と関係のある店舗がランキングに入っている場合があります（順位は全店同一ルールで算出）。</p>
 <p>Instagram：<a href="https://www.instagram.com/ishigaki_docchi/">@ishigaki_docchi</a></p>
 </footer>
-<script>{const D={"soba": [{"n": "Restaurant Brasinha Ishigakijima", "a": "市街地", "id": "ChIJifJyJLYLYDQRjSyciS1ZBnk"}, {"n": "やまむらし", "a": "白保", "id": "ChIJMWkRfqLhXzQRA0JOe3MUwPw"}, {"n": "WAAP TABLE", "a": "北部（伊原間・平久保）", "id": "ChIJFR0DwqTtXzQRBjG1_1skW3Q"}, {"n": "ダイニング英（はなぶさ）", "a": "白保", "id": "ChIJQ9gY4YThXzQRBmqggfhtteI"}, {"n": "そば処 皐", "a": "市街地", "id": "ChIJ73PV6iULYDQRAn1oLXc5iw8"}, {"n": "八重山そば酒場 東風平", "a": "市街地", "id": "ChIJC3sRH38LYDQR-sAYE0x02tk"}, {"n": "あらだ家", "a": "市街地", "id": "ChIJq4Nl7mULYDQRpETkKMv_HF4"}, {"n": "八重山そば処 来夏世", "a": "市街地", "id": "ChIJ94MFgqkKYDQRWoiL5AsVoTI"}, {"n": "平良商店", "a": "市街地", "id": "ChIJVWQBZ7AKYDQRy2MW5ZDOIns"}, {"n": "Natural Garden Cafe PUFFPUFF", "a": "市街地", "id": "ChIJwYt9nr0KYDQRhVEumI8wJYA"}, {"n": "八重山そば製麺所×石垣島麺処", "a": "市街地", "id": "ChIJK1CADDwLYDQRTXeOX8RwR_c"}, {"n": "パーラーあんぶれら", "a": "市街地", "id": "ChIJ2zYCOqAKYDQR_6N9UmL41rw"}, {"n": "ALOALO CAFE", "a": "米原・川平", "id": "ChIJk5SdjffnXzQRQar1xJc1YSs"}, {"n": "まつむとぅ家", "a": "市街地", "id": "ChIJ3xgDdaUKYDQRzudRRqaTBLA"}, {"n": "そば家 なかもと", "a": "米原・川平", "id": "ChIJYYakAl_dXzQRbISicyfw8kk"}, {"n": "ＣＯＲＮＥＲ’Ｓ・ＧＲＩＬＬ", "a": "市街地", "id": "ChIJ-zhSvK0KYDQRTs6UxVQAub4"}, {"n": "そば処 まーさん道", "a": "市街地", "id": "ChIJLfDWia0KYDQRdiEQTZXDMAs"}, {"n": "一休食堂", "a": "市街地", "id": "ChIJa82iFgngXzQRrzU1d8xvL9A"}, {"n": "Carib Cafe", "a": "米原・川平", "id": "ChIJvZaTRELnXzQRYUhccoFrWw4"}, {"n": "島そば一番地", "a": "市街地", "id": "ChIJw9Corq0KYDQRqBP99YnaA60"}, {"n": "八重山嘉とそば", "a": "米原・川平", "id": "ChIJO300AEHnXzQRpnycHYhbss0"}, {"n": "ひらのや", "a": "市街地", "id": "ChIJeXH0oK0KYDQRYUDCp8xKSBU"}, {"n": "八重山そば処 夢乃屋", "a": "市街地", "id": "ChIJB3ZWRa8LYDQR_528DYh3mBA"}, {"n": "喫茶ゴードン", "a": "市街地", "id": "ChIJQ6aWkK0KYDQRPjJPVSoQ9f4"}], "yaki": [{"n": "YAKINIKU USHIGAKI", "a": "市街地", "id": "ChIJReHChaMLYDQRkIemy4cex0E"}, {"n": "St.Elmo", "a": "市街地", "id": "ChIJDepbVoHfXzQR-dZVfMSuW78"}, {"n": "Jumbo Steak Rodeo Boy Ishigaki", "a": "市街地", "id": "ChIJc6bmfq0KYDQRcJrO-eZ0zh0"}, {"n": "もみだれ焼肉 獅子楼石垣島店", "a": "市街地", "id": "ChIJAR1ZgQMLYDQR8GuuUx5_Adk"}, {"n": "石垣牛MARU", "a": "市街地", "id": "ChIJm2465rEKYDQRoaCWltu2cPw"}, {"n": "焼肉 おおつか 本店", "a": "市街地", "id": "ChIJo511f0wLYDQRzMoXL7UW5CQ"}, {"n": "Kabira Tei", "a": "市街地", "id": "ChIJb6hfHf3dXzQRdIWlAXH5-VY"}, {"n": "石垣牛焼肉専門店まる本店", "a": "市街地", "id": "ChIJu8muwz4LYDQRnIrX8G1zPKs"}, {"n": "MEAT BAR BUTCHER Trico", "a": "市街地", "id": "ChIJ5Rz3t1QLYDQRKhgipFLXAEQ"}, {"n": "Sumibi-yakiniku Yamamoto", "a": "市街地", "id": "ChIJc9G3QlJ1YDQR_VvYv5AIn60"}, {"n": "88 Ishigakijimamise Steak House", "a": "市街地", "id": "ChIJl4trdER1YDQRSzomgrzI2vE"}], "izakaya": [{"n": "つる商店", "a": "市街地", "id": "ChIJv76MMW0LYDQR1TS7_ApjSK0"}, {"n": "Ishigaki Tuna", "a": "市街地", "id": "ChIJeTX1Q5gLYDQRv7HvYXwycUE"}, {"n": "島唄三線ライブ×島豚しゃぶしゃぶ あぐー家", "a": "市街地", "id": "ChIJaTTKYdsLYDQRoxdpSIlXGOY"}, {"n": "島酒場 DON DON", "a": "市街地", "id": "ChIJv8KlzsMLYDQRJWlm6KzC2QY"}, {"n": "石垣島居酒屋ゆたしく", "a": "市街地", "id": "ChIJf-r-RHsLYDQRNcsNU46q-rQ"}, {"n": "島の居酒屋 石垣ブルー", "a": "市街地", "id": "ChIJweXwwa0KYDQR0sp0O8ngnME"}, {"n": "Hitoshi Main Branch", "a": "市街地", "id": "ChIJlVOIV1N1YDQR_QTqj3TEv70"}, {"n": "あじまー商店", "a": "市街地", "id": "ChIJqeh-nm0LYDQR7Gr9P3rizTM"}, {"n": "島料理 とんでみーな", "a": "市街地", "id": "ChIJaR0lgf8LYDQRfp5Jm_gDSrk"}, {"n": "石垣島 ぎょうざ家心心", "a": "市街地", "id": "ChIJ818y5akKYDQRejgcdofFSfo"}, {"n": "Usagiya", "a": "市街地", "id": "ChIJYxgVrK0KYDQRp-S7g2m8jg4"}, {"n": "adan-tei", "a": "市街地", "id": "ChIJbebKS6gKYDQRcUgqc1sBxPU"}, {"n": "石垣のごちそう てぃんがーら大川店", "a": "市街地", "id": "ChIJ8ZY_YuYLYDQRxFINR8GDvos"}, {"n": "沖縄居酒家 石垣島", "a": "市街地", "id": "ChIJJUg0heoLYDQRm_Go0ATu45I"}, {"n": "海人居酒屋 源 総本店", "a": "市街地", "id": "ChIJCQ34NawKYDQRtBLHfwP96ic"}], "yoshoku": [{"n": "Kitchen Hono Buono", "a": "市街地", "id": "ChIJQWr0NHR1YDQRdh3IEOsqEgM"}, {"n": "洋食やよしだ", "a": "市街地", "id": "ChIJNSRPSQDhXzQRisrCKhvrimg"}, {"n": "Bistro DRAPEAU", "a": "市街地", "id": "ChIJK5WFxezhXzQRY0dKTPx5ymE"}, {"n": "taverna pane salato", "a": "市街地", "id": "ChIJt0zJ38kLYDQRKwmLFcSLPZA"}, {"n": "Pizzeria il Trecorde", "a": "市街地", "id": "ChIJV7jCTawKYDQRylo33TBA33k"}, {"n": "PIZZA DA TUTTI", "a": "白保", "id": "ChIJ2wjWUckLYDQR1-_62rhCegg"}, {"n": "ItaliCo", "a": "米原・川平", "id": "ChIJheh4G37eXzQR8BAXpr2fYzw"}, {"n": "BATIDA", "a": "市街地", "id": "ChIJoX2XAq0LYDQRGnlLHUnNIAA"}, {"n": "rokusyo.", "a": "市街地", "id": "ChIJ_6uHff4LYDQRTurv8Ztv0Fs"}, {"n": "島イタリアン クオーレ", "a": "市街地", "id": "ChIJlR7uZNgLYDQRvGVKn_7KRrg"}], "chuka": [{"n": "喫茶ダイヤ", "a": "北部（伊原間・平久保）", "id": "ChIJ74C--r_vXzQRuQpL7r4dnBQ"}, {"n": "明石食堂", "a": "北部（伊原間・平久保）", "id": "ChIJl6gni0LuXzQRh8z0C9_pMZ0"}, {"n": "キミ食堂", "a": "市街地", "id": "ChIJ51_XeqYKYDQRM8oWGoH9n8o"}, {"n": "三川食堂", "a": "市街地", "id": "ChIJ4e2hOPLhXzQRhxNX1kASNok"}, {"n": "大山さんちの中華そば", "a": "市街地", "id": "ChIJj0cPCbd1YDQRDSUJqm_Pn00"}, {"n": "あらかわ食堂", "a": "市街地", "id": "ChIJh8y6RlZ1YDQRil83IP9oa7E"}, {"n": "かぶさ食堂", "a": "市街地", "id": "ChIJbX8JF6UKYDQRb0V_oqPtW64"}, {"n": "お食事処ソムリエ 離島ターミナル店", "a": "市街地", "id": "ChIJURS187IKYDQRSUDH76dQK6I"}, {"n": "知花食堂", "a": "米原・川平", "id": "ChIJ-9zCBa0KYDQR9_U29woLhbo"}, {"n": "公園茶屋", "a": "米原・川平", "id": "ChIJl8g1843dXzQRbdXAZ82FgDs"}, {"n": "中国飯店 大富", "a": "市街地", "id": "ChIJwRQBlboKYDQRsoO9iJ8P7tM"}, {"n": "Kosan-no-mise", "a": "市街地", "id": "ChIJd22dWa4KYDQRzn1bik4M3Vo"}, {"n": "太門（たいもん）", "a": "市街地", "id": "ChIJT08km60KYDQRQxhp_10zfYI"}, {"n": "なかよし食堂", "a": "市街地", "id": "ChIJJdkFoVR1YDQR6gnNEFhx5Ug"}, {"n": "かーら家食堂", "a": "北部（伊原間・平久保）", "id": "ChIJk_nmJVfuXzQRohsiN7jxlTI"}], "cafe": [{"n": "Cafe Lakshmi", "a": "市街地", "id": "ChIJcfiv6qsLYDQRMI8C-FPcveA"}, {"n": "STANDUCT", "a": "市街地", "id": "ChIJwS9qO0ELYDQR3cbkToeyc5w"}, {"n": "しらほいえカフェ", "a": "白保", "id": "ChIJo7xjRyfiXzQRy5EaaZ8U72w"}, {"n": "KLATCH COFFEE", "a": "市街地", "id": "ChIJvbOfMAkLYDQRCekhOBuqpIo"}, {"n": "NUTSTOWN COFFEE ROASTERS（ナッツタウン コーヒー）", "a": "市街地", "id": "ChIJIUuq3djhXzQRipFQH62mHJ8"}, {"n": "FUSHI COFFEE ROASTERS", "a": "市街地", "id": "ChIJQSFnd2ALYDQRTMimVfYp0I4"}, {"n": "Hinata cafe Ishigaki", "a": "市街地", "id": "ChIJvxJD6IwLYDQRlcJfkJKcFow"}, {"n": "Ishigaki Market", "a": "北部（伊原間・平久保）", "id": "ChIJqRvKq9LvXzQRa48qFSQVgqE"}, {"n": "Umibozu", "a": "市街地", "id": "ChIJWVxkhK0KYDQReuuLxAksDuo"}, {"n": "BananaCafe", "a": "市街地", "id": "ChIJ53XRvq0KYDQRTDwr60pronE"}]},C={"soba": ["そば・レストラン", 100], "yaki": ["焼肉・ステーキ", 100], "izakaya": ["居酒屋", 100], "yoshoku": ["イタリアン・ビストロ・フレンチ", 50], "chuka": ["町中華・定食", 100], "cafe": ["カフェ", 100]},A=["全域","市街地","白保","米原・川平","北部（伊原間・平久保）"];let cat="soba",area="全域";
+<script>{
+// 順位データは data/<部門>.json にある。毎週の更新はそのファイルだけを書き換える。
+const CATS=["soba","yaki","izakaya","yoshoku","chuka","cafe"],AREA_ORDER=["市街地","白保","宮良","米原・川平","北部","北部（伊原間・平久保）"];
+const D={};let cat="soba",area="全域";
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function render(){const [l,c]=C[cat];const r=D[cat].filter(d=>area==="全域"||d.a===area).slice(0,10);
-document.querySelectorAll("#cats button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===cat));
-document.getElementById("areas").innerHTML=A.map(a=>`<button data-a="${a}" aria-pressed="${a===area}">${a}</button>`).join("");
-document.getElementById("h").textContent=`石垣島 ${l} ベスト${r.length}`+(area==="全域"?"":`（${area}）`);
-document.getElementById("cut").textContent=`対象：Googleマップの口コミ${c}件以上の店`;
-document.getElementById("list").innerHTML=r.map((d,j)=>`<li><span class="rk${j<3?" top":""}">${j+1}</span><span class="nm">${esc(d.n)}<small>${esc(d.a)}</small></span><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(d.n+" 石垣")}&amp;query_place_id=${esc(d.id)}" target="_blank" rel="noopener">地図</a></li>`).join("");
-document.getElementById("note").textContent=r.length?"":"このエリアに対象店はありません";
-try{history.replaceState(null,"","#"+cat)}catch(e){}}
-document.getElementById("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;render()}});
+const jp=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||"");return m?`${+m[1]}年${+m[2]}月${+m[3]}日`:""};
+const md=d=>{const m=/^\d{4}-(\d{2})-(\d{2})$/.exec(d||"");return m?`${+m[1]}月${+m[2]}日`:""};
+function asofLine(){const s=D.soba&&D.soba.asof,o=CATS.filter(k=>k!=="soba"&&D[k]).map(k=>D[k].asof);
+ const ou=[...new Set(o)];let t=s?`そば ${md(s)}時点`:"";
+ if(ou.length===1)t+=(t?"／":"")+`その他 ${md(ou[0])}時点`;
+ else CATS.filter(k=>k!=="soba"&&D[k]).forEach(k=>{t+=(t?"／":"")+`${D[k].label} ${md(D[k].asof)}時点`});
+ return t+"・毎週水曜更新"}
+function render(){const d=D[cat];
+ document.querySelectorAll("#cats button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===cat));
+ if(!d){document.getElementById("h").textContent="";document.getElementById("list").innerHTML='<li class="err">データを読み込めませんでした。時間をおいて再読み込みしてください。</li>';return}
+ const groups=[...new Set(d.items.map(x=>x.area))].sort((a,b)=>(AREA_ORDER.indexOf(a)+99)%99-(AREA_ORDER.indexOf(b)+99)%99);
+ if(area!=="全域"&&!groups.includes(area))area="全域";
+ const A=["全域",...groups];
+ const r=d.items.filter(x=>area==="全域"||x.area===area).slice(0,10);
+ document.getElementById("areas").innerHTML=A.map(a=>`<button data-a="${esc(a)}" aria-pressed="${a===area}">${esc(a)}</button>`).join("");
+ document.getElementById("h").textContent=`石垣島 ${d.label} ベスト${r.length}`+(area==="全域"?"":`（${area}）`);
+ document.getElementById("cut").textContent=`対象：Googleマップの口コミ${d.min_reviews}件以上の店｜${jp(d.asof)}時点`;
+ document.getElementById("src").textContent=jp(d.asof);
+ document.getElementById("list").innerHTML=r.map((x,j)=>{const pid=x.place_id?`&amp;query_place_id=${esc(x.place_id)}`:"";const where=x.place?`${x.area}：${x.place}`:x.area;
+  return `<li><span class="rk${j<3?" top":""}">${j+1}</span><span class="nm">${esc(x.name)}<small>${esc(where)}</small></span><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(x.name+" 石垣")}${pid}" target="_blank" rel="noopener">地図</a></li>`}).join("");
+ document.getElementById("note").textContent=r.length?"":"このエリアに対象店はありません";
+ try{history.replaceState(null,"","#"+cat)}catch(e){}}
+document.getElementById("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;area="全域";render()}});
 document.getElementById("areas").addEventListener("click",e=>{const b=e.target.closest("button");if(b){area=b.dataset.a;render()}});
-const h=location.hash.slice(1);if(C[h])cat=h;render()}</script>
+const h=location.hash.slice(1);if(CATS.includes(h))cat=h;
+Promise.all(CATS.map(k=>fetch(`data/${k}.json`,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{if(j)D[k]=j})))
+ .then(()=>{document.getElementById("asof").textContent=asofLine();render()})}</script>
 </body></html>
