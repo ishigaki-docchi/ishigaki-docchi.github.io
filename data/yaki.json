@@ -2,62 +2,350 @@
  "category": "yaki",
  "label": "焼肉・ステーキ",
  "min_reviews": 100,
- "asof": "2026-12-06",
+ "asof": "2026-12-09",
  "items": [
   {
+   "rank": 1,
    "name": "YAKINIKU USHIGAKI",
    "area": "市街地",
+   "place": "美崎町",
    "place_id": "ChIJReHChaMLYDQRkIemy4cex0E"
   },
   {
-   "name": "St.Elmo",
+   "rank": 2,
+   "name": "石垣鉄板 NIKU18",
    "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJ51BQYQALYDQRiQc4jQzNy9c"
+  },
+  {
+   "rank": 3,
+   "name": "牛の家",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJR89zBKN1YDQRk1bMTWiUCmU"
+  },
+  {
+   "rank": 4,
+   "name": "Oceanfront Grill St.ELMO ISHIGAKI",
+   "area": "市街地",
+   "place": "新川",
    "place_id": "ChIJDepbVoHfXzQR-dZVfMSuW78"
   },
   {
-   "name": "Jumbo Steak Rodeo Boy Ishigaki",
+   "rank": 5,
+   "name": "島んちゅ焼肉 豪",
    "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJtUDOJEELYDQRz9V0DCzkdCc"
+  },
+  {
+   "rank": 6,
+   "name": "ステーキハウス ロデオボーイ 石垣店",
+   "area": "市街地",
+   "place": "美崎町",
    "place_id": "ChIJc6bmfq0KYDQRcJrO-eZ0zh0"
   },
   {
+   "rank": 7,
    "name": "もみだれ焼肉 獅子楼石垣島店",
    "area": "市街地",
+   "place": "石垣",
    "place_id": "ChIJAR1ZgQMLYDQR8GuuUx5_Adk"
   },
   {
+   "rank": 8,
    "name": "石垣牛MARU",
    "area": "市街地",
+   "place": "登野城",
    "place_id": "ChIJm2465rEKYDQRoaCWltu2cPw"
   },
   {
-   "name": "焼肉 おおつか 本店",
+   "rank": 9,
+   "name": "石垣牛ステーキと鉄板焼き 古民家鉄板焼き うーまる",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJ0QPHHJLdXzQRcj8VfFlmDeE"
+  },
+  {
+   "rank": 10,
+   "name": "go slow",
    "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ8_LEnigLYDQRZr01WaJbwPA"
+  },
+  {
+   "rank": 11,
+   "name": "琉球煙力 石垣島店",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJ62rBve11YDQRSsuomx0fWaA"
+  },
+  {
+   "rank": 12,
+   "name": "焼肉 おおつか",
+   "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJo511f0wLYDQRzMoXL7UW5CQ"
   },
   {
-   "name": "Kabira Tei",
+   "rank": 13,
+   "name": "かびら亭",
    "area": "市街地",
+   "place": "新栄町",
    "place_id": "ChIJb6hfHf3dXzQRdIWlAXH5-VY"
   },
   {
+   "rank": 14,
    "name": "石垣牛焼肉専門店まる本店",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJu8muwz4LYDQRnIrX8G1zPKs"
   },
   {
+   "rank": 15,
+   "name": "ひ嘉ちゃん",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJP_VHp1R1YDQRhZKlmDRXLaE"
+  },
+  {
+   "rank": 16,
+   "name": "虎壱精肉店",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJQW-uJL0KYDQRrHx6LhRLM58"
+  },
+  {
+   "rank": 17,
+   "name": "焼肉 牛信",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJW18s5akKYDQRFQHoKPeqn_c"
+  },
+  {
+   "rank": 18,
+   "name": "焼肉太陽",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ8csYgrIKYDQRjSEpezGd6nw"
+  },
+  {
+   "rank": 19,
+   "name": "やきにく CHAN 石垣島",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJoeiX-AkLYDQRvM4zIh2yiZI"
+  },
+  {
+   "rank": 20,
+   "name": "島のうし 石垣屋",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJwSJ5vJ4KYDQRi2_8P2J_ihg"
+  },
+  {
+   "rank": 21,
+   "name": "炭火焼肉 石垣庵 石垣店",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJEzefQUALYDQRS0A2HmHp2JY"
+  },
+  {
+   "rank": 22,
+   "name": "焼肉misaki",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJ-f-y1ALgXzQRde9bvFaju68"
+  },
+  {
+   "rank": 23,
+   "name": "Native DELi",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJY-gw660KYDQRy543KsGEfcI"
+  },
+  {
+   "rank": 24,
+   "name": "PAPOIYA",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJZdTFva0KYDQRS4wPDBwc0o0"
+  },
+  {
+   "rank": 25,
+   "name": "炭火焼肉 たけさん亭",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJ3WdZgVJ1YDQRLYTl2xAgMck"
+  },
+  {
+   "rank": 26,
+   "name": "担たん亭 レストラン",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJNQnwovrfXzQRGH-Uy72sVQk"
+  },
+  {
+   "rank": 27,
    "name": "MEAT BAR BUTCHER Trico",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJ5Rz3t1QLYDQRKhgipFLXAEQ"
   },
   {
-   "name": "Sumibi-yakiniku Yamamoto",
+   "rank": 28,
+   "name": "河伯菜館",
    "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJdS5w1wLgXzQRIjDx94kAHHY"
+  },
+  {
+   "rank": 29,
+   "name": "牛肉卸問屋直営 焼肉ホルモン八重山おときち",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJC9LZ1awKYDQRDU-83GFcq8s"
+  },
+  {
+   "rank": 30,
+   "name": "炭火焼肉 やまもと",
+   "area": "市街地",
+   "place": "浜崎町",
    "place_id": "ChIJc9G3QlJ1YDQR_VvYv5AIn60"
   },
   {
-   "name": "88 Ishigakijimamise Steak House",
+   "rank": 31,
+   "name": "ステーキハウス88 石垣島店",
    "area": "市街地",
+   "place": "新川",
    "place_id": "ChIJl4trdER1YDQRSzomgrzI2vE"
+  },
+  {
+   "rank": 32,
+   "name": "焼肉ちょうしゅう 石垣島本店",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ-4kPha0KYDQRl-YPZiiQq0U"
+  },
+  {
+   "rank": 33,
+   "name": "石垣島焼肉樹苑",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJmZgp5I0LYDQRRGWTXyHkfrc"
+  },
+  {
+   "rank": 34,
+   "name": "焼肉 石垣牛 うしみず",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJ8wrQCz91YDQR6zrlQJiKLQ8"
+  },
+  {
+   "rank": 35,
+   "name": "焼肉オリオン2nd",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJx6FfVqwKYDQR3I1tFSMUK3k"
+  },
+  {
+   "rank": 36,
+   "name": "石垣島焼肉倉庫",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJxaC6U9zhXzQRXyjDjOjhkXE"
+  },
+  {
+   "rank": 37,
+   "name": "やっぱりステーキ 石垣店",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJJV_xtawKYDQR6CCwMx9MAkw"
+  },
+  {
+   "rank": 38,
+   "name": "【JA石垣牛認定】本格炭火焼肉 わたなべ",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJY1tSba0KYDQRUpAt7NXF_wY"
+  },
+  {
+   "rank": 39,
+   "name": "焼肉オリオン本店",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJrQTNWawKYDQRCAyscLkLDMA"
+  },
+  {
+   "rank": 40,
+   "name": "石垣島きたうち牧場 浜崎本店",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJNd7WgE11YDQReM3Ow2B_tOE"
+  },
+  {
+   "rank": 41,
+   "name": "焼肉ステーション gastoro",
+   "area": "大浜",
+   "place": "",
+   "place_id": "ChIJY8gydoIKYDQRoxLApsIbPqs"
+  },
+  {
+   "rank": 42,
+   "name": "焼肉 金牛",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJh9Bcg60KYDQRaqB1yqA4tBA"
+  },
+  {
+   "rank": 43,
+   "name": "雪塩ステーキ石垣ｰ鉄板焼ｰ",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ8b6po60KYDQRyp-fQEvF21w"
+  },
+  {
+   "rank": 44,
+   "name": "石垣牛焼肉＆ダイニング「琉華」",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJb3Wz2YnfXzQRcWOO62D0DN0"
+  },
+  {
+   "rank": 45,
+   "name": "焼肉 牛正",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJQROuZK0KYDQR2oyJnaWUbnU"
+  },
+  {
+   "rank": 46,
+   "name": "石垣島きたうち牧場 真栄里店",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJiaEDd4gLYDQRjoGq2zrJcfk"
+  },
+  {
+   "rank": 47,
+   "name": "炭火焼肉 大",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJbR_LjZsKYDQRhxAiR0pZpnE"
+  },
+  {
+   "rank": 48,
+   "name": "焼肉金城 石垣島大川店",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJXdqL2YMLYDQRmfNl85lXTBU"
   }
- ]
+ ],
+ "pickup": {
+  "name": "石垣成吉思汗（ジンギスカン専門店）",
+  "area": "市街地",
+  "place": "美崎町",
+  "place_id": "ChIJl2voQ7ILYDQRyer_odoT3oc",
+  "rule": "口コミ50〜99件・★4.5以上から★最上位の1つ"
+ }
 }
