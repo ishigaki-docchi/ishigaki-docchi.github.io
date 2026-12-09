@@ -1,0 +1,58 @@
+{
+ "category": "cafe",
+ "label": "カフェ",
+ "min_reviews": 100,
+ "asof": "2026-12-06",
+ "items": [
+  {
+   "name": "Cafe Lakshmi",
+   "area": "市街地",
+   "place_id": "ChIJcfiv6qsLYDQRMI8C-FPcveA"
+  },
+  {
+   "name": "STANDUCT",
+   "area": "市街地",
+   "place_id": "ChIJwS9qO0ELYDQR3cbkToeyc5w"
+  },
+  {
+   "name": "しらほいえカフェ",
+   "area": "白保",
+   "place_id": "ChIJo7xjRyfiXzQRy5EaaZ8U72w"
+  },
+  {
+   "name": "KLATCH COFFEE",
+   "area": "市街地",
+   "place_id": "ChIJvbOfMAkLYDQRCekhOBuqpIo"
+  },
+  {
+   "name": "NUTSTOWN COFFEE ROASTERS（ナッツタウン コーヒー）",
+   "area": "市街地",
+   "place_id": "ChIJIUuq3djhXzQRipFQH62mHJ8"
+  },
+  {
+   "name": "FUSHI COFFEE ROASTERS",
+   "area": "市街地",
+   "place_id": "ChIJQSFnd2ALYDQRTMimVfYp0I4"
+  },
+  {
+   "name": "Hinata cafe Ishigaki",
+   "area": "市街地",
+   "place_id": "ChIJvxJD6IwLYDQRlcJfkJKcFow"
+  },
+  {
+   "name": "Ishigaki Market",
+   "area": "北部（伊原間・平久保）",
+   "place_id": "ChIJqRvKq9LvXzQRa48qFSQVgqE"
+  },
+  {
+   "name": "Umibozu",
+   "area": "市街地",
+   "place_id": "ChIJWVxkhK0KYDQReuuLxAksDuo"
+  },
+  {
+   "name": "BananaCafe",
+   "area": "市街地",
+   "place_id": "ChIJ53XRvq0KYDQRTDwr60pronE"
+  }
+ ]
+}

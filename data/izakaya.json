@@ -1,0 +1,83 @@
+{
+ "category": "izakaya",
+ "label": "居酒屋",
+ "min_reviews": 100,
+ "asof": "2026-12-06",
+ "items": [
+  {
+   "name": "つる商店",
+   "area": "市街地",
+   "place_id": "ChIJv76MMW0LYDQR1TS7_ApjSK0"
+  },
+  {
+   "name": "Ishigaki Tuna",
+   "area": "市街地",
+   "place_id": "ChIJeTX1Q5gLYDQRv7HvYXwycUE"
+  },
+  {
+   "name": "島唄三線ライブ×島豚しゃぶしゃぶ あぐー家",
+   "area": "市街地",
+   "place_id": "ChIJaTTKYdsLYDQRoxdpSIlXGOY"
+  },
+  {
+   "name": "島酒場 DON DON",
+   "area": "市街地",
+   "place_id": "ChIJv8KlzsMLYDQRJWlm6KzC2QY"
+  },
+  {
+   "name": "石垣島居酒屋ゆたしく",
+   "area": "市街地",
+   "place_id": "ChIJf-r-RHsLYDQRNcsNU46q-rQ"
+  },
+  {
+   "name": "島の居酒屋 石垣ブルー",
+   "area": "市街地",
+   "place_id": "ChIJweXwwa0KYDQR0sp0O8ngnME"
+  },
+  {
+   "name": "Hitoshi Main Branch",
+   "area": "市街地",
+   "place_id": "ChIJlVOIV1N1YDQR_QTqj3TEv70"
+  },
+  {
+   "name": "あじまー商店",
+   "area": "市街地",
+   "place_id": "ChIJqeh-nm0LYDQR7Gr9P3rizTM"
+  },
+  {
+   "name": "島料理 とんでみーな",
+   "area": "市街地",
+   "place_id": "ChIJaR0lgf8LYDQRfp5Jm_gDSrk"
+  },
+  {
+   "name": "石垣島 ぎょうざ家心心",
+   "area": "市街地",
+   "place_id": "ChIJ818y5akKYDQRejgcdofFSfo"
+  },
+  {
+   "name": "Usagiya",
+   "area": "市街地",
+   "place_id": "ChIJYxgVrK0KYDQRp-S7g2m8jg4"
+  },
+  {
+   "name": "adan-tei",
+   "area": "市街地",
+   "place_id": "ChIJbebKS6gKYDQRcUgqc1sBxPU"
+  },
+  {
+   "name": "石垣のごちそう てぃんがーら大川店",
+   "area": "市街地",
+   "place_id": "ChIJ8ZY_YuYLYDQRxFINR8GDvos"
+  },
+  {
+   "name": "沖縄居酒家 石垣島",
+   "area": "市街地",
+   "place_id": "ChIJJUg0heoLYDQRm_Go0ATu45I"
+  },
+  {
+   "name": "海人居酒屋 源 総本店",
+   "area": "市街地",
+   "place_id": "ChIJCQ34NawKYDQRtBLHfwP96ic"
+  }
+ ]
+}

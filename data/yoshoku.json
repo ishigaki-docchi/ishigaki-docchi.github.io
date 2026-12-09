@@ -1,0 +1,58 @@
+{
+ "category": "yoshoku",
+ "label": "イタリアン・ビストロ・フレンチ",
+ "min_reviews": 50,
+ "asof": "2026-12-06",
+ "items": [
+  {
+   "name": "Kitchen Hono Buono",
+   "area": "市街地",
+   "place_id": "ChIJQWr0NHR1YDQRdh3IEOsqEgM"
+  },
+  {
+   "name": "洋食やよしだ",
+   "area": "市街地",
+   "place_id": "ChIJNSRPSQDhXzQRisrCKhvrimg"
+  },
+  {
+   "name": "Bistro DRAPEAU",
+   "area": "市街地",
+   "place_id": "ChIJK5WFxezhXzQRY0dKTPx5ymE"
+  },
+  {
+   "name": "taverna pane salato",
+   "area": "市街地",
+   "place_id": "ChIJt0zJ38kLYDQRKwmLFcSLPZA"
+  },
+  {
+   "name": "Pizzeria il Trecorde",
+   "area": "市街地",
+   "place_id": "ChIJV7jCTawKYDQRylo33TBA33k"
+  },
+  {
+   "name": "PIZZA DA TUTTI",
+   "area": "白保",
+   "place_id": "ChIJ2wjWUckLYDQR1-_62rhCegg"
+  },
+  {
+   "name": "ItaliCo",
+   "area": "米原・川平",
+   "place_id": "ChIJheh4G37eXzQR8BAXpr2fYzw"
+  },
+  {
+   "name": "BATIDA",
+   "area": "市街地",
+   "place_id": "ChIJoX2XAq0LYDQRGnlLHUnNIAA"
+  },
+  {
+   "name": "rokusyo.",
+   "area": "市街地",
+   "place_id": "ChIJ_6uHff4LYDQRTurv8Ztv0Fs"
+  },
+  {
+   "name": "島イタリアン クオーレ",
+   "area": "市街地",
+   "place_id": "ChIJlR7uZNgLYDQRvGVKn_7KRrg"
+  }
+ ]
+}
