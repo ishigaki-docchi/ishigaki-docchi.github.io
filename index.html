@@ -26,13 +26,13 @@ footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}
 .pick{margin:16px 0 0;padding:14px 16px;border:2px dashed var(--sun);border-radius:14px;background:var(--card)}.pick h3{margin:0 0 6px;font:900 18px "Zen Maru Gothic",sans-serif;color:var(--sun)}.pick li{border:0;padding:0;background:none}.pick p{margin:6px 0 0;font-size:12px;color:var(--sub)}
 .err{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 </style></head><body>
-<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ<br>ベスト10</h1><div class="asof" id="asof">毎週水曜更新</div></div></header>
+<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ<br>ベスト10</h1><div class="asof" id="asof">部門ごとに毎週更新</div></div></header>
 <main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
 <footer class="wrap">
 <p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。</p>
 <p>そば部門の対象：八重山そば・ソーキそば・牛そばなどを出していることが確認できた、そば店・食堂・定食屋・郷土料理店・レストラン。居酒屋・焼肉・ステーキ・グリル・カフェ・ラーメン（中華そば・まぜそば）と閉業した店は除く。</p>
 <p>注目の新顔：ベスト10とは別枠。口コミが足切り件数の半分以上・足切り未満（例：100件の部門は50〜99件）で★4.5以上の店から、★が高い順（同じ評価なら口コミ数が多い順）で1店。部門ごとに選びます。</p>
-<p>その他の部門：1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」の店は「町中華・定食」）。</p>
+<p>そば以外の部門：1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」「食堂」の店は「町中華・定食」）。そばを出す食堂などは、そば部門と重複して載ることがあります。</p>
 <p>出典：Googleマップ（<span id="src"></span>時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
 <p>※運営者と関係のある店舗がランキングに入っている場合があります（順位は全店同一ルールで算出）。</p>
 <p>Instagram：<a href="https://www.instagram.com/ishigaki_docchi/">@ishigaki_docchi</a></p>
@@ -48,7 +48,7 @@ function asofLine(){const s=D.soba&&D.soba.asof,o=CATS.filter(k=>k!=="soba"&&D[k
  const ou=[...new Set(o)];let t=s?`そば ${md(s)}時点`:"";
  if(ou.length===1)t+=(t?"／":"")+`その他 ${md(ou[0])}時点`;
  else CATS.filter(k=>k!=="soba"&&D[k]).forEach(k=>{t+=(t?"／":"")+`${D[k].label} ${md(D[k].asof)}時点`});
- return t+"・毎週水曜更新"}
+ return t+"・部門ごとに毎週更新"}
 function row(x,rk,top){const pid=x.place_id?`&amp;query_place_id=${esc(x.place_id)}`:"";const where=x.place?`${x.area}：${x.place}`:x.area;
  return `<li><span class="rk${top?" top":""}">${rk}</span><span class="nm">${esc(x.name)}<small>${esc(where)}</small></span><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(x.name+" 石垣")}${pid}" target="_blank" rel="noopener">地図</a></li>`}
 function render(){const d=D[cat];
