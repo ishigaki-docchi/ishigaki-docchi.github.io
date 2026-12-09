@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>石垣島グルメ・ビーチ ベスト10｜石垣島、どっち？</title>
-<meta name="description" content="石垣島のそば・焼肉・居酒屋・イタリアン・町中華・定食・カフェとビーチのベスト10。Googleマップの評価をもとに毎週更新。">
+<title>石垣島グルメ・ビーチ・宿 ベスト10｜石垣島、どっち？</title>
+<meta name="description" content="石垣島のそば・焼肉・居酒屋・イタリアン・町中華・定食・カフェ、ビーチ、ホテル・民宿のベスト10。Googleマップの評価をもとに毎週更新。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f1e4;--card:#fffdf6;--ink:#18261f;--sub:#5b6a61;--green:#1f3b2d;--cream:#f3ead2;--sun:#f08a2c;--line:#e2d9c2}
@@ -26,12 +26,13 @@ footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}
 .pick{margin:16px 0 0;padding:14px 16px;border:2px dashed var(--sun);border-radius:14px;background:var(--card)}.pick h3{margin:0 0 6px;font:900 18px "Zen Maru Gothic",sans-serif;color:var(--sun)}.pick li{border:0;padding:0;background:none}.pick p{margin:6px 0 0;font-size:12px;color:var(--sub)}
 .err{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 </style></head><body>
-<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ・ビーチ<br>ベスト10</h1><div class="asof" id="asof">部門ごとに毎週更新</div></div></header>
-<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button><button data-c="beach" aria-pressed="false">ビーチ</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
+<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ・ビーチ・宿<br>ベスト10</h1><div class="asof" id="asof">部門ごとに毎週更新</div></div></header>
+<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button><button data-c="beach" aria-pressed="false">ビーチ</button><button data-c="hotel" aria-pressed="false">ホテル・リゾート</button><button data-c="yado" aria-pressed="false">民宿・小さな宿</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
 <footer class="wrap">
 <p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。</p>
 <p>そば部門の対象：八重山そば・ソーキそば・牛そばなどを出していることが確認できた、そば店・食堂・定食屋・郷土料理店・レストラン。居酒屋・焼肉・ステーキ・グリル・カフェ・ラーメン（中華そば・まぜそば）と閉業した店は除く。</p>
 <p>ビーチ部門の対象：入場・利用に料金がかからないビーチ（ホテルが管理するビーチ、駐車料金などを払わないと入れないビーチは除く）。閉鎖中のビーチは除く。</p>
+<p>宿の部門：Googleマップの種別で分ける。ホテル・リゾートホテルは「ホテル・リゾート」（口コミ100件以上）、民宿・ゲストハウス・ペンション・貸別荘などは「民宿・小さな宿」（口コミ50件以上）。</p>
 <p>注目の新顔：ベスト10とは別枠。口コミが足切り件数の半分以上・足切り未満（例：100件の部門は50〜99件）で★4.5以上の店から、★が高い順（同じ評価なら口コミ数が多い順）で1店。部門ごとに選びます。</p>
 <p>そば以外の部門：1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」「食堂」の店は「町中華・定食」）。そばを出す食堂などは、そば部門と重複して載ることがあります。</p>
 <p>出典：Googleマップ（<span id="src"></span>時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
@@ -40,7 +41,7 @@ footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}
 </footer>
 <script>{
 // 順位データは data/<部門>.json にある。毎週の更新はそのファイルだけを書き換える。
-const CATS=["soba","yaki","izakaya","yoshoku","chuka","cafe","beach"],AREA_ORDER=["市街地","白保","宮良","大浜","米原・川平","西部","北部","北部（伊原間・平久保）"];
+const CATS=["soba","yaki","izakaya","yoshoku","chuka","cafe","beach","hotel","yado"],AREA_ORDER=["市街地","白保","宮良","大浜","米原・川平","西部","北部","北部（伊原間・平久保）"];
 const D={};let cat="soba",area="全域";
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const jp=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||"");return m?`${+m[1]}年${+m[2]}月${+m[3]}日`:""};
