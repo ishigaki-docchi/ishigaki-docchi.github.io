@@ -1,6 +1,6 @@
 {
  "category": "taiken",
- "label": "ものづくり体験",
+ "label": "体験",
  "mode": "list",
  "min_reviews": 20,
  "types": [
@@ -11,7 +11,9 @@
   "織物",
   "香り・キャンドル",
   "三線",
-  "いろいろ作れる"
+  "いろいろ作れる",
+  "動物とふれあう",
+  "乗馬"
  ],
  "asof": "2026-12-09",
  "items": [
@@ -37,6 +39,16 @@
   },
   {
    "order": 3,
+   "name": "リスザルの森",
+   "area": "西部",
+   "place": "名蔵",
+   "types": [
+    "動物とふれあう"
+   ],
+   "place_id": "ChIJxwcprG_fXzQRDY8oRMHVMWE"
+  },
+  {
+   "order": 4,
    "name": "みんさー工芸館",
    "area": "市街地",
    "place": "登野城",
@@ -46,7 +58,7 @@
    "place_id": "ChIJmzywO6EKYDQR2PwbiiR7Wtk"
   },
   {
-   "order": 4,
+   "order": 5,
    "name": "石垣島レジンアート体験専門店 とぅもーる",
    "area": "市街地",
    "place": "石垣",
@@ -56,7 +68,17 @@
    "place_id": "ChIJMWZmlZjhXzQRL2U3upneEXQ"
   },
   {
-   "order": 5,
+   "order": 6,
+   "name": "ドルフィンファンタジー石垣島",
+   "area": "市街地",
+   "place": "南ぬ浜町",
+   "types": [
+    "動物とふれあう"
+   ],
+   "place_id": "ChIJvVD_dK0KYDQRxOR8t3IL7tM"
+  },
+  {
+   "order": 7,
    "name": "手作り体験工房ゆんたく",
    "area": "市街地",
    "place": "登野城",
@@ -66,7 +88,7 @@
    "place_id": "ChIJPaAOZLAKYDQRiw4jEsnJT4s"
   },
   {
-   "order": 6,
+   "order": 8,
    "name": "ガラス工房PONTE 石垣島店",
    "area": "市街地",
    "place": "新川",
@@ -76,7 +98,7 @@
    "place_id": "ChIJC_ZDUJvfXzQRlO7fNAd0gxc"
   },
   {
-   "order": 7,
+   "order": 9,
    "name": "石垣焼窯元",
    "area": "西部",
    "place": "名蔵",
@@ -86,7 +108,7 @@
    "place_id": "ChIJqYf7OT7eXzQRwnDwbDbLdEg"
   },
   {
-   "order": 8,
+   "order": 10,
    "name": "石垣島香水作りとjewelryの店〜MK LABO〜",
    "area": "市街地",
    "place": "新川",
@@ -97,7 +119,17 @@
    "place_id": "ChIJF1CeZhvfXzQRZIEQFcSaGt0"
   },
   {
-   "order": 9,
+   "order": 11,
+   "name": "石垣島馬広場",
+   "area": "北部",
+   "place": "平久保",
+   "types": [
+    "乗馬"
+   ],
+   "place_id": "ChIJO0LT3oHyXzQRatx6t-kFkfM"
+  },
+  {
+   "order": 12,
    "name": "やちむん館工房",
    "area": "白保",
    "place": "",
@@ -107,7 +139,7 @@
    "place_id": "ChIJYxGxV9njXzQRnzFCVeoqnJs"
   },
   {
-   "order": 10,
+   "order": 13,
    "name": "体験工房 石垣島のガラス館",
    "area": "市街地",
    "place": "美崎町",
@@ -117,7 +149,7 @@
    "place_id": "ChIJPciLjK0KYDQRLqYkcai7ZJs"
   },
   {
-   "order": 11,
+   "order": 14,
    "name": "川平焼 凜火",
    "area": "米原・川平",
    "place": "川平",
@@ -127,7 +159,7 @@
    "place_id": "ChIJa2czb1vnXzQR5mrC6Frv-Ok"
   },
   {
-   "order": 12,
+   "order": 15,
    "name": "手作り体験工房Three little birds",
    "area": "市街地",
    "place": "大川",
@@ -137,7 +169,37 @@
    "place_id": "ChIJMc9r2q0KYDQRyJ89mC2bsBA"
   },
   {
-   "order": 13,
+   "order": 16,
+   "name": "平野アニマルテラス",
+   "area": "北部",
+   "place": "平久保",
+   "types": [
+    "動物とふれあう"
+   ],
+   "place_id": "ChIJYwG5ZRDtXzQRKecyr8LP3qw"
+  },
+  {
+   "order": 17,
+   "name": "琉球 美ら馬 ホースくらぶ＆Cafe",
+   "area": "北部",
+   "place": "伊原間",
+   "types": [
+    "乗馬"
+   ],
+   "place_id": "ChIJDaAEW0LuXzQRrKvTZGZW7RM"
+  },
+  {
+   "order": 18,
+   "name": "波ん馬",
+   "area": "市街地",
+   "place": "新川",
+   "types": [
+    "乗馬"
+   ],
+   "place_id": "ChIJh4nm31V1YDQRORWDTaKOmUo"
+  },
+  {
+   "order": 19,
    "name": "かえる屋 -シーサー作り体験-",
    "area": "市街地",
    "place": "大川",
@@ -147,7 +209,7 @@
    "place_id": "ChIJK9Nels0LYDQRpRiN9Uz-ahs"
   },
   {
-   "order": 14,
+   "order": 20,
    "name": "琉球まぶやーお土産と手作り体験工房",
    "area": "市街地",
    "place": "大川",
@@ -157,7 +219,7 @@
    "place_id": "ChIJJ-sclq0KYDQRUFEpQxBXK4Q"
   },
   {
-   "order": 15,
+   "order": 21,
    "name": "石垣島シーサー絵付け体験工房",
    "area": "市街地",
    "place": "新川",
@@ -167,7 +229,7 @@
    "place_id": "ChIJQdjUx1LfXzQR8ckmyr4YjBs"
   },
   {
-   "order": 16,
+   "order": 22,
    "name": "石垣島三線体験教室",
    "area": "市街地",
    "place": "石垣",
@@ -177,7 +239,7 @@
    "place_id": "ChIJUdPRP_nfXzQRiZIsZGs2Elk"
   },
   {
-   "order": 17,
+   "order": 23,
    "name": "yooful ハーブバスソルト手作り体験工房",
    "area": "市街地",
    "place": "新川",
@@ -187,7 +249,7 @@
    "place_id": "ChIJsfinjD7fXzQRmA-k9Y0-r5s"
   },
   {
-   "order": 18,
+   "order": 24,
    "name": "RING⭐RING.",
    "area": "米原・川平",
    "place": "川平",
@@ -197,7 +259,7 @@
    "place_id": "ChIJ18vbSF_nXzQRYdDmhuBIizE"
   },
   {
-   "order": 19,
+   "order": 25,
    "name": "Shellfie ISHIGAKI",
    "area": "市街地",
    "place": "登野城",
@@ -207,7 +269,7 @@
    "place_id": "ChIJ4WL75GkLYDQRkLNrtJyDHHA"
   },
   {
-   "order": 20,
+   "order": 26,
    "name": "手作り工房 KUMA",
    "area": "市街地",
    "place": "大川",
@@ -217,7 +279,7 @@
    "place_id": "ChIJL2s-9sx1YDQREFqms2re7jk"
   },
   {
-   "order": 21,
+   "order": 27,
    "name": "【れじこら工房】石垣島レジン",
    "area": "市街地",
    "place": "平得",
@@ -227,7 +289,7 @@
    "place_id": "ChIJ8Rw-ZdoLYDQRsYStpeWrG14"
   },
   {
-   "order": 22,
+   "order": 28,
    "name": "ishigaki atelier_ma-ru.",
    "area": "市街地",
    "place": "石垣",

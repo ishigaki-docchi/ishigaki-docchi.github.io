@@ -1,92 +1,121 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>石垣島グルメ・ビーチ・宿 ベスト10｜石垣島、どっち？</title>
-<meta name="description" content="石垣島のそば・焼肉・居酒屋・イタリアン・町中華・定食・カフェ、ビーチ、ホテル・民宿のベスト10。Googleマップの評価をもとに毎週更新。">
+<title>石垣島 グルメ・ビーチ・宿・体験｜石垣島、どっち？</title>
+<meta name="description" content="石垣島のそば・焼肉・居酒屋・イタリアン・町中華・定食・カフェ、ビーチ、ホテル・民宿のベスト10と、ものづくり・動物などの体験一覧。Googleマップの口コミをもとに毎週更新。English / 繁體中文 / 한국어">
+<link rel="alternate" hreflang="ja" href="https://ishigaki-docchi.github.io/"><link rel="alternate" hreflang="en" href="https://ishigaki-docchi.github.io/?lang=en"><link rel="alternate" hreflang="zh-Hant" href="https://ishigaki-docchi.github.io/?lang=zh"><link rel="alternate" hreflang="ko" href="https://ishigaki-docchi.github.io/?lang=ko"><link rel="alternate" hreflang="x-default" href="https://ishigaki-docchi.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eef7f8;--card:#ffffff;--ink:#12303a;--sub:#4f6b73;--green:#0f6f86;--cream:#ffffff;--sun:#f08a2c;--line:#cfe5e9;--link:#0b5f73}
 @media (prefers-color-scheme:dark){:root{--bg:#0b2a33;--card:#103a46;--ink:#eaf6f8;--sub:#a9c6cc;--line:#1d4b57;--link:#ffd166}}
-*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP","Noto Sans TC","Noto Sans KR","PingFang TC","Microsoft JhengHei","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
 .wrap{max-width:720px;margin:0 auto;padding:0 16px}
-header{background:var(--green);color:var(--cream);padding:28px 0 24px;position:relative;overflow:hidden}
+header{background:var(--green);color:var(--cream);padding:20px 0 24px;position:relative;overflow:hidden}
 header::after{content:"";position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;background:radial-gradient(#ffc36b,#f08a2c)}
+.langs{display:flex;flex-wrap:wrap;gap:6px;position:relative;z-index:1;margin-bottom:14px;padding-right:110px}
+.langs button{min-height:32px;padding:0 10px;border-radius:999px;border:1px solid rgba(255,255,255,.55);background:transparent;color:var(--cream);font:700 13px system-ui,sans-serif;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--cream);color:var(--green);border-color:var(--cream)}
 .brand{font-size:14px;opacity:.9;position:relative;z-index:1}
-h1{word-break:keep-all;font:900 clamp(28px,8vw,46px)/1.1 "Zen Maru Gothic",sans-serif;margin:10px 0;position:relative;z-index:1}
+h1{word-break:keep-all;font:900 clamp(28px,8vw,46px)/1.15 "Zen Maru Gothic","Noto Sans TC","Noto Sans KR",sans-serif;margin:10px 0;position:relative;z-index:1}
+html:not([lang=ja]) h1{font-size:clamp(26px,7vw,40px);word-break:normal}
 .asof{font-size:14px;opacity:.85;position:relative;z-index:1}
 nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0}
-nav button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 15px "Noto Sans JP",sans-serif;cursor:pointer}
+nav button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 15px "Noto Sans JP",system-ui,sans-serif;cursor:pointer}
 nav button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#1c1206}
-h2{font:900 24px/1.3 "Zen Maru Gothic",sans-serif;margin:8px 0 2px}.cut{margin:0 0 10px;font-size:13px;color:var(--sub)}
+h2{font:900 24px/1.3 "Zen Maru Gothic","Noto Sans TC","Noto Sans KR",sans-serif;margin:8px 0 2px}.cut{margin:0 0 10px;font-size:13px;color:var(--sub)}
 ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 li{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.rk{font:900 26px "Zen Maru Gothic",sans-serif;text-align:center}.rk.top{color:var(--sun)}
+.rk{font:900 26px "Zen Maru Gothic",sans-serif;text-align:center}.rk.top{color:var(--sun)}.rk.n{font-size:18px;color:var(--sub)}
 .nm{font-weight:700;font-size:17px;line-height:1.35;overflow-wrap:anywhere}.nm small{display:block;font-weight:400;font-size:13px;color:var(--sub)}
 li a{color:var(--link);font-weight:700;font-size:14px;text-decoration:none;padding:8px}
 .areas{padding-top:0}.areas button{min-height:40px;font-size:14px}.areas button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--cream)}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.tags span{font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--sub)}
 footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}footer a{color:var(--link)}
 .pick{margin:16px 0 0;padding:14px 16px;border:2px dashed var(--sun);border-radius:14px;background:var(--card)}.pick h3{margin:0 0 6px;font:900 18px "Zen Maru Gothic",sans-serif;color:var(--sun)}.pick li{border:0;padding:0;background:none}.pick p{margin:6px 0 0;font-size:12px;color:var(--sub)}
-.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.tags span{font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--sub)}
-.rk.n{font-size:18px;color:var(--sub)}
 .err{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 </style></head><body>
-<header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島<br>グルメ・ビーチ・宿<br>ベスト10</h1><div class="asof" id="asof">部門ごとに毎週更新</div></div></header>
-<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button><button data-c="beach" aria-pressed="false">ビーチ</button><button data-c="hotel" aria-pressed="false">ホテル・リゾート</button><button data-c="yado" aria-pressed="false">民宿・小さな宿</button><button data-c="taiken" aria-pressed="false">ものづくり体験</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
-<footer class="wrap">
-<p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。</p>
-<p>そば部門の対象：八重山そば・ソーキそば・牛そばなどを出していることが確認できた、そば店・食堂・定食屋・郷土料理店・レストラン。居酒屋・焼肉・ステーキ・グリル・カフェ・ラーメン（中華そば・まぜそば）と閉業した店は除く。</p>
-<p>ビーチ部門の対象：入場・利用に料金がかからないビーチ（ホテルが管理するビーチ、駐車料金などを払わないと入れないビーチは除く）。閉鎖中のビーチは除く。</p>
-<p>宿の部門：Googleマップの種別で分ける。ホテル・リゾートホテルは「ホテル・リゾート」（口コミ100件以上）、民宿・ゲストハウス・ペンション・貸別荘などは「民宿・小さな宿」（口コミ50件以上）。</p>
-<p>注目の新顔：ベスト10とは別枠。口コミが足切り件数の半分以上・足切り未満（例：100件の部門は50〜99件）で★4.5以上の店から、★が高い順（同じ評価なら口コミ数が多い順）で1店。部門ごとに選びます。</p>
-<p>そば以外の部門：1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」「食堂」の店は「町中華・定食」）。そばを出す食堂などは、そば部門と重複して載ることがあります。</p>
-<p>ものづくり体験：ランキングではなく、種類ごとの一覧です。シーサー・陶芸、レジンアート、ガラスなど、体験を受け付けている工房・教室・お店を、Googleマップの口コミが多い順（口コミ20件以上）に並べています。★評価は並び順に使いません。1つのお店が複数の種類に載ることがあります。体験の内容・料金・予約方法は各お店の最新情報をご確認ください。</p>
-<p>出典：Googleマップ（<span id="src"></span>時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
-<p>※運営者と関係のある店舗がランキングに入っている場合があります（順位は全店同一ルールで算出）。</p>
+<header><div class="wrap"><nav class="langs" role="group" aria-label="言語 / Language" id="langs"><button data-l="ja" lang="ja" aria-pressed="true">日本語</button><button data-l="en" lang="en" aria-pressed="false">English</button><button data-l="zh" lang="zh-Hant" aria-pressed="false">繁體中文</button><button data-l="ko" lang="ko" aria-pressed="false">한국어</button></nav><div class="brand" id="brand">石垣島、どっち？</div><h1 id="h1">石垣島<br>グルメ・ビーチ<br>宿・体験</h1><div class="asof" id="asof">部門ごとに毎週更新</div></div></header>
+<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button><button data-c="beach" aria-pressed="false">ビーチ</button><button data-c="hotel" aria-pressed="false">ホテル・リゾート</button><button data-c="yado" aria-pressed="false">民宿・小さな宿</button><button data-c="taiken" aria-pressed="false">体験</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
+<footer class="wrap"><div id="foot">
+<p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り。</p>
+<p>出典：Googleマップをもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
+<p>※運営者と関係のある店舗がランキング・一覧に入っている場合があります（全店同一ルールで掲載）。</p></div>
 <p>Instagram：<a href="https://www.instagram.com/ishigaki_docchi/">@ishigaki_docchi</a></p>
 </footer>
 <script>{
-// 順位データは data/<部門>.json にある。毎週の更新はそのファイルだけを書き換える。
-const CATS=["soba","yaki","izakaya","yoshoku","chuka","cafe","beach","hotel","yado","taiken"],AREA_ORDER=["市街地","白保","宮良","大浜","米原・川平","西部","北部","北部（伊原間・平久保）"];
-const D={};let cat="soba",area="全域",type="すべて";
+// 順位・一覧データは data/<部門>.json、翻訳は data/i18n.json、店名の訳は data/names.json。
+// 毎週の更新は data/<部門>.json だけを書き換える（訳がない言葉は日本語のまま表示される）。
+const CATS=["soba","yaki","izakaya","yoshoku","chuka","cafe","beach","hotel","yado","taiken"],AREA_ORDER=["市街地","白保","宮良","大浜","米原・川平","西部","北部","北部（伊原間・平久保）"],LANGS=["ja","en","zh","ko"];
+const ALL_A="*all",ALL_T="*all";
+const D={};let I={},NM={},cat="soba",area=ALL_A,type=ALL_T,lang="ja";
+const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const jp=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||"");return m?`${+m[1]}年${+m[2]}月${+m[3]}日`:""};
-const md=d=>{const m=/^\d{4}-(\d{2})-(\d{2})$/.exec(d||"");return m?`${+m[1]}月${+m[2]}日`:""};
+const fill=(s,o)=>String(s).replace(/\{(\w+)\}/g,(m,k)=>k in o?o[k]:m);
+// data/i18n.json が読めないときの日本語（i18n.json の ui.ja と同じ）
+const JA={"brand":"石垣島、どっち？","h1":"石垣島<br>グルメ・ビーチ<br>宿・体験","title":"石垣島 グルメ・ビーチ・宿・体験｜石垣島、どっち？","asof":"{label} {md}時点・部門ごとに毎週更新","asof_list":"{label} {md}時点","asof_none":"部門ごとに毎週更新","nav_cats":"部門","nav_areas":"エリア","nav_types":"種類","nav_lang":"言語","all_areas":"全域","all_types":"すべて","best":"石垣島 {label} ベスト{n}","best_area":"（{area}）","cut":"対象：Googleマップの口コミ{min}件以上の店｜{date}時点","map":"地図","pick":"注目の新顔","pick_note":"ベスト10とは別枠。口コミ{lo}〜{hi}件・★4.5以上から★最上位の1つ","none":"このエリアに対象店はありません","err":"データを読み込めませんでした。時間をおいて再読み込みしてください。","list_h":"石垣島 {label}","list_cut":"口コミが多い順（Googleマップの口コミ{min}件以上・{n}か所）｜{date}時点","list_note":"順位ではなく口コミの多さの順です。体験の内容・料金・予約は各お店の最新情報をご確認ください。","list_none":"この種類のお店はまだありません"};
+const U=k=>((I.ui||{})[lang]||{})[k]??JA[k]??"";
+const tr=(grp,w)=>lang==="ja"||!w?w:(((I[grp]||{})[w]||{})[lang]||w);
+const label=k=>lang==="ja"?(D[k]&&D[k].label)||k:(((I.labels||{})[k]||{})[lang]||(D[k]&&D[k].label)||k);
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function date(d,short){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||"");if(!m)return"";const y=+m[1],mo=+m[2],da=+m[3];
+ if(lang==="en")return short?`${MON[mo-1]} ${da}`:`${MON[mo-1]} ${da}, ${y}`;
+ if(lang==="ko")return short?`${mo}월 ${da}일`:`${y}년 ${mo}월 ${da}일`;
+ return short?`${mo}月${da}日`:`${y}年${mo}月${da}日`}
 const ok=k=>D[k]&&D[k].items&&D[k].items.length>0;
-function row(x,rk,top,tags){const pid=x.place_id?`&amp;query_place_id=${esc(x.place_id)}`:"";const where=x.place?`${x.area}：${x.place}`:x.area;
- const tg=tags&&x.types?`<span class="tags">${x.types.map(t=>`<span>${esc(t)}</span>`).join("")}</span>`:"";
- return `<li><span class="rk${top===true?" top":top==="n"?" n":""}">${rk}</span><span class="nm">${esc(x.name)}<small>${esc(where)}</small>${tg}</span><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(x.name+" 石垣")}${pid}" target="_blank" rel="noopener">地図</a></li>`}
-function render(){if(!ok(cat))cat=CATS.find(ok)||cat;const d=D[cat];
- document.querySelectorAll("#cats button").forEach(x=>{x.hidden=!ok(x.dataset.c);x.setAttribute("aria-pressed",x.dataset.c===cat)});
- if(!d){document.getElementById("h").textContent="";document.getElementById("list").innerHTML='<li class="err">データを読み込めませんでした。時間をおいて再読み込みしてください。</li>';return}
- if(d.mode==="list"){renderList(d);return}
+function row(x,rk,top,tags){
+ const pid=x.place_id?`&amp;query_place_id=${esc(x.place_id)}`:"";
+ const where=x.place?`${tr("areas",x.area)}${lang==="ja"?"：":" · "}${tr("places",x.place)}`:tr("areas",x.area);
+ const loc=lang!=="ja"&&x.place_id&&NM[x.place_id]&&NM[x.place_id][lang];
+ const name=loc&&loc!==x.name?`${esc(loc)}<small lang="ja">${esc(x.name)}</small>`:esc(x.name);
+ const tg=tags&&x.types?`<span class="tags">${x.types.map(t=>`<span>${esc(tr("types",t))}</span>`).join("")}</span>`:"";
+ const hl=(I.maps_hl||{})[lang]||"ja";
+ return `<li><span class="rk${top===true?" top":top==="n"?" n":""}">${rk}</span><span class="nm">${name}<small>${esc(where)}</small>${tg}</span><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(x.name+" 石垣")}${pid}&amp;hl=${hl}" target="_blank" rel="noopener">${esc(U("map"))}</a></li>`}
+function chrome(){
+ document.documentElement.lang=(I.html_lang||{})[lang]||lang;
+ document.title=U("title")||document.title;
+ $("brand").textContent=U("brand");$("h1").innerHTML=U("h1");
+ document.querySelectorAll("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+ $("cats").setAttribute("aria-label",U("nav_cats"));
+ document.querySelectorAll("#cats button").forEach(b=>{b.textContent=label(b.dataset.c);b.hidden=!ok(b.dataset.c);b.setAttribute("aria-pressed",b.dataset.c===cat)});
+ const F=(I.footer||{})[lang];if(F){const d=D[cat];$("foot").innerHTML=F.map(p=>`<p>${esc(fill(p,{date:d?date(d.asof):""}))}</p>`).join("")}}
+function save(){try{const u=new URL(location.href);if(lang==="ja")u.searchParams.delete("lang");else u.searchParams.set("lang",lang);u.hash=cat;history.replaceState(null,"",u)}catch(e){}}
+function render(){if(!ok(cat))cat=CATS.find(ok)||cat;const d=D[cat];chrome();
+ if(!d){$("h").textContent="";$("list").innerHTML=`<li class="err">${esc(U("err"))}</li>`;return}
+ if(d.mode==="list"){renderList(d);save();return}
  const groups=[...new Set(d.items.map(x=>x.area))].sort((a,b)=>(AREA_ORDER.indexOf(a)+99)%99-(AREA_ORDER.indexOf(b)+99)%99);
- if(area!=="全域"&&!groups.includes(area))area="全域";
- const A=["全域",...groups];
- const r=d.items.filter(x=>area==="全域"||x.area===area).slice(0,10);
- document.getElementById("areas").innerHTML=A.map(a=>`<button data-a="${esc(a)}" aria-pressed="${a===area}">${esc(a)}</button>`).join("");
- document.getElementById("h").textContent=`石垣島 ${d.label} ベスト${r.length}`+(area==="全域"?"":`（${area}）`);
- document.getElementById("cut").textContent=`対象：Googleマップの口コミ${d.min_reviews}件以上の店｜${jp(d.asof)}時点`;
- document.getElementById("src").textContent=jp(d.asof);
- document.getElementById("asof").textContent=`${d.label} ${md(d.asof)}時点・部門ごとに毎週更新`;
- document.getElementById("list").innerHTML=r.map((x,j)=>row(x,j+1,j<3)).join("");
- const pk=d.pickup;document.getElementById("pick").innerHTML=pk&&(area==="全域"||pk.area===area)?`<div class="pick"><h3>注目の新顔</h3><ol>${row(pk,"★",true)}</ol><p>ベスト10とは別枠。${esc(pk.rule||"")}</p></div>`:"";
- document.getElementById("note").textContent=r.length?"":"このエリアに対象店はありません";
- try{history.replaceState(null,"","#"+cat)}catch(e){}}
+ if(area!==ALL_A&&!groups.includes(area))area=ALL_A;
+ const r=d.items.filter(x=>area===ALL_A||x.area===area).slice(0,10);
+ $("areas").setAttribute("aria-label",U("nav_areas"));
+ $("areas").innerHTML=[ALL_A,...groups].map(a=>`<button data-a="${esc(a)}" aria-pressed="${a===area}">${esc(a===ALL_A?U("all_areas"):tr("areas",a))}</button>`).join("");
+ $("h").textContent=fill(U("best"),{label:label(cat),n:r.length})+(area===ALL_A?"":fill(U("best_area"),{area:tr("areas",area)}));
+ $("cut").textContent=fill(U("cut"),{min:d.min_reviews,date:date(d.asof)});
+ $("asof").textContent=fill(U("asof"),{label:label(cat),md:date(d.asof,1)});
+ $("list").innerHTML=r.map((x,j)=>row(x,j+1,j<3)).join("");
+ const pk=d.pickup,min=+d.min_reviews;
+ $("pick").innerHTML=pk&&(area===ALL_A||pk.area===area)?`<div class="pick"><h3>${esc(U("pick"))}</h3><ol>${row(pk,"★",true)}</ol><p>${esc(fill(U("pick_note"),{lo:Math.ceil(min/2),hi:min-1}))}</p></div>`:"";
+ $("note").textContent=r.length?"":U("none");save()}
 // 種類別一覧（mode:"list"）：種類で絞り込み、口コミが多い順（data の order 順）に全件表示
 function renderList(d){
- const T=["すべて",...d.types.filter(t=>d.items.some(x=>x.types.includes(t)))];
- if(!T.includes(type))type="すべて";
- const r=d.items.filter(x=>type==="すべて"||x.types.includes(type));
- document.getElementById("areas").innerHTML=T.map(t=>`<button data-t="${esc(t)}" aria-pressed="${t===type}">${esc(t)}</button>`).join("");
- document.getElementById("h").textContent=`石垣島 ${d.label}`+(type==="すべて"?"":`｜${type}`);
- document.getElementById("cut").textContent=`口コミが多い順（Googleマップの口コミ${d.min_reviews}件以上・${r.length}か所）｜${jp(d.asof)}時点`;
- document.getElementById("src").textContent=jp(d.asof);
- document.getElementById("asof").textContent=`${d.label} ${md(d.asof)}時点`;
- document.getElementById("list").innerHTML=r.map((x,j)=>row(x,j+1,"n",true)).join("");
- document.getElementById("pick").innerHTML="";
- document.getElementById("note").textContent=r.length?"順位ではなく口コミの多さの順です。体験の内容・料金・予約は各お店の最新情報をご確認ください。":"この種類のお店はまだありません";
- try{history.replaceState(null,"","#"+cat)}catch(e){}}
-document.getElementById("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;area="全域";type="すべて";render()}});
-document.getElementById("areas").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.t)type=b.dataset.t;else area=b.dataset.a;render()});
+ const T=[ALL_T,...d.types.filter(t=>d.items.some(x=>x.types.includes(t)))];
+ if(!T.includes(type))type=ALL_T;
+ const r=d.items.filter(x=>type===ALL_T||x.types.includes(type));
+ $("areas").setAttribute("aria-label",U("nav_types"));
+ $("areas").innerHTML=T.map(t=>`<button data-t="${esc(t)}" aria-pressed="${t===type}">${esc(t===ALL_T?U("all_types"):tr("types",t))}</button>`).join("");
+ $("h").textContent=fill(U("list_h"),{label:label(cat)})+(type===ALL_T?"":`｜${tr("types",type)}`);
+ $("cut").textContent=fill(U("list_cut"),{min:d.min_reviews,n:r.length,date:date(d.asof)});
+ $("asof").textContent=fill(U("asof_list"),{label:label(cat),md:date(d.asof,1)});
+ $("list").innerHTML=r.map((x,j)=>row(x,j+1,"n",true)).join("");
+ $("pick").innerHTML="";
+ $("note").textContent=r.length?U("list_note"):U("list_none")}
+$("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;area=ALL_A;type=ALL_T;render()}});
+$("areas").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.t)type=b.dataset.t;else area=b.dataset.a;render()});
+$("langs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;lang=b.dataset.l;try{localStorage.setItem("lang",lang)}catch(e){}render()});
+// 言語：?lang= → 前回選んだ言語 → 端末の言語設定（日本語以外は英語、中国語は繁體、韓国語）
+function pickLang(){let q=null;try{q=new URL(location.href).searchParams.get("lang")}catch(e){}if(LANGS.includes(q))return q;
+ try{const s=localStorage.getItem("lang");if(LANGS.includes(s))return s}catch(e){}
+ const n=(navigator.languages&&navigator.languages[0]||navigator.language||"ja").toLowerCase();
+ return n.startsWith("ja")?"ja":n.startsWith("zh")?"zh":n.startsWith("ko")?"ko":"en"}
+lang=pickLang();
 const h=location.hash.slice(1);if(CATS.includes(h))cat=h;
-Promise.all(CATS.map(k=>fetch(`data/${k}.json`,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{if(j)D[k]=j})))
- .then(render)}</script>
+const get=p=>fetch(p,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all([get("data/i18n.json").then(j=>{if(j)I=j}),get("data/names.json").then(j=>{if(j)NM=j}),...CATS.map(k=>get(`data/${k}.json`).then(j=>{if(j)D[k]=j}))])
+ .then(()=>{if(!I.ui)lang="ja";render()})}</script>
 </body></html>
