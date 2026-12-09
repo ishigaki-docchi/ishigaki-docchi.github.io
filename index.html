@@ -23,13 +23,15 @@ li{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;
 li a{color:var(--sun);font-weight:700;font-size:14px;text-decoration:none;padding:8px}
 .areas{padding-top:0}.areas button{min-height:40px;font-size:14px}.areas button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--cream)}
 footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}footer a{color:var(--sun)}
+.pick{margin:16px 0 0;padding:14px 16px;border:2px dashed var(--sun);border-radius:14px;background:var(--card)}.pick h3{margin:0 0 6px;font:900 18px "Zen Maru Gothic",sans-serif;color:var(--sun)}.pick li{border:0;padding:0;background:none}.pick p{margin:6px 0 0;font-size:12px;color:var(--sub)}
 .err{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 </style></head><body>
 <header><div class="wrap"><div class="brand">石垣島、どっち？</div><h1>石垣島グルメ<br>ベスト10</h1><div class="asof" id="asof">毎週水曜更新</div></div></header>
-<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p></section></main>
+<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
 <footer class="wrap">
 <p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。</p>
 <p>そば部門の対象：八重山そば・ソーキそば・牛そばなどを出していることが確認できた、そば店・食堂・定食屋・郷土料理店・レストラン。居酒屋・焼肉・ステーキ・グリル・カフェ・ラーメン（中華そば・まぜそば）と閉業した店は除く。</p>
+<p>そば部門の「注目の新顔」：ベスト10とは別枠。口コミ50〜99件・★4.5以上の店から、★が高い順（同じ評価なら口コミ数が多い順）で1店。</p>
 <p>その他の部門：1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」の店は「町中華・定食」）。</p>
 <p>出典：Googleマップ（<span id="src"></span>時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
 <p>※運営者と関係のある店舗がランキングに入っている場合があります（順位は全店同一ルールで算出）。</p>
@@ -47,6 +49,8 @@ function asofLine(){const s=D.soba&&D.soba.asof,o=CATS.filter(k=>k!=="soba"&&D[k
  if(ou.length===1)t+=(t?"／":"")+`その他 ${md(ou[0])}時点`;
  else CATS.filter(k=>k!=="soba"&&D[k]).forEach(k=>{t+=(t?"／":"")+`${D[k].label} ${md(D[k].asof)}時点`});
  return t+"・毎週水曜更新"}
+function row(x,rk,top){const pid=x.place_id?`&amp;query_place_id=${esc(x.place_id)}`:"";const where=x.place?`${x.area}：${x.place}`:x.area;
+ return `<li><span class="rk${top?" top":""}">${rk}</span><span class="nm">${esc(x.name)}<small>${esc(where)}</small></span><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(x.name+" 石垣")}${pid}" target="_blank" rel="noopener">地図</a></li>`}
 function render(){const d=D[cat];
  document.querySelectorAll("#cats button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===cat));
  if(!d){document.getElementById("h").textContent="";document.getElementById("list").innerHTML='<li class="err">データを読み込めませんでした。時間をおいて再読み込みしてください。</li>';return}
@@ -58,8 +62,8 @@ function render(){const d=D[cat];
  document.getElementById("h").textContent=`石垣島 ${d.label} ベスト${r.length}`+(area==="全域"?"":`（${area}）`);
  document.getElementById("cut").textContent=`対象：Googleマップの口コミ${d.min_reviews}件以上の店｜${jp(d.asof)}時点`;
  document.getElementById("src").textContent=jp(d.asof);
- document.getElementById("list").innerHTML=r.map((x,j)=>{const pid=x.place_id?`&amp;query_place_id=${esc(x.place_id)}`:"";const where=x.place?`${x.area}：${x.place}`:x.area;
-  return `<li><span class="rk${j<3?" top":""}">${j+1}</span><span class="nm">${esc(x.name)}<small>${esc(where)}</small></span><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(x.name+" 石垣")}${pid}" target="_blank" rel="noopener">地図</a></li>`}).join("");
+ document.getElementById("list").innerHTML=r.map((x,j)=>row(x,j+1,j<3)).join("");
+ const pk=d.pickup;document.getElementById("pick").innerHTML=pk&&(area==="全域"||pk.area===area)?`<div class="pick"><h3>注目の新顔</h3><ol>${row(pk,"★",true)}</ol><p>ベスト10とは別枠。${esc(pk.rule||"")}</p></div>`:"";
  document.getElementById("note").textContent=r.length?"":"このエリアに対象店はありません";
  try{history.replaceState(null,"","#"+cat)}catch(e){}}
 document.getElementById("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;area="全域";render()}});
