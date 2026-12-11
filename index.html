@@ -33,7 +33,7 @@ footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}
 .err{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 </style></head><body>
 <header><div class="wrap"><nav class="langs" role="group" aria-label="言語 / Language" id="langs"><button data-l="ja" lang="ja" aria-pressed="true">日本語</button><button data-l="en" lang="en" aria-pressed="false">English</button><button data-l="zh" lang="zh-Hant" aria-pressed="false">繁體中文</button><button data-l="ko" lang="ko" aria-pressed="false">한국어</button></nav><div class="brand" id="brand">石垣島、どっち？</div><h1 id="h1">石垣島<br>グルメ・ビーチ<br>宿・体験</h1><div class="asof" id="asof">部門ごとに毎週更新</div></div></header>
-<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button><button data-c="beach" aria-pressed="false">ビーチ</button><button data-c="hotel" aria-pressed="false">ホテル・リゾート</button><button data-c="yado" aria-pressed="false">民宿・小さな宿</button><button data-c="taiken" aria-pressed="false">体験</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
+<main class="wrap"><nav role="group" aria-label="部門" id="cats"><button data-c="soba" aria-pressed="true">そば</button><button data-c="yaki" aria-pressed="false">焼肉・ステーキ</button><button data-c="izakaya" aria-pressed="false">居酒屋</button><button data-c="yoshoku" aria-pressed="false">イタリアン・ビストロ・フレンチ</button><button data-c="chuka" aria-pressed="false">町中華・定食</button><button data-c="cafe" aria-pressed="false">カフェ</button><button data-c="bar" aria-pressed="false">バー</button><button data-c="beach" aria-pressed="false">ビーチ</button><button data-c="hotel" aria-pressed="false">ホテル・リゾート</button><button data-c="yado" aria-pressed="false">民宿・小さな宿</button><button data-c="taiken" aria-pressed="false">体験</button></nav><nav role="group" aria-label="エリア" id="areas" class="areas"></nav><section class="cat"><h2 id="h"></h2><p class="cut" id="cut"></p><ol id="list"></ol><p class="cut" id="note"></p><div id="pick"></div></section></main>
 <footer class="wrap"><div id="foot">
 <p>ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り。</p>
 <p>出典：Googleマップをもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。</p>
@@ -43,7 +43,7 @@ footer{margin:28px 0 40px;font-size:13px;color:var(--sub)}footer p{margin:6px 0}
 <script>{
 // 順位・一覧データは data/<部門>.json、翻訳は data/i18n.json、店名の訳は data/names.json。
 // 毎週の更新は data/<部門>.json だけを書き換える（訳がない言葉は日本語のまま表示される）。
-const CATS=["soba","yaki","izakaya","yoshoku","chuka","cafe","beach","hotel","yado","taiken"],AREA_ORDER=["市街地","白保","宮良","大浜","米原・川平","西部","北部","北部（伊原間・平久保）"],LANGS=["ja","en","zh","ko"];
+const CATS=["soba","yaki","izakaya","yoshoku","chuka","cafe","bar","beach","hotel","yado","taiken"],AREA_ORDER=["市街地","白保","宮良","大浜","米原・川平","西部","北部","北部（伊原間・平久保）"],LANGS=["ja","en","zh","ko"];
 const ALL_A="*all",ALL_T="*all";
 const D={};let I={},NM={},cat="soba",area=ALL_A,type=ALL_T,lang="ja";
 const $=id=>document.getElementById(id);
