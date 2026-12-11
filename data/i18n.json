@@ -93,7 +93,7 @@
   "yoshoku": {"en": "Italian, Bistro & French", "zh": "義式・小酒館・法式", "ko": "이탈리안・비스트로・프렌치"},
   "chuka": {"en": "Chinese & Set Meals", "zh": "中華料理・定食", "ko": "중화요리・정식"},
   "cafe": {"en": "Cafés", "zh": "咖啡廳", "ko": "카페"},
-  "bar": {"en": "Bars", "zh": "酒吧", "ko": "바"},
+  "bar": {"en": "Bars & Snack Bars", "zh": "酒吧・スナック（日式小酒館）", "ko": "바・스낵바"},
   "beach": {"en": "Beaches", "zh": "海灘", "ko": "해변"},
   "hotel": {"en": "Hotels & Resorts", "zh": "飯店・度假村", "ko": "호텔・리조트"},
   "yado": {"en": "Guesthouses & Small Inns", "zh": "民宿・小旅館", "ko": "민박・작은 숙소"},
