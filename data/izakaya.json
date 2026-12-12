@@ -2,82 +2,602 @@
  "category": "izakaya",
  "label": "居酒屋",
  "min_reviews": 100,
- "asof": "2026-12-06",
+ "asof": "2026-12-12",
  "items": [
   {
+   "rank": 1,
+   "name": "酒場lenpa",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJwWWkMYYLYDQR_yE9DjUBwn8"
+  },
+  {
+   "rank": 2,
    "name": "つる商店",
    "area": "市街地",
+   "place": "石垣",
    "place_id": "ChIJv76MMW0LYDQR1TS7_ApjSK0"
   },
   {
-   "name": "Ishigaki Tuna",
+   "rank": 3,
+   "name": "酒処 鷹",
    "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJ2b96eG8LYDQRdw0oDAf7zfs"
+  },
+  {
+   "rank": 4,
+   "name": "サザンクラウン",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJgzAuFwB1YDQRKC1ar4alGCA"
+  },
+  {
+   "rank": 5,
+   "name": "石垣生まぐろと銀しゃり食堂つーなー",
+   "area": "市街地",
+   "place": "真栄里",
    "place_id": "ChIJeTX1Q5gLYDQRv7HvYXwycUE"
   },
   {
+   "rank": 6,
+   "name": "濵 川平",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJ-_qqgJHdXzQRhW53yEQ_RMc"
+  },
+  {
+   "rank": 7,
+   "name": "73バル",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJYaXvDdILYDQR63Y-47nsdsQ"
+  },
+  {
+   "rank": 8,
+   "name": "寿司海鮮料理 あけぼの",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJK7lCbK0KYDQROaSkc_96jtc"
+  },
+  {
+   "rank": 9,
+   "name": "よるどーや",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJq2wRdq0KYDQRkY0l2jeMhxY"
+  },
+  {
+   "rank": 10,
+   "name": "やりすぎ居酒屋 ひの藏",
+   "area": "市街地",
+   "place": "平得",
+   "place_id": "ChIJ7xLMP54LYDQR2pmSVHpZaWA"
+  },
+  {
+   "rank": 11,
+   "name": "石垣島 MARUYAKI",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJqTq2FGcLYDQR77EUv62pcGk"
+  },
+  {
+   "rank": 12,
+   "name": "島料理うらさき",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJu9qz7q0KYDQRz2x86Uvv9MQ"
+  },
+  {
+   "rank": 13,
+   "name": "八重山そば酒場 東風平",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJC3sRH38LYDQR-sAYE0x02tk"
+  },
+  {
+   "rank": 14,
+   "name": "居酒屋浦島太郎 石垣島店",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJ2THq6EALYDQRAHB1S0YAFz8"
+  },
+  {
+   "rank": 15,
    "name": "島唄三線ライブ×島豚しゃぶしゃぶ あぐー家",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJaTTKYdsLYDQRoxdpSIlXGOY"
   },
   {
+   "rank": 16,
+   "name": "三線ライブ居酒屋 祭歌",
+   "area": "市街地",
+   "place": "八島町",
+   "place_id": "ChIJ7QKXHTQLYDQR0e_G2PaMQys"
+  },
+  {
+   "rank": 17,
+   "name": "島料理 やふぁやふぁ",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJyz41kE0LYDQRGbSY6W6qARA"
+  },
+  {
+   "rank": 18,
+   "name": "はなれラーメン居酒屋 鎌倉",
+   "area": "市街地",
+   "place": "平得",
+   "place_id": "ChIJkbmzldsLYDQRNqGcxzu88K8"
+  },
+  {
+   "rank": 19,
+   "name": "ひとし 石敢當店",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJs8T_e64KYDQRiUKvQg-kMN8"
+  },
+  {
+   "rank": 20,
    "name": "島酒場 DON DON",
    "area": "市街地",
+   "place": "美崎町",
    "place_id": "ChIJv8KlzsMLYDQRJWlm6KzC2QY"
   },
   {
+   "rank": 21,
+   "name": "島の食べものや南風 ぱいかじ",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJKd455q0KYDQR7FRS4jnkVDQ"
+  },
+  {
+   "rank": 22,
    "name": "石垣島居酒屋ゆたしく",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJf-r-RHsLYDQRNcsNU46q-rQ"
   },
   {
+   "rank": 23,
+   "name": "肴座 円陣 エンジン",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJnfqigrcLYDQRK3X9REcz2IE"
+  },
+  {
+   "rank": 24,
+   "name": "鮨・島居酒屋 じごろ石垣",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJLY-OADQLYDQRwlgRXCWvsQc"
+  },
+  {
+   "rank": 25,
+   "name": "個室完備 大衆とり酒場 とりいちず 石垣島店",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ1aeaTgALYDQR0X01vdhfJx4"
+  },
+  {
+   "rank": 26,
+   "name": "錦",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJuz6Qba0KYDQREaqvl9FwT-M"
+  },
+  {
+   "rank": 27,
+   "name": "島のごちそう てぃんがーら",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJ4RriPz8LYDQRv5HdobiLd8I"
+  },
+  {
+   "rank": 28,
+   "name": "石垣島炭火焼牛串&ホルモン ふじた",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJpd0EoH8LYDQR-_Hg2znxJS4"
+  },
+  {
+   "rank": 29,
+   "name": "はいさい",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJMZvxwa0KYDQR99YM_ZPfhS8"
+  },
+  {
+   "rank": 30,
+   "name": "酒肴屋迷亭",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJmf0-96wKYDQRaagwklXLgRI"
+  },
+  {
+   "rank": 31,
+   "name": "石垣 食堂 酒晴",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ9bcqKj4LYDQRkgpMepIGLus"
+  },
+  {
+   "rank": 32,
+   "name": "あずさ丸",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJk4gtT1R1YDQRuZXF_dfAg9Q"
+  },
+  {
+   "rank": 33,
+   "name": "Smile Kitchen でれすけ",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJ6873W64KYDQRk3IR6Fic4Kk"
+  },
+  {
+   "rank": 34,
    "name": "島の居酒屋 石垣ブルー",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJweXwwa0KYDQR0sp0O8ngnME"
   },
   {
-   "name": "Hitoshi Main Branch",
+   "rank": 35,
+   "name": "焼き鳥ＭＡＲＵ",
    "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ-Q5ndK0KYDQRivjUVxi-Mcg"
+  },
+  {
+   "rank": 36,
+   "name": "沖縄のお酒とみやぶたゆい",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJ4fOw4pPdXzQRIV1nxdPN2vU"
+  },
+  {
+   "rank": 37,
+   "name": "ひとし 本店",
+   "area": "市街地",
+   "place": "新栄町",
    "place_id": "ChIJlVOIV1N1YDQR_QTqj3TEv70"
   },
   {
+   "rank": 38,
    "name": "あじまー商店",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJqeh-nm0LYDQR7Gr9P3rizTM"
   },
   {
+   "rank": 39,
    "name": "島料理 とんでみーな",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJaR0lgf8LYDQRfp5Jm_gDSrk"
   },
   {
+   "rank": 40,
+   "name": "居酒屋 八重山村",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJgVbMCq0KYDQRdBnLCCJHIr8"
+  },
+  {
+   "rank": 41,
    "name": "石垣島 ぎょうざ家心心",
    "area": "市街地",
+   "place": "石垣",
    "place_id": "ChIJ818y5akKYDQRejgcdofFSfo"
   },
   {
-   "name": "Usagiya",
+   "rank": 42,
+   "name": "晴れる屋",
    "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJtfiiUqwKYDQR_OhHZl81AUs"
+  },
+  {
+   "rank": 43,
+   "name": "海人居酒屋 源 海人めし店",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJCQ34NawKYDQR_7sttu6Qpsg"
+  },
+  {
+   "rank": 44,
+   "name": "割烹居酒屋 一龍",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJZZwtfK0KYDQRY0lgZN1aSRQ"
+  },
+  {
+   "rank": 45,
+   "name": "とり琉",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ10-Im60KYDQRHtXN-wDAbkU"
+  },
+  {
+   "rank": 46,
+   "name": "居酒屋 ゆくい",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJfVd4d60KYDQRVxUiobWpMeA"
+  },
+  {
+   "rank": 47,
+   "name": "うさぎや石垣本店",
+   "area": "市街地",
+   "place": "石垣",
    "place_id": "ChIJYxgVrK0KYDQRp-S7g2m8jg4"
   },
   {
-   "name": "adan-tei",
+   "rank": 48,
+   "name": "えいこ鮮魚店",
    "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJuXNAjlR1YDQR9XqZhUd7pBg"
+  },
+  {
+   "rank": 49,
+   "name": "島料理居酒屋 あだん亭",
+   "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJbebKS6gKYDQRcUgqc1sBxPU"
   },
   {
-   "name": "石垣のごちそう てぃんがーら大川店",
+   "rank": 50,
+   "name": "島唄三線ライブ居酒屋 結風(ゆいかじ)",
    "area": "市街地",
-   "place_id": "ChIJ8ZY_YuYLYDQRxFINR8GDvos"
+   "place": "美崎町",
+   "place_id": "ChIJu5Coo60KYDQR3EKUtomMOSI"
   },
   {
+   "rank": 51,
+   "name": "うさぎや 新館",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJhSaDlK0KYDQRLjPumSNCc8k"
+  },
+  {
+   "rank": 52,
+   "name": "島料理 あっき",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJodlfm1J1YDQRLgdN_X3U9tE"
+  },
+  {
+   "rank": 53,
+   "name": "ライブ居酒屋 うりずん",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJgYr0aq0KYDQRLcOuZLAceTg"
+  },
+  {
+   "rank": 54,
+   "name": "なかゆくい",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJbZpsmK0KYDQRJ2UnFuH3_LU"
+  },
+  {
+   "rank": 55,
+   "name": "源 平得店",
+   "area": "市街地",
+   "place": "平得",
+   "place_id": "ChIJP4pEM6IKYDQR3FP1Jg2YvX4"
+  },
+  {
+   "rank": 56,
+   "name": "一歩一歩",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJux0xg60KYDQRQ3IeIKFEszE"
+  },
+  {
+   "rank": 57,
+   "name": "舟蔵の里",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJrUO-u4rfXzQRUS9LXZEJ3vo"
+  },
+  {
+   "rank": 58,
+   "name": "石垣牛と海鮮の店 てっぺん",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJF7L_UawKYDQRxGwL86rbTic"
+  },
+  {
+   "rank": 59,
+   "name": "海鮮館どてっぺん",
+   "area": "市街地",
+   "place": "八島町",
+   "place_id": "ChIJvbRHY7oKYDQRZvdqLcOxsXQ"
+  },
+  {
+   "rank": 60,
+   "name": "パイヌシマ(南の島)",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJPy6W660KYDQROQK0N-5YwLQ"
+  },
+  {
+   "rank": 61,
+   "name": "せんべろ風土",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJux0xg60KYDQR3AvNzaNyYg4"
+  },
+  {
+   "rank": 62,
+   "name": "海人居酒屋 源 美崎店",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJibuk4KwKYDQRc43cxYmRiOg"
+  },
+  {
+   "rank": 63,
+   "name": "居酒屋かぁらや",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJXy3QrCELYDQRC23rzWfPk_k"
+  },
+  {
+   "rank": 64,
+   "name": "森の賢者",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJ55bmrVR1YDQRydG1Vi8n3Lw"
+  },
+  {
+   "rank": 65,
+   "name": "はなんまや",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJzdyOpLEKYDQR5MVQKlJIY7g"
+  },
+  {
+   "rank": 66,
+   "name": "琉球Food&Bar 磊風八 らいふうや",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJA62Tfq0KYDQRtaoxbqcavsA"
+  },
+  {
+   "rank": 67,
+   "name": "海人居酒屋 なつや",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJFUjqd60KYDQR029RR9CaewY"
+  },
+  {
+   "rank": 68,
    "name": "沖縄居酒家 石垣島",
    "area": "市街地",
+   "place": "石垣",
    "place_id": "ChIJJUg0heoLYDQRm_Go0ATu45I"
   },
   {
+   "rank": 69,
+   "name": "石垣牛と海鮮の店 こてっぺん",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJMSsPc60KYDQR4dYvE2z5TR0"
+  },
+  {
+   "rank": 70,
+   "name": "鰓呼吸 石垣島 美崎町店",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJBamYYa0KYDQRrw-EACBjp3g"
+  },
+  {
+   "rank": 71,
    "name": "海人居酒屋 源 総本店",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJCQ34NawKYDQRtBLHfwP96ic"
+  },
+  {
+   "rank": 72,
+   "name": "居酒屋まるさ本店",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJ9fpcB6oKYDQRJMoFTb8NsBk"
+  },
+  {
+   "rank": 73,
+   "name": "大衆酒場 魚仁",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJrR7iV6wKYDQRwHQ-aA_0FW0"
+  },
+  {
+   "rank": 74,
+   "name": "海人居酒屋 源 新栄店",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJUWIoOgJ1YDQRGxsXzCGavqw"
+  },
+  {
+   "rank": 75,
+   "name": "居酒屋 海八",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJJwWQZK0KYDQRT2w3Z0a5XaI"
+  },
+  {
+   "rank": 76,
+   "name": "海物語 石垣島店",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJo2W3MHQLYDQRIBjEGmQrk-8"
+  },
+  {
+   "rank": 77,
+   "name": "豊年満作 石垣店",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ60YwC60KYDQRQTbW1LDZvbU"
+  },
+  {
+   "rank": 78,
+   "name": "琉球の爺",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJk0jXw1J1YDQRGkhmSrMxsPk"
+  },
+  {
+   "rank": 79,
+   "name": "ちねんや～新川店",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJ-ZZTGbd1YDQRiih_6sFjaCU"
+  },
+  {
+   "rank": 80,
+   "name": "やいま家庭料理 さつき",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ7ZHVYq0KYDQRh3jyQ2fSMz4"
+  },
+  {
+   "rank": 81,
+   "name": "海鮮居酒屋 魚礁(パヤオ)",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJqx6-yawKYDQR6GycLU1l078"
+  },
+  {
+   "rank": 82,
+   "name": "海鮮・肉料理あきら",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJsaAgDa0KYDQRkBSyr9h66tM"
+  },
+  {
+   "rank": 83,
+   "name": "島人ダイニング たらじ",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ_QAqc60KYDQRDbtXJuZjhUs"
+  },
+  {
+   "rank": 84,
+   "name": "いちばんざぁ",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJY8pIQIMKYDQR_7kSit-tuYI"
   }
- ]
+ ],
+ "pickup": {
+  "name": "すし酒場いい田_うみがめ食堂",
+  "area": "米原・川平",
+  "place": "川平",
+  "place_id": "ChIJC4JgTgDdXzQRLmk13G20hXs",
+  "rule": "口コミ50〜99件・★4.5以上から★最上位の1つ"
+ }
 }
