@@ -2,6 +2,371 @@
  "category": "hotel",
  "label": "ホテル・リゾート",
  "min_reviews": 100,
- "asof": "",
- "items": []
+ "asof": "2026-12-12",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Blue Ocean Resort Ishigakijima",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJpWYDCIfnXzQR8FrpjBeWRuk"
+  },
+  {
+   "rank": 2,
+   "name": "リトルマーメイド石垣島",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJu2hMtFR1YDQRktLILT6CMcs"
+  },
+  {
+   "rank": 3,
+   "name": "Lulaliya（るらりや）",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJnTbFFpLdXzQRtq8A2VfupzI"
+  },
+  {
+   "rank": 4,
+   "name": "クラブメッド 石垣島",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJ48YLG5LdXzQRp7NDx8svm2o"
+  },
+  {
+   "rank": 5,
+   "name": "ザ・ビーチテラス ホテルアオ石垣",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJm7bJo6TfXzQRJ2hTklK9j_c"
+  },
+  {
+   "rank": 6,
+   "name": "Sky Ocean Ishigaki Family Run Eco Hotel",
+   "area": "米原・川平",
+   "place": "桴海",
+   "place_id": "ChIJq-7hJBHmXzQRQLBlYp6ZKq8"
+  },
+  {
+   "rank": 7,
+   "name": "seven x seven 石垣",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJ-1QjXAALYDQR2XO-aCz_1EE"
+  },
+  {
+   "rank": 8,
+   "name": "セブンカラーズ石垣島",
+   "area": "北部",
+   "place": "平久保",
+   "place_id": "ChIJPQvhJZntXzQR5xDMltiBYOk"
+  },
+  {
+   "rank": 9,
+   "name": "THE UBUFURU ISHIGAKI",
+   "area": "宮良",
+   "place": "",
+   "place_id": "ChIJwSWCPb_hXzQRKaHp7OXEdTU"
+  },
+  {
+   "rank": 10,
+   "name": "ねこと発酵 いのちのねどこ Holistic retreat coco",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJNcMUnITfXzQR7upx9cnbQbE"
+  },
+  {
+   "rank": 11,
+   "name": "コンフォートホテルERA石垣島",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJLdDWuCULYDQRyRg8fdfNOYA"
+  },
+  {
+   "rank": 12,
+   "name": "石垣島ホテルククル",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJyXNMkK0KYDQRjDeBpsE6cJM"
+  },
+  {
+   "rank": 13,
+   "name": "ホテルパティーナ石垣島",
+   "area": "市街地",
+   "place": "八島町",
+   "place_id": "ChIJ0cEedLEKYDQR50KMceleceU"
+  },
+  {
+   "rank": 14,
+   "name": "グランピングリゾート ヨーカブシ",
+   "area": "北部",
+   "place": "伊原間",
+   "place_id": "ChIJgzDGy3zvXzQRpsw5eyKecR4"
+  },
+  {
+   "rank": 15,
+   "name": "ナータビーチヴィラ",
+   "area": "北部",
+   "place": "伊原間",
+   "place_id": "ChIJx3hxlnPvXzQR2ix8sADxeoE"
+  },
+  {
+   "rank": 16,
+   "name": "ANA インターコンチネンタル 石垣リゾート",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJqefNd4MKYDQRr1Y25RGLo5M"
+  },
+  {
+   "rank": 17,
+   "name": "フサキビーチリゾート ホテル＆ヴィラズ",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJiQk2UpvfXzQR-r2e92IQxWE"
+  },
+  {
+   "rank": 18,
+   "name": "グランヴィリオリゾート石垣島",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJEbS_4YnfXzQRm_CLzpP-AX0"
+  },
+  {
+   "rank": 19,
+   "name": "ベッセルホテル石垣島",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJuV81nlJ1YDQRUWzHqVN__YY"
+  },
+  {
+   "rank": 20,
+   "name": "グランヴィリオリゾート石垣島 ヴィラガーデン",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJIQ7jAIrfXzQRYOtMznryKFo"
+  },
+  {
+   "rank": 21,
+   "name": "VIVOVIVA石垣島",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJLfFATlR1YDQRrAKlmP2cqgY"
+  },
+  {
+   "rank": 22,
+   "name": "ホテル十日三日(トゥカミーカ)",
+   "area": "市街地",
+   "place": "八島町",
+   "place_id": "ChIJnZvf8hILYDQRdbX7wD29f0g"
+  },
+  {
+   "rank": 23,
+   "name": "ホテル石垣島2020",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJ72cs7j3hXzQRocIAARcpkh4"
+  },
+  {
+   "rank": 24,
+   "name": "石垣シーサイドホテル",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJD9nBUaPdXzQRp2o2gA7FXJU"
+  },
+  {
+   "rank": 25,
+   "name": "石垣島ビーチホテルサンシャイン",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJ7934aYjfXzQRnkva0N7qCLY"
+  },
+  {
+   "rank": 26,
+   "name": "ホテルグランビュー石垣 The First 730",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJTfQP-a0KYDQR0yvwsXfp8Cc"
+  },
+  {
+   "rank": 27,
+   "name": "アートホテル石垣島",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJidDCdQLgXzQRR41xuC02Ego"
+  },
+  {
+   "rank": 28,
+   "name": "The BREAKFAST HOTEL PORTO石垣島",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJ6SoPJa4KYDQR6MdTNUzkT7c"
+  },
+  {
+   "rank": 29,
+   "name": "THE NEST ISHIGAKI",
+   "area": "宮良",
+   "place": "",
+   "place_id": "ChIJgRFuHb7hXzQRKjrGYd_ZmTQ"
+  },
+  {
+   "rank": 30,
+   "name": "THIRD石垣島",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJ54sKZaELYDQROxm4CRx-8ds"
+  },
+  {
+   "rank": 31,
+   "name": "ホテルエメラルドアイル石垣島",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJE2KXYa0KYDQRKpTp2gNuN84"
+  },
+  {
+   "rank": 32,
+   "name": "グランビュー石垣新川",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJkS359nF1YDQRO2GfGw6BFe0"
+  },
+  {
+   "rank": 33,
+   "name": "南の美ら花ホテルミヤヒラ",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJtbr1g7IKYDQRB2ECCSWCd6E"
+  },
+  {
+   "rank": 34,
+   "name": "The BREAKFAST HOTEL MARCHE石垣島",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJE7xeAWILYDQRykXieSvFK1w"
+  },
+  {
+   "rank": 35,
+   "name": "ホテルリゾートイン石垣島",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJfb2fQpwKYDQR4gOFdrR0DIg"
+  },
+  {
+   "rank": 36,
+   "name": "ネストホテル石垣マエサトビーチ",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJR1ISppwKYDQRMeTdiLobxtw"
+  },
+  {
+   "rank": 37,
+   "name": "ホテルチューリップ石垣島",
+   "area": "市街地",
+   "place": "八島町",
+   "place_id": "ChIJkYz2erEKYDQRp4YDJz5w3BI"
+  },
+  {
+   "rank": 38,
+   "name": "先島ビジネスホテル",
+   "area": "市街地",
+   "place": "八島町",
+   "place_id": "ChIJFVQoabEKYDQR6cvZeyYGCs4"
+  },
+  {
+   "rank": 39,
+   "name": "ホテル海邦石垣島",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJFf5B7QHgXzQRR0_1oyXqzYk"
+  },
+  {
+   "rank": 40,
+   "name": "東横INN石垣島",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJXwG_xU11YDQRfQ2eFEl45F4"
+  },
+  {
+   "rank": 41,
+   "name": "ルートイングランティア石垣",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJFcwIHFN1YDQR2B87_uMClgA"
+  },
+  {
+   "rank": 42,
+   "name": "ホテル イーストチャイナシー｜EN HOTEL Ishigaki",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJi40WG7IKYDQRAF8-9NvxGGw"
+  },
+  {
+   "rank": 43,
+   "name": "ホテルベルハーモニー石垣島",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJDQTIdq4KYDQRhavzYS2v3-A"
+  },
+  {
+   "rank": 44,
+   "name": "Mr.KINJO PRETTY CATS",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJD9G6rdp1YDQRqRV1tD0jf4I"
+  },
+  {
+   "rank": 45,
+   "name": "ホテル アビアンパナ 石垣島",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJG7wyuIoLYDQR8fOHOLUWhkM"
+  },
+  {
+   "rank": 46,
+   "name": "ホテルハッピーホリデー石垣島",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJS1fL-7EKYDQRH0DKaGrKED0"
+  },
+  {
+   "rank": 47,
+   "name": "Mr.KINJO GRAND CATS",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJwbfFC-B1YDQRoXqzQScWqzM"
+  },
+  {
+   "rank": 48,
+   "name": "アパホテル〈石垣島〉",
+   "area": "市街地",
+   "place": "八島町",
+   "place_id": "ChIJTZ-TgrEKYDQRgBBCw41NpQQ"
+  },
+  {
+   "rank": 49,
+   "name": "ホテルロイヤルマリンパレス石垣島",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJyV5s3fXfXzQRVLZJikrZ6-o"
+  },
+  {
+   "rank": 50,
+   "name": "ホテルピースアイランド石垣イン八島",
+   "area": "市街地",
+   "place": "八島町",
+   "place_id": "ChIJ2Q3rm7EKYDQR6C41RswwPfE"
+  },
+  {
+   "rank": 51,
+   "name": "ベストイン石垣島",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJjw9mVpsKYDQRW4C4dvGwuz4"
+  }
+ ],
+ "pickup": {
+  "name": "オーシャンビュー石垣 【Sora】 & 【Umi】",
+  "area": "米原・川平",
+  "place": "川平",
+  "place_id": "ChIJC3vMJmznXzQRw6ZcgfxMEcs",
+  "rule": "口コミ50〜99件・★4.5以上から★最上位の1つ"
+ }
 }
