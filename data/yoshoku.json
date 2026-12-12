@@ -2,57 +2,189 @@
  "category": "yoshoku",
  "label": "イタリアン・ビストロ・フレンチ",
  "min_reviews": 50,
- "asof": "2026-12-06",
+ "asof": "2026-12-12",
  "items": [
   {
+   "rank": 1,
    "name": "Kitchen Hono Buono",
    "area": "市街地",
+   "place": "新川",
    "place_id": "ChIJQWr0NHR1YDQRdh3IEOsqEgM"
   },
   {
+   "rank": 2,
    "name": "洋食やよしだ",
-   "area": "市街地",
+   "area": "大浜",
+   "place": "",
    "place_id": "ChIJNSRPSQDhXzQRisrCKhvrimg"
   },
   {
+   "rank": 3,
    "name": "Bistro DRAPEAU",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJK5WFxezhXzQRY0dKTPx5ymE"
   },
   {
+   "rank": 4,
    "name": "taverna pane salato",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJt0zJ38kLYDQRKwmLFcSLPZA"
   },
   {
+   "rank": 5,
    "name": "Pizzeria il Trecorde",
    "area": "市街地",
+   "place": "石垣",
    "place_id": "ChIJV7jCTawKYDQRylo33TBA33k"
   },
   {
+   "rank": 6,
    "name": "PIZZA DA TUTTI",
    "area": "白保",
+   "place": "",
    "place_id": "ChIJ2wjWUckLYDQR1-_62rhCegg"
   },
   {
+   "rank": 7,
+   "name": "石垣牛 CAFE LENTO",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJoUXITZ8LYDQR4lmZNweOJVU"
+  },
+  {
+   "rank": 8,
+   "name": "Est！Est！！Est！！！",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJV-U8uawKYDQRVPTlSenKBJc"
+  },
+  {
+   "rank": 9,
    "name": "ItaliCo",
    "area": "米原・川平",
+   "place": "崎枝",
    "place_id": "ChIJheh4G37eXzQR8BAXpr2fYzw"
   },
   {
-   "name": "BATIDA",
-   "area": "市街地",
-   "place_id": "ChIJoX2XAq0LYDQRGnlLHUnNIAA"
+   "rank": 10,
+   "name": "あんつく",
+   "area": "宮良",
+   "place": "",
+   "place_id": "ChIJG3QJcJzhXzQRuvzg6B9qK2s"
   },
   {
+   "rank": 11,
    "name": "rokusyo.",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJ_6uHff4LYDQRTurv8Ztv0Fs"
   },
   {
+   "rank": 12,
+   "name": "ウリウリカフェ",
+   "area": "北部",
+   "place": "伊原間",
+   "place_id": "ChIJX9JnOHrvXzQRzv3PDp2FZ-I"
+  },
+  {
+   "rank": 13,
+   "name": "Forestale Uno",
+   "area": "北部",
+   "place": "野底",
+   "place_id": "ChIJN6VYpqzoXzQRXVD4U4bMbYQ"
+  },
+  {
+   "rank": 14,
+   "name": "BATIDA",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJoX2XAq0LYDQRGnlLHUnNIAA"
+  },
+  {
+   "rank": 15,
+   "name": "シェ・ミィーロ",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJpwyfa5wKYDQR0mno6z01eCk"
+  },
+  {
+   "rank": 16,
+   "name": "カフェラグナ",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJp5JE9ELnXzQR5Bpl9rCzsLU"
+  },
+  {
+   "rank": 17,
+   "name": "島イタリアンいゆ",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJ1ZyTvK0KYDQR5Fef4hGSoDo"
+  },
+  {
+   "rank": 18,
    "name": "島イタリアン クオーレ",
    "area": "市街地",
+   "place": "美崎町",
    "place_id": "ChIJlR7uZNgLYDQRvGVKn_7KRrg"
+  },
+  {
+   "rank": 19,
+   "name": "il pozzo",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJAQAsS6wKYDQRUuhbVOD2tAg"
+  },
+  {
+   "rank": 20,
+   "name": "無言花",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJIatsTKt1YDQRvnF4cJwmXaY"
+  },
+  {
+   "rank": 21,
+   "name": "石垣のごちそう てぃんがーら 大川店",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJ8ZY_YuYLYDQRxFINR8GDvos"
+  },
+  {
+   "rank": 22,
+   "name": "ガロパン",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJMetIfI7gXzQRIYt0MYruUsQ"
+  },
+  {
+   "rank": 23,
+   "name": "AZZURRA",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJ_6Wl2DwLYDQRoYyODmkO3ek"
+  },
+  {
+   "rank": 24,
+   "name": "ガロピーヌ・エ・ガロパン",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJn8LDc7cLYDQRM5ki2jjWths"
+  },
+  {
+   "rank": 25,
+   "name": "キジムナーの台所",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJZSlwzq0KYDQRzbTHYt0X9Lk"
   }
- ]
+ ],
+ "pickup": {
+  "name": "Bistro 木影",
+  "area": "市街地",
+  "place": "登野城",
+  "place_id": "ChIJu41UbAALYDQRAhaYpVitxis",
+  "rule": "口コミ25〜49件・★4.5以上から★最上位の1つ"
+ }
 }
