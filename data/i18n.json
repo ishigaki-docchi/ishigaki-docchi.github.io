@@ -44,6 +44,7 @@
  "footer": {
   "ja": [
    "ルール：Googleマップの評価が高い順（同じ評価なら口コミ数が多い順）。部門ごとに口コミ件数で足切り（イタリアン・ビストロ・フレンチは50件、他は100件以上）。",
+   "※★評価はGoogleマップ利用者による総合的な満足度（接客・価格・雰囲気などを含む）で、料理の味や食材の質だけを評価したものではありません。",
    "そば部門の対象：八重山そば・ソーキそば・牛そばなどを出していることが確認できた、そば店・食堂・定食屋・郷土料理店・レストラン。居酒屋・焼肉・ステーキ・グリル・カフェ・ラーメン（中華そば・まぜそば）と閉業した店は除く。",
    "ビーチ部門の対象：入場・利用に料金がかからないビーチ（ホテルが管理するビーチ、駐車料金などを払わないと入れないビーチは除く）。閉鎖中のビーチは除く。",
    "宿の部門：Googleマップの種別で分ける。ホテル・リゾートホテルは「ホテル・リゾート」（口コミ100件以上）、民宿・ゲストハウス・ペンション・貸別荘などは「民宿・小さな宿」（口コミ50件以上）。",
@@ -54,6 +55,7 @@
    "※運営者と関係のある店舗がランキング・一覧に入っている場合があります（全店同一ルールで掲載）。"],
   "en": [
    "Rules: places are sorted by Google Maps rating, highest first (ties are broken by number of reviews). Each category has a minimum number of reviews (50 for Italian, Bistro & French; 100 or more for the others).",
+   "* Star ratings reflect Google Maps users' overall satisfaction (including service, price and atmosphere), not only the taste of the food or the quality of ingredients.",
    "Yaeyama Soba: soba shops, diners, set-meal restaurants, local-cuisine restaurants and other restaurants confirmed to serve Yaeyama soba, soki soba, beef soba and similar dishes. Izakaya, yakiniku, steak, grill, café and ramen shops (chuka soba, mazesoba) and closed shops are excluded.",
    "Beaches: beaches with no admission or usage fee (beaches managed by hotels and beaches that require a parking or entry fee are excluded). Closed beaches are excluded.",
    "Accommodation: split by Google Maps type. Hotels and resort hotels are in \"Hotels & Resorts\" (100+ reviews); minshuku, guesthouses, pensions, vacation rentals and similar are in \"Guesthouses & Small Inns\" (50+ reviews).",
@@ -65,6 +67,7 @@
    "Place names are shown in Japanese, as on Google Maps. Tap \"Map\" to see each place in your language on Google Maps. Translations are for reference; the Japanese version prevails."],
   "zh": [
    "規則：依 Google 地圖評分由高至低排列（評分相同時，評論數較多者在前）。各類別設有評論數門檻（義式・小酒館・法式為50則，其他為100則以上）。",
+   "※評分為 Google 地圖使用者的整體滿意度（包含服務、價格、氣氛等），並非僅針對料理口味或食材品質的評價。",
    "八重山麵：經確認有供應八重山麵、軟骨排骨麵（ソーキそば）、牛肉麵等的麵店、食堂、定食店、鄉土料理店與餐廳。不含居酒屋、燒肉、牛排、燒烤、咖啡廳、拉麵（中華麵・拌麵）店及已歇業的店家。",
    "海灘：入場與使用皆免費的海灘（不含飯店管理的海灘，以及須支付停車費等費用才能進入的海灘）。不含封閉中的海灘。",
    "住宿：依 Google 地圖的類型區分。飯店・度假飯店列入「飯店・度假村」（評論100則以上）；民宿・青年旅館・家庭式旅館・包棟別墅等列入「民宿・小旅館」（評論50則以上）。",
@@ -76,6 +79,7 @@
    "店名以 Google 地圖上的日文名稱顯示。點選「地圖」即可在 Google 地圖以您的語言查看各店資訊。翻譯僅供參考，內容以日文版為準。"],
   "ko": [
    "규칙: 구글 지도 평점이 높은 순 (평점이 같으면 리뷰 수가 많은 순). 카테고리마다 리뷰 수 기준이 있습니다 (이탈리안・비스트로・프렌치는 50개, 그 외는 100개 이상).",
+   "※ 평점은 구글 지도 이용자의 종합적인 만족도(서비스・가격・분위기 등 포함)이며, 음식의 맛이나 식재료의 품질만을 평가한 것은 아닙니다.",
    "야에야마 소바: 야에야마 소바・소키 소바・소고기 소바 등을 제공하는 것이 확인된 소바 가게・식당・정식집・향토 요리점・레스토랑. 이자카야・야키니쿠・스테이크・그릴・카페・라멘(주카소바・마제소바) 가게와 폐업한 가게는 제외합니다.",
    "해변: 입장료・이용료가 없는 해변 (호텔이 관리하는 해변, 주차비 등을 내야 들어갈 수 있는 해변은 제외). 폐쇄 중인 해변은 제외합니다.",
    "숙소: 구글 지도의 유형으로 나눕니다. 호텔・리조트 호텔은 '호텔・리조트'(리뷰 100개 이상), 민박・게스트하우스・펜션・별장 등은 '민박・작은 숙소'(리뷰 50개 이상).",
