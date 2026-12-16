@@ -2,77 +2,182 @@
  "category": "soba",
  "label": "そば",
  "min_reviews": 100,
- "asof": "2026-12-09",
+ "asof": "2026-12-16",
  "items": [
   {
    "rank": 1,
+   "name": "ゴリハズキッチン石垣島本店",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJ_1I_HQALYDQRBwSMro3nM7o"
+  },
+  {
+   "rank": 2,
+   "name": "喫茶ダイヤ",
+   "area": "北部",
+   "place": "伊原間",
+   "place_id": "ChIJ74C--r_vXzQRuQpL7r4dnBQ"
+  },
+  {
+   "rank": 3,
+   "name": "カフェランチゆうな",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJxZ2bPgALYDQRA-m07zLD5NM"
+  },
+  {
+   "rank": 4,
    "name": "やまむらし",
    "area": "白保",
    "place": "",
    "place_id": "ChIJMWkRfqLhXzQRA0JOe3MUwPw"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "name": "WAAP TABLE",
    "area": "北部",
    "place": "平久保",
    "place_id": "ChIJFR0DwqTtXzQRBjG1_1skW3Q"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "name": "ソーキそばのお店 てぃんが～ら",
    "area": "北部",
    "place": "伊原間",
    "place_id": "ChIJ-dXrfRPvXzQRlezHuauGEUQ"
   },
   {
-   "rank": 4,
-   "name": "ダイニング英（はなぶさ）",
-   "area": "白保",
+   "rank": 7,
+   "name": "お食事処 珈琲亭",
+   "area": "市街地",
    "place": "",
-   "place_id": "ChIJQ9gY4YThXzQRBmqggfhtteI"
+   "place_id": "ChIJwX1ZC6MKYDQRXq-c4bD9HLM"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "name": "そば処 皐",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJ73PV6iULYDQRAn1oLXc5iw8"
   },
   {
-   "rank": 6,
+   "rank": 9,
+   "name": "ダイニング英（はなぶさ）",
+   "area": "白保",
+   "place": "",
+   "place_id": "ChIJQ9gY4YThXzQRBmqggfhtteI"
+  },
+  {
+   "rank": 10,
    "name": "八重山そば酒場 東風平",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJC3sRH38LYDQR-sAYE0x02tk"
   },
   {
-   "rank": 7,
+   "rank": 11,
+   "name": "美ちゅら",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJFT_-xvffXzQRZJM87PXQArQ"
+  },
+  {
+   "rank": 12,
    "name": "キッチンみさき",
    "area": "北部",
    "place": "野底",
    "place_id": "ChIJ0fDWoFrnXzQRFTZqBEU8LXI"
   },
   {
-   "rank": 8,
+   "rank": 13,
+   "name": "味処 岩",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJxckRMqwKYDQRaU787rE6gbE"
+  },
+  {
+   "rank": 14,
    "name": "茶房 うふた",
    "area": "米原・川平",
    "place": "桴海",
    "place_id": "ChIJO2JpVEDnXzQRXHk44XhF9oc"
   },
   {
-   "rank": 9,
+   "rank": 15,
    "name": "カフェ石垣島笑顔の畑",
    "area": "宮良",
    "place": "",
    "place_id": "ChIJw2YJA5jhXzQRK0p_c04qojg"
   },
   {
-   "rank": 10,
+   "rank": 16,
    "name": "オアシス",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJoUJtzCgLYDQRIEm74I_U0zY"
+  },
+  {
+   "rank": 17,
+   "name": "ふくよかぁ～",
+   "area": "宮良",
+   "place": "",
+   "place_id": "ChIJ-9qrbQzhXzQRaHoXCN9t8k0"
+  },
+  {
+   "rank": 18,
+   "name": "八重山そば処 来夏世",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJ94MFgqkKYDQRWoiL5AsVoTI"
+  },
+  {
+   "rank": 19,
+   "name": "八重山そば 平良商店",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJVWQBZ7AKYDQRy2MW5ZDOIns"
+  },
+  {
+   "rank": 20,
+   "name": "八重山そば製麺所×石垣島麺処",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJK1CADDwLYDQRTXeOX8RwR_c"
+  },
+  {
+   "rank": 21,
+   "name": "キミ食堂",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJ51_XeqYKYDQRM8oWGoH9n8o"
+  },
+  {
+   "rank": 22,
+   "name": "八重山そば みやら製麺",
+   "area": "市街地",
+   "place": "",
+   "place_id": ""
+  },
+  {
+   "rank": 23,
+   "name": "島そば一番地",
+   "area": "市街地",
+   "place": "",
+   "place_id": "ChIJw9Corq0KYDQRqBP99YnaA60"
+  },
+  {
+   "rank": 24,
+   "name": "八重山嘉とそば",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJO300AEHnXzQRpnycHYhbss0"
   }
- ]
+ ],
+ "pickup": {
+  "name": "上藤（ジョウトウ）",
+  "area": "米原・川平",
+  "place": "桴海",
+  "place_id": "ChIJg3Gd69PnXzQRFU5aSLNtocs",
+  "rule": "口コミ50〜99件・★4.5以上から★最上位の1つ"
+ }
 }
