@@ -1,0 +1,86 @@
+{
+ "category": "hike",
+ "label": "ハイキング（番外編）",
+ "mode": "list",
+ "min_reviews": 20,
+ "min_items": 5,
+ "types": [
+  "山・展望",
+  "森・遊歩道",
+  "エコロード"
+ ],
+ "asof": "2026-12-18",
+ "items": [
+  {
+   "order": 1,
+   "name": "県営バンナ公園",
+   "area": "市街地",
+   "place": "登野城",
+   "types": [
+    "山・展望",
+    "森・遊歩道"
+   ],
+   "place_id": "ChIJWYVdQQvgXzQRVDLc2zjz43M"
+  },
+  {
+   "order": 2,
+   "name": "大見謝ロードパーク",
+   "area": "北部",
+   "place": "高那",
+   "types": [
+    "森・遊歩道"
+   ],
+   "place_id": "ChIJPZHtnD1_YDQRiemVTHgiQk8"
+  },
+  {
+   "order": 3,
+   "name": "野底マーペー（野底岳）",
+   "area": "北部",
+   "place": "野底",
+   "types": [
+    "山・展望"
+   ],
+   "place_id": "ChIJHYMyVfjlXzQRb-Z2ViRtjXk"
+  },
+  {
+   "order": 4,
+   "name": "屋良部岳",
+   "area": "米原・川平",
+   "place": "崎枝",
+   "types": [
+    "山・展望"
+   ],
+   "place_id": "ChIJcYVJXXXfXzQR4BNI9yIT9d8"
+  },
+  {
+   "order": 5,
+   "name": "米原のヤエヤマヤシ群落",
+   "area": "米原・川平",
+   "place": "桴海",
+   "types": [
+    "森・遊歩道"
+   ],
+   "place_id": "ChIJ6WxXUwDnXzQRj2usJNW9vaE"
+  },
+  {
+   "order": 6,
+   "name": "於茂登岳",
+   "area": "米原・川平",
+   "place": "桴海",
+   "types": [
+    "山・展望"
+   ],
+   "place_id": "ChIJ_fKRBzPnXzQRpgT9RSDMlcU"
+  },
+  {
+   "order": 7,
+   "name": "平久保半島エコロード",
+   "area": "北部",
+   "place": "平久保",
+   "types": [
+    "エコロード"
+   ],
+   "place_id": "ChIJW6YNOp3vXzQRTshIEqQMcA0"
+  }
+ ]
+}
