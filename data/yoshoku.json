@@ -2,7 +2,7 @@
  "category": "yoshoku",
  "label": "イタリアン・ビストロ・フレンチ",
  "min_reviews": 50,
- "asof": "2026-12-12",
+ "asof": "2026-12-19",
  "items": [
   {
    "rank": 1,
@@ -69,38 +69,38 @@
   },
   {
    "rank": 10,
+   "name": "BATIDA",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJoX2XAq0LYDQRGnlLHUnNIAA"
+  },
+  {
+   "rank": 11,
    "name": "あんつく",
    "area": "宮良",
    "place": "",
    "place_id": "ChIJG3QJcJzhXzQRuvzg6B9qK2s"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "rokusyo.",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJ_6uHff4LYDQRTurv8Ztv0Fs"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "ウリウリカフェ",
    "area": "北部",
    "place": "伊原間",
    "place_id": "ChIJX9JnOHrvXzQRzv3PDp2FZ-I"
   },
   {
-   "rank": 13,
+   "rank": 14,
    "name": "Forestale Uno",
    "area": "北部",
    "place": "野底",
    "place_id": "ChIJN6VYpqzoXzQRXVD4U4bMbYQ"
-  },
-  {
-   "rank": 14,
-   "name": "BATIDA",
-   "area": "市街地",
-   "place": "真栄里",
-   "place_id": "ChIJoX2XAq0LYDQRGnlLHUnNIAA"
   },
   {
    "rank": 15,
@@ -153,31 +153,59 @@
   },
   {
    "rank": 22,
+   "name": "マエリスタ",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJ51xXiYIKYDQRD7UhksdnCEU"
+  },
+  {
+   "rank": 23,
    "name": "ガロパン",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJMetIfI7gXzQRIYt0MYruUsQ"
   },
   {
-   "rank": 23,
+   "rank": 24,
+   "name": "730 COURT",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJX4Nt8a0KYDQRJVUbY9v3bIs"
+  },
+  {
+   "rank": 25,
+   "name": "ピザーラ 石垣店",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJSeiB2AHgXzQRAyvhzuwW9Eo"
+  },
+  {
+   "rank": 26,
    "name": "AZZURRA",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJ_6Wl2DwLYDQRoYyODmkO3ek"
   },
   {
-   "rank": 24,
+   "rank": 27,
    "name": "ガロピーヌ・エ・ガロパン",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJn8LDc7cLYDQRM5ki2jjWths"
   },
   {
-   "rank": 25,
+   "rank": 28,
    "name": "キジムナーの台所",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJZSlwzq0KYDQRzbTHYt0X9Lk"
+  },
+  {
+   "rank": 29,
+   "name": "ドミノ・ピザ 石垣店",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJ3cBmqhQLYDQRDXp7tQsU4Xk"
   }
  ],
  "pickup": {
