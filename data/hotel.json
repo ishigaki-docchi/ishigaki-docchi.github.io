@@ -2,7 +2,7 @@
  "category": "hotel",
  "label": "ホテル・リゾート",
  "min_reviews": 100,
- "asof": "2026-12-12",
+ "asof": "2026-12-20",
  "items": [
   {
    "rank": 1,
@@ -160,31 +160,31 @@
   },
   {
    "rank": 23,
-   "name": "ホテル石垣島2020",
-   "area": "市街地",
-   "place": "真栄里",
-   "place_id": "ChIJ72cs7j3hXzQRocIAARcpkh4"
-  },
-  {
-   "rank": 24,
    "name": "石垣シーサイドホテル",
    "area": "米原・川平",
    "place": "川平",
    "place_id": "ChIJD9nBUaPdXzQRp2o2gA7FXJU"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "石垣島ビーチホテルサンシャイン",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJ7934aYjfXzQRnkva0N7qCLY"
   },
   {
-   "rank": 26,
+   "rank": 25,
    "name": "ホテルグランビュー石垣 The First 730",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJTfQP-a0KYDQR0yvwsXfp8Cc"
+  },
+  {
+   "rank": 26,
+   "name": "ホテル石垣島2020",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJ72cs7j3hXzQRocIAARcpkh4"
   },
   {
    "rank": 27,
