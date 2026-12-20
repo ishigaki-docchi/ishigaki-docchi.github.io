@@ -2,7 +2,7 @@
  "category": "chuka",
  "label": "町中華・定食",
  "min_reviews": 100,
- "asof": "2026-12-13",
+ "asof": "2026-12-20",
  "items": [
   {
    "rank": 1,
@@ -83,244 +83,237 @@
   },
   {
    "rank": 12,
-   "name": "明石食堂",
-   "area": "北部",
-   "place": "伊原間",
-   "place_id": "ChIJl6gni0LuXzQRh8z0C9_pMZ0"
-  },
-  {
-   "rank": 13,
-   "name": "キミ食堂",
-   "area": "市街地",
-   "place": "登野城",
-   "place_id": "ChIJ51_XeqYKYDQRM8oWGoH9n8o"
-  },
-  {
-   "rank": 14,
    "name": "ひまわり食堂",
    "area": "市街地",
    "place": "真栄里",
    "place_id": "ChIJ6QuLu7wKYDQRD08WimKyqxI"
   },
   {
-   "rank": 15,
+   "rank": 13,
    "name": "ヤスとカマーの店",
    "area": "白保",
    "place": "桃里",
    "place_id": "ChIJ88WoptvlXzQRbXZQLYfCtl4"
   },
   {
-   "rank": 16,
+   "rank": 14,
    "name": "もちの木食堂",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJ5dUyrWjfXzQRLxkX96G69k4"
   },
   {
-   "rank": 17,
+   "rank": 15,
    "name": "三川食堂",
    "area": "大浜",
    "place": "",
    "place_id": "ChIJ4e2hOPLhXzQRhxNX1kASNok"
   },
   {
-   "rank": 18,
+   "rank": 16,
    "name": "くわっちー食堂 春",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJI2ZKH4LfXzQR56cSRdtOIdA"
   },
   {
-   "rank": 19,
+   "rank": 17,
    "name": "米原食堂 Kitchen Yonehara",
    "area": "米原・川平",
    "place": "桴海",
    "place_id": "ChIJEe4C5nbnXzQRQJxGLsZbsgU"
   },
   {
-   "rank": 20,
+   "rank": 18,
    "name": "あらかわ食堂",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJh8y6RlZ1YDQRil83IP9oa7E"
   },
   {
-   "rank": 21,
+   "rank": 19,
    "name": "かぶさ食堂",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJbX8JF6UKYDQRb0V_oqPtW64"
   },
   {
-   "rank": 22,
+   "rank": 20,
+   "name": "キミ食堂",
+   "area": "市街地",
+   "place": "登野城",
+   "place_id": "ChIJ51_XeqYKYDQRM8oWGoH9n8o"
+  },
+  {
+   "rank": 21,
    "name": "あさからひるごはん",
    "area": "市街地",
    "place": "新栄町",
    "place_id": "ChIJJzLCo7J1YDQRR34wA1b3CCo"
   },
   {
-   "rank": 23,
+   "rank": 22,
    "name": "茶屋レストラン・ガーラ",
    "area": "市街地",
    "place": "八島町",
    "place_id": "ChIJnXuxubMKYDQReKHw3VjqVcQ"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "がや家",
    "area": "宮良",
    "place": "",
    "place_id": "ChIJJSHx45XhXzQRrKAwiUeFW00"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "知花食堂",
    "area": "米原・川平",
    "place": "桴海",
    "place_id": "ChIJ-9zCBa0KYDQR9_U29woLhbo"
   },
   {
-   "rank": 26,
+   "rank": 25,
    "name": "公園茶屋",
    "area": "米原・川平",
    "place": "川平",
    "place_id": "ChIJl8g1843dXzQRbdXAZ82FgDs"
   },
   {
-   "rank": 27,
-   "name": "新垣食堂",
-   "area": "北部",
-   "place": "伊原間",
-   "place_id": "ChIJDUSHEgnvXzQRKr4TWFpTniY"
-  },
-  {
-   "rank": 28,
+   "rank": 26,
    "name": "白保食堂",
    "area": "白保",
    "place": "",
    "place_id": "ChIJX7Pzx4vhXzQRD4FqN3eVaf0"
   },
   {
-   "rank": 29,
+   "rank": 27,
    "name": "中国飯店 大富",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJwRQBlboKYDQRsoO9iJ8P7tM"
   },
   {
-   "rank": 30,
+   "rank": 28,
    "name": "高さんの店",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJd22dWa4KYDQRzn1bik4M3Vo"
   },
   {
-   "rank": 31,
+   "rank": 29,
    "name": "船越漁港 船越屋食堂",
    "area": "北部",
    "place": "伊原間",
    "place_id": "ChIJQ4Ycsw3vXzQR9ZJlynAQm8w"
   },
   {
-   "rank": 32,
+   "rank": 30,
    "name": "太門（たいもん）",
    "area": "市街地",
    "place": "美崎町",
    "place_id": "ChIJT08km60KYDQRQxhp_10zfYI"
   },
   {
-   "rank": 33,
+   "rank": 31,
    "name": "お食事処ソムリエ 離島ターミナル店",
    "area": "市街地",
    "place": "美崎町",
    "place_id": "ChIJURS187IKYDQRSUDH76dQK6I"
   },
   {
-   "rank": 34,
+   "rank": 32,
    "name": "なかよし食堂",
    "area": "市街地",
    "place": "新栄町",
    "place_id": "ChIJJdkFoVR1YDQR6gnNEFhx5Ug"
   },
   {
-   "rank": 35,
+   "rank": 33,
    "name": "一休食堂",
    "area": "市街地",
    "place": "石垣",
    "place_id": "ChIJa82iFgngXzQRrzU1d8xvL9A"
   },
   {
-   "rank": 36,
+   "rank": 34,
    "name": "いちば食堂",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJFYem0K0KYDQRF_es68iWDbY"
   },
   {
-   "rank": 37,
+   "rank": 35,
    "name": "かーら家食堂",
    "area": "北部",
    "place": "伊原間",
    "place_id": "ChIJk_nmJVfuXzQRohsiN7jxlTI"
   },
   {
-   "rank": 38,
+   "rank": 36,
    "name": "石垣島 とけい台食堂",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJgR0_qwPgXzQRW48lfUR_ICY"
   },
   {
-   "rank": 39,
+   "rank": 37,
    "name": "マエザト食堂",
    "area": "白保",
    "place": "",
    "place_id": "ChIJZQjuxonhXzQRkxrRNs2HnBw"
   },
   {
-   "rank": 40,
+   "rank": 38,
+   "name": "お食事処 はるちゃん",
+   "area": "市街地",
+   "place": "新栄町",
+   "place_id": "ChIJH7SC3FJ1YDQRd1lFEhNsDsE"
+  },
+  {
+   "rank": 39,
    "name": "花花食堂",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJq0hhVacKYDQRGWi5qSIHNxY"
   },
   {
-   "rank": 41,
+   "rank": 40,
    "name": "ぐーしゅーあん（五升庵）",
    "area": "白保",
    "place": "",
    "place_id": "ChIJ2ZaFvyfiXzQR21mvEzpLXYc"
   },
   {
-   "rank": 42,
+   "rank": 41,
    "name": "みちくさ",
    "area": "大浜",
    "place": "",
    "place_id": "ChIJ8Wb2qyzgXzQRagM_nx0cWgA"
   },
   {
-   "rank": 43,
+   "rank": 42,
    "name": "大戸屋ごはん処 石垣島店",
    "area": "市街地",
    "place": "真栄里",
    "place_id": "ChIJSYq5-psKYDQRwVrVmPrVhm0"
   },
   {
-   "rank": 44,
+   "rank": 43,
    "name": "ふるさと食堂",
    "area": "市街地",
    "place": "真栄里",
    "place_id": "ChIJe5MTd5kKYDQR5-neat3cvtU"
   },
   {
-   "rank": 45,
+   "rank": 44,
    "name": "喫茶ゴードン",
    "area": "市街地",
    "place": "美崎町",
    "place_id": "ChIJQ6aWkK0KYDQRPjJPVSoQ9f4"
   },
   {
-   "rank": 46,
+   "rank": 45,
    "name": "ポーザーおばさんの食卓",
    "area": "米原・川平",
    "place": "川平",
