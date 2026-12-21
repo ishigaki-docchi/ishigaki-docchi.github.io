@@ -2,7 +2,7 @@
  "category": "yado",
  "label": "民宿・小さな宿",
  "min_reviews": 50,
- "asof": "2026-12-13",
+ "asof": "2026-12-21",
  "items": [
   {
    "rank": 1,
@@ -97,24 +97,24 @@
   },
   {
    "rank": 14,
+   "name": "HERO VILLA ocean suite",
+   "area": "大浜",
+   "place": "",
+   "place_id": "ChIJWT7HgtPhXzQRUP4q2V1TIyI"
+  },
+  {
+   "rank": 15,
    "name": "ゲストハウスイリワ-stay&coffee-",
    "area": "米原・川平",
    "place": "川平",
    "place_id": "ChIJt2SLrJbdXzQRoRsy6Xgs2jo"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "name": "ALOALO BEACH 川平",
    "area": "米原・川平",
    "place": "川平",
    "place_id": "ChIJdb6aiIrnXzQR_KegRvNaaGg"
-  },
-  {
-   "rank": 16,
-   "name": "Villa Fukugi",
-   "area": "白保",
-   "place": "",
-   "place_id": "ChIJOYWWnSDiXzQR_tpBaIF9K6k"
   },
   {
    "rank": 17,
@@ -125,24 +125,24 @@
   },
   {
    "rank": 18,
-   "name": "オリエンタルヴィラ美崎",
-   "area": "市街地",
-   "place": "美崎町",
-   "place_id": "ChIJwYTQm60KYDQRTXFUajRf7AI"
-  },
-  {
-   "rank": 19,
    "name": "はりはりはうす",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJL_GEmYPfXzQR8VK4KhkDH1w"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "name": "リゾートライフカビラ",
    "area": "米原・川平",
    "place": "川平",
    "place_id": "ChIJg2jgOpLdXzQRhdSKwabTePM"
+  },
+  {
+   "rank": 20,
+   "name": "オリエンタルヴィラ美崎",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJwYTQm60KYDQRTXFUajRf7AI"
   },
   {
    "rank": 21,
@@ -160,10 +160,10 @@
   },
   {
    "rank": 23,
-   "name": "Daily & Weekly Condominium BLUE OCEAN ISHIGAKI",
+   "name": "ゲストハウス おり姫",
    "area": "市街地",
-   "place": "真栄里",
-   "place_id": "ChIJPZ3QXrwKYDQR3PzuJyXTrxc"
+   "place": "",
+   "place_id": "ChIJAQAcdLEKYDQR2rsu8FRD0No"
   },
   {
    "rank": 24,
@@ -181,146 +181,139 @@
   },
   {
    "rank": 26,
+   "name": "Daily & Weekly Condominium BLUE OCEAN ISHIGAKI",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJPZ3QXrwKYDQR3PzuJyXTrxc"
+  },
+  {
+   "rank": 27,
    "name": "ゲストハウスちゅらククル石垣島",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJsQDbrqwKYDQRTAvysXOyrBE"
   },
   {
-   "rank": 27,
+   "rank": 28,
    "name": "名蔵ヴィレッジ",
    "area": "西部",
    "place": "名蔵",
    "place_id": "ChIJt5__LT7eXzQRqgFIpXch1f0"
   },
   {
-   "rank": 28,
-   "name": "Ishigaki-jima, 1mins to Kabira bay! Private house",
-   "area": "米原・川平",
-   "place": "川平",
-   "place_id": "ChIJcVE-7JLdXzQR-v2JkqA5ZUY"
-  },
-  {
    "rank": 29,
-   "name": "ゲストハウス おり姫",
-   "area": "市街地",
-   "place": "",
-   "place_id": "ChIJAQAcdLEKYDQR2rsu8FRD0No"
-  },
-  {
-   "rank": 30,
    "name": "Beach and Mountain",
    "area": "北部",
    "place": "野底",
    "place_id": "ChIJaalkGqvoXzQRUaOABH7Q1BY"
   },
   {
-   "rank": 31,
+   "rank": 30,
    "name": "石垣島 ゲストハウス オプンティア",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJlx0YzgkLYDQRRDvHPsOV5uk"
   },
   {
-   "rank": 32,
+   "rank": 31,
    "name": "Hostel Sunterrace Ishigaki",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJR4IgF7MLYDQRbO7SqvFgSGo"
   },
   {
-   "rank": 33,
+   "rank": 32,
    "name": "ユサンディ",
    "area": "米原・川平",
    "place": "桴海",
    "place_id": "ChIJ1wSFlQTnXzQRvNIS0ahFQKA"
   },
   {
-   "rank": 34,
+   "rank": 33,
    "name": "やいま日和",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJD1x1cK0KYDQR8YGVhM5VISs"
   },
   {
-   "rank": 35,
+   "rank": 34,
    "name": "ビーチヴィレッジ野底",
    "area": "北部",
    "place": "野底",
    "place_id": "ChIJDWzcYavoXzQRd6hMw9UBv9Q"
   },
   {
-   "rank": 36,
+   "rank": 35,
    "name": "民宿イラヨイ",
    "area": "白保",
    "place": "",
    "place_id": "ChIJsdBXFifiXzQRKd4QeWCSk8k"
   },
   {
-   "rank": 37,
+   "rank": 36,
    "name": "遊びBASE やまばれーハウス",
    "area": "米原・川平",
    "place": "川平",
    "place_id": "ChIJcwzZiULnXzQRjNFcuvDymCY"
   },
   {
-   "rank": 38,
+   "rank": 37,
    "name": "島宿月桃屋",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJ1Vu1hk11YDQRuvcfsYW2l6s"
   },
   {
-   "rank": 39,
+   "rank": 38,
    "name": "ゲストハウスゆんテラス",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJ5dfGq1wLYDQR0rxdvja67sc"
   },
   {
-   "rank": 40,
+   "rank": 39,
    "name": "民宿八重山荘",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJe_6D464KYDQRhos5JXJFGr0"
   },
   {
-   "rank": 41,
+   "rank": 40,
    "name": "Ishigaki Guesthouse HIVE",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJp1uhkFELYDQRshJpakumBnk"
   },
   {
-   "rank": 42,
+   "rank": 41,
    "name": "ゲストハウス 美ら宿 石垣島",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJgcUK2a0KYDQRwP747SvYNXM"
   },
   {
-   "rank": 43,
+   "rank": 42,
    "name": "素泊まり民宿おり姫の宿",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJOd-YTFN1YDQRuMuhNa9J04U"
   },
   {
-   "rank": 44,
+   "rank": 43,
    "name": "guest house Holoholo",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJ_yUINqwKYDQREsJIjI2Rycw"
   },
   {
-   "rank": 45,
+   "rank": 44,
    "name": "民宿楽天屋",
    "area": "市街地",
    "place": "",
    "place_id": "ChIJqyogLKwKYDQRUQ6uKMGxDuo"
   },
   {
-   "rank": 46,
+   "rank": 45,
    "name": "えみっくす石垣島",
    "area": "市街地",
    "place": "",
