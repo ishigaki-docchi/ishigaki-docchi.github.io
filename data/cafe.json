@@ -2,57 +2,252 @@
  "category": "cafe",
  "label": "カフェ",
  "min_reviews": 100,
- "asof": "2026-12-06",
+ "asof": "2026-12-21",
  "items": [
   {
+   "rank": 1,
+   "name": "giving tree home",
+   "area": "北部",
+   "place": "野底",
+   "place_id": "ChIJkZHjS8PvXzQR-bnscEOptMY"
+  },
+  {
+   "rank": 2,
+   "name": "和 居 津",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJ7aXMBawKYDQRWA7t6cZ_qeA"
+  },
+  {
+   "rank": 3,
+   "name": "あむりたの庭、そして音楽",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJtZFzy60KYDQRu7FDjxEc8aw"
+  },
+  {
+   "rank": 4,
+   "name": "Joo Chiat Café ジュー チャット カフェ",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJzWsU95LdXzQRnYqqTjllO8E"
+  },
+  {
+   "rank": 5,
    "name": "Cafe Lakshmi",
    "area": "市街地",
+   "place": "美崎町",
    "place_id": "ChIJcfiv6qsLYDQRMI8C-FPcveA"
   },
   {
-   "name": "STANDUCT",
+   "rank": 6,
+   "name": "STANDUCT / スタンダクト",
    "area": "市街地",
+   "place": "登野城",
    "place_id": "ChIJwS9qO0ELYDQR3cbkToeyc5w"
   },
   {
+   "rank": 7,
+   "name": "OHANABATAKE 石垣リゾート店",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJXxYgmDp1YDQRn-9ubRXRb7k"
+  },
+  {
+   "rank": 8,
+   "name": "玉取崎ゲートウェイ",
+   "area": "北部",
+   "place": "伊原間",
+   "place_id": "ChIJAWZhEwDvXzQRK-hcgwu4Omw"
+  },
+  {
+   "rank": 9,
    "name": "しらほいえカフェ",
    "area": "白保",
+   "place": "",
    "place_id": "ChIJo7xjRyfiXzQRy5EaaZ8U72w"
   },
   {
+   "rank": 10,
    "name": "KLATCH COFFEE",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJvbOfMAkLYDQRCekhOBuqpIo"
   },
   {
+   "rank": 11,
    "name": "NUTSTOWN COFFEE ROASTERS（ナッツタウン コーヒー）",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJIUuq3djhXzQRipFQH62mHJ8"
   },
   {
+   "rank": 12,
+   "name": "Sunny cafe",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJpTXnQvXfXzQRtCEwrOU7pvs"
+  },
+  {
+   "rank": 13,
    "name": "FUSHI COFFEE ROASTERS",
    "area": "市街地",
+   "place": "登野城",
    "place_id": "ChIJQSFnd2ALYDQRTMimVfYp0I4"
   },
   {
+   "rank": 14,
+   "name": "165Bakery -ばんやファーム-",
+   "area": "白保",
+   "place": "桃里",
+   "place_id": "ChIJWdMwjCrkXzQR7XeN61Ig4Cs"
+  },
+  {
+   "rank": 15,
    "name": "Hinata cafe Ishigaki",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJvxJD6IwLYDQRlcJfkJKcFow"
   },
   {
-   "name": "Ishigaki Market",
-   "area": "北部（伊原間・平久保）",
+   "rank": 16,
+   "name": "石垣島川平マエタケ農園",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJ-9zCBa0KYDQRmbRA3LpmJfw"
+  },
+  {
+   "rank": 17,
+   "name": "ハイタイドカフェ",
+   "area": "西部",
+   "place": "名蔵",
+   "place_id": "ChIJb4wCzCPeXzQRp4gx-By7VNA"
+  },
+  {
+   "rank": 18,
+   "name": "貴クラフ陶",
+   "area": "北部",
+   "place": "伊原間",
+   "place_id": "ChIJHawJYQjvXzQRCLbuLgejl1c"
+  },
+  {
+   "rank": 19,
+   "name": "石垣マーケット",
+   "area": "北部",
+   "place": "伊原間",
    "place_id": "ChIJqRvKq9LvXzQRa48qFSQVgqE"
   },
   {
-   "name": "Umibozu",
+   "rank": 20,
+   "name": "DINING CAFE 8DAY'S",
    "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJReYxnYULYDQR80AZmYrzRlI"
+  },
+  {
+   "rank": 21,
+   "name": "あーりおーるカフェ&ハウス",
+   "area": "北部",
+   "place": "野底",
+   "place_id": "ChIJbZTCGqvoXzQR_61AZkBpPHQ"
+  },
+  {
+   "rank": 22,
+   "name": "あんつく",
+   "area": "宮良",
+   "place": "",
+   "place_id": "ChIJG3QJcJzhXzQRuvzg6B9qK2s"
+  },
+  {
+   "rank": 23,
+   "name": "のばれ岬 観光農園 のばれカフェ",
+   "area": "白保",
+   "place": "桃里",
+   "place_id": "ChIJg9S7DzPkXzQRQbAHJrgPQcs"
+  },
+  {
+   "rank": 24,
+   "name": "coral tree cafe",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJUZoFz60KYDQRUkx12q_BbHg"
+  },
+  {
+   "rank": 25,
+   "name": "Ocean view Cafe PUCA PUCA",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJwYt9nr0KYDQRhVEumI8wJYA"
+  },
+  {
+   "rank": 26,
+   "name": "ぱぱや",
+   "area": "米原・川平",
+   "place": "桴海",
+   "place_id": "ChIJQ7PrHB3nXzQRHdduix5jK7s"
+  },
+  {
+   "rank": 27,
+   "name": "SAN DRIP GARAGE",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJERUAcTYLYDQRi4Jg54HS9f8"
+  },
+  {
+   "rank": 28,
+   "name": "海坊主",
+   "area": "市街地",
+   "place": "美崎町",
    "place_id": "ChIJWVxkhK0KYDQReuuLxAksDuo"
   },
   {
+   "rank": 29,
+   "name": "川平ファーム",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJw7s1-ujdXzQRQsnuVODA2Qk"
+  },
+  {
+   "rank": 30,
+   "name": "ISLAND GALLERY",
+   "area": "市街地",
+   "place": "大川",
+   "place_id": "ChIJ8R2IlK0KYDQRFNKKbFcwj6k"
+  },
+  {
+   "rank": 31,
+   "name": "FARM&CAFE 光楽園",
+   "area": "市街地",
+   "place": "平得",
+   "place_id": "ChIJk9moxOLgXzQRIqH3kshDoeU"
+  },
+  {
+   "rank": 32,
    "name": "BananaCafe",
    "area": "市街地",
+   "place": "大川",
    "place_id": "ChIJ53XRvq0KYDQRTDwr60pronE"
+  },
+  {
+   "rank": 33,
+   "name": "WILL KELI CAFE",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJz4jJEEwLYDQRzI7IuUIsnaE"
+  },
+  {
+   "rank": 34,
+   "name": "石垣島ココナッツテラス",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJT3dhYInfXzQR0IivlF2dz1U"
   }
- ]
+ ],
+ "pickup": {
+  "name": "ベイベール石垣",
+  "area": "北部",
+  "place": "伊原間",
+  "place_id": "ChIJkdOGUADvXzQRWd_11Zd18jo",
+  "rule": "口コミ50〜99件・★4.5以上から★最上位の1つ"
+ }
 }
