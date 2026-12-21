@@ -12,7 +12,8 @@
    "map": "地図", "pick": "注目の新顔", "pick_note": "ベスト10とは別枠。口コミ{lo}〜{hi}件・★4.5以上から★最上位の1つ",
    "none": "このエリアに対象店はありません", "err": "データを読み込めませんでした。時間をおいて再読み込みしてください。",
    "list_h": "石垣島 {label}", "list_cut": "口コミが多い順（Googleマップの口コミ{min}件以上・{n}か所）｜{date}時点",
-   "list_note": "順位ではなく口コミの多さの順です。体験の内容・料金・予約は各お店の最新情報をご確認ください。", "list_none": "この種類のお店はまだありません"},
+   "list_note": "順位ではなく口コミの多さの順です。体験の内容・料金・予約は各お店の最新情報をご確認ください。", "list_none": "この種類のお店はまだありません",
+   "list_note_hike": "順位ではなく口コミの多さの順です。道の状況（通行止め・ぬかるみ）、天候、暑さ、ハブに注意し、無理のない計画で歩いてください。エコロードは未舗装で、通ったゲートは必ず閉めてください。", "list_none_hike": "この種類の場所はまだありません"},
   "en": {"brand": "Ishigaki, Which One?", "h1": "Ishigaki Island<br>Food, Beaches,<br>Stays &amp; Experiences", "title": "Ishigaki Island Food, Beaches, Stays & Experiences | Ishigaki, Which One?",
    "asof": "{label} · as of {md} · updated weekly", "asof_list": "{label} · as of {md}", "asof_none": "Updated weekly for each category",
    "nav_cats": "Categories", "nav_areas": "Areas", "nav_types": "Types", "nav_lang": "Language",
@@ -21,7 +22,8 @@
    "map": "Map", "pick": "Rising Star", "pick_note": "Separate from the Top 10: the highest-rated place with {lo}–{hi} reviews and 4.5★ or more.",
    "none": "No places in this area yet.", "err": "Could not load the data. Please reload the page later.",
    "list_h": "Ishigaki {label}", "list_cut": "Sorted by number of reviews ({min}+ Google Maps reviews, {n} places) | as of {date}",
-   "list_note": "This is not a ranking: places are listed by how many reviews they have. Please check each place's latest information for activities, prices and booking.", "list_none": "No places of this type yet."},
+   "list_note": "This is not a ranking: places are listed by how many reviews they have. Please check each place's latest information for activities, prices and booking.", "list_none": "No places of this type yet.",
+   "list_note_hike": "This is not a ranking: places are listed by number of reviews. Check trail conditions (closures, mud), weather and heat, watch out for habu snakes, and plan within your limits. The Eco Road is unpaved; always close any gate you pass through.", "list_none_hike": "No places of this type yet."},
   "zh": {"brand": "石垣島，選哪個？", "h1": "石垣島<br>美食・海灘<br>住宿・體驗", "title": "石垣島 美食・海灘・住宿・體驗｜石垣島，選哪個？",
    "asof": "{label}・{md}資料・每週更新", "asof_list": "{label}・{md}資料", "asof_none": "各類別每週更新",
    "nav_cats": "類別", "nav_areas": "區域", "nav_types": "種類", "nav_lang": "語言",
@@ -30,7 +32,8 @@
    "map": "地圖", "pick": "新秀推薦", "pick_note": "與前10名分開評選：評論 {lo}～{hi} 則、評分4.5★以上的店家中評分最高的1家。",
    "none": "此區域暫無符合的店家", "err": "無法載入資料，請稍後重新整理頁面。",
    "list_h": "石垣島 {label}", "list_cut": "依評論數排序（Google 地圖評論 {min} 則以上・共{n}處）｜{date}資料",
-   "list_note": "這不是排名，而是依評論數多寡排列。體驗內容、費用與預約方式請以各店最新資訊為準。", "list_none": "此類型暫無店家"},
+   "list_note": "這不是排名，而是依評論數多寡排列。體驗內容、費用與預約方式請以各店最新資訊為準。", "list_none": "此類型暫無店家",
+   "list_note_hike": "這不是排名，而是依評論數多寡排列。請留意步道狀況（封閉・泥濘）、天候、炎熱及飯匙倩（毒蛇），量力而行。生態道路為未鋪裝路面，通過的柵門請務必關上。", "list_none_hike": "此類型尚無地點"},
   "ko": {"brand": "이시가키섬, 어디로?", "h1": "이시가키섬<br>맛집・해변<br>숙소・체험", "title": "이시가키섬 맛집・해변・숙소・체험 | 이시가키섬, 어디로?",
    "asof": "{label} · {md} 기준 · 매주 업데이트", "asof_list": "{label} · {md} 기준", "asof_none": "카테고리별로 매주 업데이트",
    "nav_cats": "카테고리", "nav_areas": "지역", "nav_types": "종류", "nav_lang": "언어",
@@ -39,7 +42,8 @@
    "map": "지도", "pick": "주목할 신예", "pick_note": "베스트 10과 별도: 리뷰 {lo}~{hi}개, 평점 4.5★ 이상인 곳 중 평점이 가장 높은 1곳.",
    "none": "이 지역에는 해당 장소가 없습니다.", "err": "데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.",
    "list_h": "이시가키 {label}", "list_cut": "리뷰 수 순 (구글 지도 리뷰 {min}개 이상・{n}곳) | {date} 기준",
-   "list_note": "순위가 아니라 리뷰 수가 많은 순서입니다. 체험 내용・요금・예약은 각 장소의 최신 정보를 확인해 주세요.", "list_none": "이 종류의 장소가 아직 없습니다."}
+   "list_note": "순위가 아니라 리뷰 수가 많은 순서입니다. 체험 내용・요금・예약은 각 장소의 최신 정보를 확인해 주세요.", "list_none": "이 종류의 장소가 아직 없습니다.",
+   "list_note_hike": "순위가 아니라 리뷰 수가 많은 순서입니다. 길 상태(통행금지・진흙), 날씨와 더위, 하부(독사)에 주의하고 무리 없는 계획으로 걸으세요. 에코로드는 비포장이며, 지나간 게이트는 반드시 닫아 주세요.", "list_none_hike": "이 종류의 장소가 아직 없습니다."}
  },
  "footer": {
   "ja": [
@@ -51,6 +55,7 @@
    "注目の新顔：ベスト10とは別枠。口コミが足切り件数の半分以上・足切り未満（例：100件の部門は50〜99件）で★4.5以上の店から、★が高い順（同じ評価なら口コミ数が多い順）で1店。部門ごとに選びます。",
    "そば以外の部門：1店は1部門のみ（Googleマップのジャンルで決める。表示ジャンルが「定食屋」「食堂」の店は「町中華・定食」）。そばが看板の食堂などは、そば部門と重複して載ることがあります。",
    "体験：ランキングではなく、種類ごとの一覧です。シーサー・陶芸、レジンアート、ガラスなどのものづくり体験や、動物とふれあえる施設・乗馬など、決まった場所で体験を受け付けている工房・教室・施設を、Googleマップの口コミが多い順（口コミ20件以上）に並べています。ツアー会社は対象外です。★評価は並び順に使いません。1つのお店が複数の種類に載ることがあります。体験の内容・料金・予約方法は各お店の最新情報をご確認ください。",
+   "ハイキング（番外編）：ランキングではなく、種類ごとの一覧です。登山道・遊歩道・エコロードなど、歩くこと自体が目的の場所を、Googleマップの口コミが多い順（口コミ20件以上）に並べています。車で着いてすぐ見られる展望台・岬や滝、鍾乳洞、ツアー会社は対象外です。★評価は並び順に使いません。",
    "出典：Googleマップ（{date}時点）をもとに独自集計。営業日・営業時間は来店前に各店の最新情報をご確認ください。",
    "※運営者と関係のある店舗がランキング・一覧に入っている場合があります（全店同一ルールで掲載）。"],
   "en": [
@@ -62,6 +67,7 @@
    "Rising Star: separate from the Top 10. Among places with at least half of the category's minimum reviews but fewer than the minimum (e.g. 50–99 reviews in a 100-review category) and a rating of 4.5★ or more, the highest-rated place (ties broken by number of reviews) is chosen for each category.",
    "Categories other than soba: each place appears in only one category, decided by its Google Maps genre (places listed as \"set-meal restaurant\" or \"diner\" are in \"Chinese & Set Meals\"). Diners whose signature dish is soba may appear in the soba category as well.",
    "Experiences: this is not a ranking but a list by type. Workshops, classes and facilities where you can join an activity on site (crafts such as shisa & pottery, resin art and glass, as well as animal encounters and horse riding) are listed by number of Google Maps reviews (20 or more). Tour companies are not included. Star ratings are not used for the order. One place may appear under several types. Please check each place's latest information for activities, prices and booking.",
+   "Hiking (Extra): not a ranking but a list by type. Places where walking is the point (mountain trails, forest paths and the Eco Road), listed by number of Google Maps reviews (20+). Viewpoints, capes and waterfalls you can see right after parking, caves and tour companies are not included. Star ratings are not used for the order.",
    "Source: our own compilation based on Google Maps (as of {date}). Please check each place's latest opening days and hours before visiting.",
    "* Places related to the site operator may appear in the rankings and lists (all places follow the same rules).",
    "Place names are shown in Japanese, as on Google Maps. Tap \"Map\" to see each place in your language on Google Maps. Translations are for reference; the Japanese version prevails."],
@@ -74,6 +80,7 @@
    "新秀推薦：與前10名分開評選。從評論數達門檻一半以上但未達門檻（例如門檻100則的類別為50～99則）、且評分4.5★以上的店家中，依評分高低（同分時評論數較多者優先）每個類別選出1家。",
    "八重山麵以外的類別：每家店只列入一個類別（依 Google 地圖的類型決定；顯示為「定食店」「食堂」的店家列入「中華料理・定食」）。以八重山麵為招牌的食堂等，也可能同時出現在八重山麵類別。",
    "體驗：這不是排名，而是依種類整理的清單。可在固定地點參加體驗的工房、教室與設施（包括風獅爺・陶藝、樹脂藝術、玻璃等手作體驗，以及動物互動、騎馬），依 Google 地圖評論數由多至少排列（評論20則以上）。不含旅行社・導覽團業者。排列順序不使用評分。同一家店可能出現在多個種類。體驗內容、費用與預約方式請以各店最新資訊為準。",
+   "健行（番外篇）：這不是排名，而是依類型整理的清單。收錄以步行本身為目的的地點，如登山步道、森林步道、生態道路，依 Google 地圖評論數多寡排列（20則以上）。停車後即可看到的展望台・海岬・瀑布、鐘乳石洞及旅行社不在收錄範圍。排列順序不採用評分。",
    "資料來源：依據 Google 地圖（{date}資料）自行整理。營業日與營業時間請於前往前確認各店最新資訊。",
    "※排名或清單中可能包含與本站經營者有關的店家（所有店家皆依相同規則刊登）。",
    "店名以 Google 地圖上的日文名稱顯示。點選「地圖」即可在 Google 地圖以您的語言查看各店資訊。翻譯僅供參考，內容以日文版為準。"],
@@ -86,6 +93,7 @@
    "주목할 신예: 베스트 10과 별도입니다. 리뷰 수가 기준의 절반 이상・기준 미만(예: 기준이 100개인 카테고리는 50~99개)이고 평점 4.5★ 이상인 곳 중에서, 평점이 높은 순(같으면 리뷰 수가 많은 순)으로 카테고리마다 1곳을 고릅니다.",
    "소바 이외의 카테고리: 한 가게는 한 카테고리에만 들어갑니다 (구글 지도의 장르로 결정. '정식집'・'식당'으로 표시된 가게는 '중화요리・정식'). 소바가 대표 메뉴인 식당 등은 소바 카테고리에도 함께 실릴 수 있습니다.",
    "체험: 순위가 아니라 종류별 목록입니다. 시사・도예, 레진 아트, 유리공예 등의 만들기 체험과 동물 체험・승마 등, 정해진 장소에서 체험할 수 있는 공방・교실・시설을 구글 지도 리뷰가 많은 순(리뷰 20개 이상)으로 나열했습니다. 투어 회사는 제외합니다. 평점은 순서에 사용하지 않습니다. 한 곳이 여러 종류에 실릴 수 있습니다. 체험 내용・요금・예약 방법은 각 장소의 최신 정보를 확인해 주세요.",
+   "하이킹(번외편): 순위가 아니라 종류별 목록입니다. 등산로・산책로・에코로드처럼 걷는 것 자체가 목적인 장소를 구글 지도 리뷰가 많은 순서(20개 이상)로 나열했습니다. 주차 후 바로 볼 수 있는 전망대・곶・폭포, 종유동, 투어 회사는 제외합니다. 평점은 순서에 사용하지 않습니다.",
    "출처: 구글 지도({date} 기준)를 바탕으로 자체 집계. 영업일・영업시간은 방문 전에 각 가게의 최신 정보를 확인해 주세요.",
    "※ 운영자와 관련된 가게가 순위나 목록에 포함될 수 있습니다 (모든 가게에 같은 규칙 적용).",
    "가게 이름은 구글 지도의 일본어 이름 그대로 표시합니다. '지도'를 누르면 구글 지도에서 각 장소를 원하는 언어로 볼 수 있습니다. 번역은 참고용이며 일본어판이 기준입니다."]
@@ -100,7 +108,8 @@
   "beach": {"en": "Beaches", "zh": "海灘", "ko": "해변"},
   "hotel": {"en": "Hotels & Resorts", "zh": "飯店・度假村", "ko": "호텔・리조트"},
   "yado": {"en": "Guesthouses & Small Inns", "zh": "民宿・小旅館", "ko": "민박・작은 숙소"},
-  "taiken": {"en": "Experiences", "zh": "體驗", "ko": "체험"}
+  "taiken": {"en": "Experiences", "zh": "體驗", "ko": "체험"},
+  "hike": {"en": "Hiking (Extra)", "zh": "健行（番外篇）", "ko": "하이킹(번외편)"}
  },
  "areas": {
   "市街地": {"en": "Downtown", "zh": "市區", "ko": "시내"},
@@ -141,7 +150,8 @@
   "吉原": {"en": "Yoshihara", "zh": "吉原", "ko": "요시하라"},
   "富野": {"en": "Tomino", "zh": "富野", "ko": "도미노"},
   "八島町": {"en": "Yashima-cho", "zh": "八島町", "ko": "야시마초"},
-  "真栄里・大浜": {"en": "Maezato & Ohama", "zh": "真榮里・大濱", "ko": "마에자토・오하마"}
+  "真栄里・大浜": {"en": "Maezato & Ohama", "zh": "真榮里・大濱", "ko": "마에자토・오하마"},
+  "高那": {"en": "Takana", "zh": "高那", "ko": "다카나"}
  },
  "types": {
   "シーサー・陶芸": {"en": "Shisa & Pottery", "zh": "風獅爺・陶藝", "ko": "시사・도예"},
@@ -153,6 +163,9 @@
   "三線": {"en": "Sanshin (Okinawan lute)", "zh": "三線（沖繩三弦）", "ko": "산신(오키나와 현악기)"},
   "いろいろ作れる": {"en": "Various Crafts", "zh": "多種手作", "ko": "다양한 만들기"},
   "動物とふれあう": {"en": "Meet Animals", "zh": "動物互動", "ko": "동물 체험"},
-  "乗馬": {"en": "Horse Riding", "zh": "騎馬", "ko": "승마"}
+  "乗馬": {"en": "Horse Riding", "zh": "騎馬", "ko": "승마"},
+  "山・展望": {"en": "Mountains & Views", "zh": "登山・展望", "ko": "산・전망"},
+  "森・遊歩道": {"en": "Forest Trails", "zh": "森林步道", "ko": "숲 산책로"},
+  "エコロード": {"en": "Eco Road (unpaved)", "zh": "生態道路（未鋪裝）", "ko": "에코로드(비포장)"}
  }
 }

@@ -33,6 +33,7 @@ Instagramの週次投稿が成功した週だけ、同じ内容で更新しま�
 
 ## 体験（種類別一覧）
 - `data/taiken.json` は `"mode": "list"` の部門。ランキングではなく、種類（`types`）ごとに口コミが多い順で並べる。足切り20件。更新は `tools/update_list.py`（手順は `tools/WEEKLY.md` の末尾）。
+- `data/hike.json`（ハイキング・番外編）も同じ形式の一覧。足切り20件、5か所未満なら更新しない（`min_items`）。対象・除外の決まりは `tools/WEEKLY.md` の末尾。注意書きは `data/i18n.json` の `ui.*.list_note_hike`。
 
 ## 多言語表示（日本語・English・繁體中文・한국어）
 - 画面上部で切り替え。`?lang=en` / `?lang=zh` / `?lang=ko` で直接開ける。初回は端末の言語設定に合わせ、選んだ言語はブラウザに覚える。

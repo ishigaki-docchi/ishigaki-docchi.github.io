@@ -30,10 +30,11 @@ for r in rows:
         sys.exit(f"種類が data/{cat}.json の types にありません: {r['name']} {bad or '（なし）'}")
 min_rev = int(cur["min_reviews"])
 listed = sorted([r for r in rows if r["reviews"] >= min_rev], key=lambda r: -r["reviews"])
-if len(listed) < 10:
-    sys.exit(f"対象が10に満たないため更新しません（{len(listed)}）")
+min_items = int(cur.get("min_items", 10))  # 番外編など小さな一覧は data/<部門>.json の min_items で下限を決める
+if len(listed) < min_items:
+    sys.exit(f"対象が{min_items}に満たないため更新しません（{len(listed)}）")
 
-out = {k: cur[k] for k in ("category", "label", "mode", "min_reviews", "types")}
+out = {k: cur[k] for k in ("category", "label", "mode", "min_reviews", "min_items", "types") if k in cur}
 out["asof"] = asof
 out["items"] = [{"order": i + 1, "name": r["name"], "area": r["area"], "place": r.get("place", ""),
                  "types": [t for t in types if t in r["types"]], "place_id": r.get("place_id", "")}
