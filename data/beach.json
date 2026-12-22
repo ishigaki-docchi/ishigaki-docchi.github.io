@@ -2,6 +2,112 @@
  "category": "beach",
  "label": "ビーチ",
  "min_reviews": 50,
- "asof": "",
- "items": []
+ "asof": "2026-12-22",
+ "items": [
+  {
+   "rank": 1,
+   "name": "平久保ビーチ",
+   "area": "北部",
+   "place": "平久保",
+   "place_id": "ChIJV52Bp5HtXzQRb5ThtwEJwMU"
+  },
+  {
+   "rank": 2,
+   "name": "米原ビーチ",
+   "area": "米原・川平",
+   "place": "桴海",
+   "place_id": "ChIJEfdRTQXnXzQRwWgakTbPGL0"
+  },
+  {
+   "rank": 3,
+   "name": "タバガー",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJ_fXPXhndXzQRH7RxO8hTkuE"
+  },
+  {
+   "rank": 4,
+   "name": "吉原海岸",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJhSqIVZ7nXzQRGGGbdm6OoLI"
+  },
+  {
+   "rank": 5,
+   "name": "平離島ビーチ",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJZZrprqndXzQRo_pjzRGdgCE"
+  },
+  {
+   "rank": 6,
+   "name": "底地ビーチ",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJ46MRaLndXzQRlsxKF2iiwB8"
+  },
+  {
+   "rank": 7,
+   "name": "明石ビーチ",
+   "area": "北部",
+   "place": "明石",
+   "place_id": "ChIJha5vBELuXzQROWzE1pxDWHU"
+  },
+  {
+   "rank": 8,
+   "name": "崎枝浜",
+   "area": "西部",
+   "place": "崎枝",
+   "place_id": "ChIJGd_wNiDcXzQRPziVpsQXzqo"
+  },
+  {
+   "rank": 9,
+   "name": "平野ビーチ",
+   "area": "北部",
+   "place": "平久保",
+   "place_id": "ChIJWdVzMNHtXzQR3SjnfSZz0J4"
+  },
+  {
+   "rank": 10,
+   "name": "大崎ビーチ（タチイ浜）",
+   "area": "西部",
+   "place": "崎枝",
+   "place_id": "ChIJ3WpjvOTfXzQRK2zkU8sVfNY"
+  },
+  {
+   "rank": 11,
+   "name": "白保海岸",
+   "area": "白保",
+   "place": "",
+   "place_id": "ChIJZwQp-CbiXzQRuBFaT41gzTc"
+  },
+  {
+   "rank": 12,
+   "name": "山原海岸（クリスタルビーチ）",
+   "area": "米原・川平",
+   "place": "川平",
+   "place_id": "ChIJKYRcvWrnXzQRx0u_c4nKqmU"
+  },
+  {
+   "rank": 13,
+   "name": "多田浜海岸",
+   "area": "市街地",
+   "place": "真栄里",
+   "place_id": "ChIJNz_gg5AKYDQRfVzWKlOxknw"
+  },
+  {
+   "rank": 14,
+   "name": "大浜海岸",
+   "area": "大浜",
+   "place": "",
+   "place_id": "ChIJw9iiptPhXzQRjUvK0ZBrTLw"
+  },
+  {
+   "rank": 15,
+   "name": "南ぬ浜町人工ビーチ",
+   "area": "市街地",
+   "place": "南ぬ浜町",
+   "place_id": "ChIJjwRugUl1YDQReG8Aw2Z0l5g"
+  }
+ ]
 }
