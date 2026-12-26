@@ -2,7 +2,7 @@
  "category": "hotel",
  "label": "ホテル・リゾート",
  "min_reviews": 100,
- "asof": "2026-12-20",
+ "asof": "2026-12-26",
  "items": [
   {
    "rank": 1,
@@ -223,38 +223,38 @@
   },
   {
    "rank": 32,
-   "name": "グランビュー石垣新川",
-   "area": "市街地",
-   "place": "新川",
-   "place_id": "ChIJkS359nF1YDQRO2GfGw6BFe0"
-  },
-  {
-   "rank": 33,
    "name": "南の美ら花ホテルミヤヒラ",
    "area": "市街地",
    "place": "美崎町",
    "place_id": "ChIJtbr1g7IKYDQRB2ECCSWCd6E"
   },
   {
-   "rank": 34,
+   "rank": 33,
    "name": "The BREAKFAST HOTEL MARCHE石垣島",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJE7xeAWILYDQRykXieSvFK1w"
   },
   {
-   "rank": 35,
+   "rank": 34,
    "name": "ホテルリゾートイン石垣島",
    "area": "市街地",
    "place": "真栄里",
    "place_id": "ChIJfb2fQpwKYDQR4gOFdrR0DIg"
   },
   {
-   "rank": 36,
+   "rank": 35,
    "name": "ネストホテル石垣マエサトビーチ",
    "area": "市街地",
    "place": "真栄里",
    "place_id": "ChIJR1ISppwKYDQRMeTdiLobxtw"
+  },
+  {
+   "rank": 36,
+   "name": "グランビュー石垣新川",
+   "area": "市街地",
+   "place": "新川",
+   "place_id": "ChIJkS359nF1YDQRO2GfGw6BFe0"
   },
   {
    "rank": 37,
@@ -321,41 +321,48 @@
   },
   {
    "rank": 46,
+   "name": "スーパーホテル石垣島",
+   "area": "市街地",
+   "place": "石垣",
+   "place_id": "ChIJj5U-OKwKYDQRTLItW0izpwk"
+  },
+  {
+   "rank": 47,
    "name": "ホテルハッピーホリデー石垣島",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJS1fL-7EKYDQRH0DKaGrKED0"
   },
   {
-   "rank": 47,
+   "rank": 48,
    "name": "Mr.KINJO GRAND CATS",
    "area": "市街地",
    "place": "浜崎町",
    "place_id": "ChIJwbfFC-B1YDQRoXqzQScWqzM"
   },
   {
-   "rank": 48,
+   "rank": 49,
    "name": "アパホテル〈石垣島〉",
    "area": "市街地",
    "place": "八島町",
    "place_id": "ChIJTZ-TgrEKYDQRgBBCw41NpQQ"
   },
   {
-   "rank": 49,
+   "rank": 50,
    "name": "ホテルロイヤルマリンパレス石垣島",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJyV5s3fXfXzQRVLZJikrZ6-o"
   },
   {
-   "rank": 50,
+   "rank": 51,
    "name": "ホテルピースアイランド石垣イン八島",
    "area": "市街地",
    "place": "八島町",
    "place_id": "ChIJ2Q3rm7EKYDQR6C41RswwPfE"
   },
   {
-   "rank": 51,
+   "rank": 52,
    "name": "ベストイン石垣島",
    "area": "市街地",
    "place": "真栄里",
