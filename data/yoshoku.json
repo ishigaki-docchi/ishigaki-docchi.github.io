@@ -2,7 +2,7 @@
  "category": "yoshoku",
  "label": "イタリアン・ビストロ・フレンチ",
  "min_reviews": 50,
- "asof": "2026-12-19",
+ "asof": "2026-12-26",
  "items": [
   {
    "rank": 1,
@@ -125,24 +125,24 @@
   },
   {
    "rank": 18,
-   "name": "島イタリアン クオーレ",
-   "area": "市街地",
-   "place": "美崎町",
-   "place_id": "ChIJlR7uZNgLYDQRvGVKn_7KRrg"
-  },
-  {
-   "rank": 19,
    "name": "il pozzo",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJAQAsS6wKYDQRUuhbVOD2tAg"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "name": "無言花",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJIatsTKt1YDQRvnF4cJwmXaY"
+  },
+  {
+   "rank": 20,
+   "name": "島イタリアン クオーレ",
+   "area": "市街地",
+   "place": "美崎町",
+   "place_id": "ChIJlR7uZNgLYDQRvGVKn_7KRrg"
   },
   {
    "rank": 21,
@@ -153,55 +153,41 @@
   },
   {
    "rank": 22,
-   "name": "マエリスタ",
-   "area": "市街地",
-   "place": "真栄里",
-   "place_id": "ChIJ51xXiYIKYDQRD7UhksdnCEU"
-  },
-  {
-   "rank": 23,
    "name": "ガロパン",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJMetIfI7gXzQRIYt0MYruUsQ"
   },
   {
-   "rank": 24,
-   "name": "730 COURT",
-   "area": "市街地",
-   "place": "大川",
-   "place_id": "ChIJX4Nt8a0KYDQRJVUbY9v3bIs"
-  },
-  {
-   "rank": 25,
+   "rank": 23,
    "name": "ピザーラ 石垣店",
    "area": "市街地",
    "place": "石垣",
    "place_id": "ChIJSeiB2AHgXzQRAyvhzuwW9Eo"
   },
   {
-   "rank": 26,
+   "rank": 24,
    "name": "AZZURRA",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJ_6Wl2DwLYDQRoYyODmkO3ek"
   },
   {
-   "rank": 27,
+   "rank": 25,
    "name": "ガロピーヌ・エ・ガロパン",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJn8LDc7cLYDQRM5ki2jjWths"
   },
   {
-   "rank": 28,
+   "rank": 26,
    "name": "キジムナーの台所",
    "area": "市街地",
    "place": "大川",
    "place_id": "ChIJZSlwzq0KYDQRzbTHYt0X9Lk"
   },
   {
-   "rank": 29,
+   "rank": 27,
    "name": "ドミノ・ピザ 石垣店",
    "area": "市街地",
    "place": "真栄里",
