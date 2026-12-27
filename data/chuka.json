@@ -2,7 +2,7 @@
  "category": "chuka",
  "label": "町中華・定食",
  "min_reviews": 100,
- "asof": "2026-12-20",
+ "asof": "2026-12-27",
  "items": [
   {
    "rank": 1,
@@ -111,66 +111,66 @@
   },
   {
    "rank": 16,
+   "name": "知花食堂",
+   "area": "米原・川平",
+   "place": "桴海",
+   "place_id": "ChIJ-9zCBa0KYDQR9_U29woLhbo"
+  },
+  {
+   "rank": 17,
    "name": "くわっちー食堂 春",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJI2ZKH4LfXzQR56cSRdtOIdA"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "米原食堂 Kitchen Yonehara",
    "area": "米原・川平",
    "place": "桴海",
    "place_id": "ChIJEe4C5nbnXzQRQJxGLsZbsgU"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "あらかわ食堂",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJh8y6RlZ1YDQRil83IP9oa7E"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "かぶさ食堂",
    "area": "市街地",
    "place": "新川",
    "place_id": "ChIJbX8JF6UKYDQRb0V_oqPtW64"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "キミ食堂",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJ51_XeqYKYDQRM8oWGoH9n8o"
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "あさからひるごはん",
    "area": "市街地",
    "place": "新栄町",
    "place_id": "ChIJJzLCo7J1YDQRR34wA1b3CCo"
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "茶屋レストラン・ガーラ",
    "area": "市街地",
    "place": "八島町",
    "place_id": "ChIJnXuxubMKYDQReKHw3VjqVcQ"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "がや家",
    "area": "宮良",
    "place": "",
    "place_id": "ChIJJSHx45XhXzQRrKAwiUeFW00"
-  },
-  {
-   "rank": 24,
-   "name": "知花食堂",
-   "area": "米原・川平",
-   "place": "桴海",
-   "place_id": "ChIJ-9zCBa0KYDQR9_U29woLhbo"
   },
   {
    "rank": 25,
