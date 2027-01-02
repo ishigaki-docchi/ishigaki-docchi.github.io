@@ -2,7 +2,7 @@
  "category": "hotel",
  "label": "ホテル・リゾート",
  "min_reviews": 100,
- "asof": "2026-12-26",
+ "asof": "2027-01-02",
  "items": [
   {
    "rank": 1,
@@ -321,24 +321,24 @@
   },
   {
    "rank": 46,
+   "name": "Mr.KINJO GRAND CATS",
+   "area": "市街地",
+   "place": "浜崎町",
+   "place_id": "ChIJwbfFC-B1YDQRoXqzQScWqzM"
+  },
+  {
+   "rank": 47,
    "name": "スーパーホテル石垣島",
    "area": "市街地",
    "place": "石垣",
    "place_id": "ChIJj5U-OKwKYDQRTLItW0izpwk"
   },
   {
-   "rank": 47,
+   "rank": 48,
    "name": "ホテルハッピーホリデー石垣島",
    "area": "市街地",
    "place": "登野城",
    "place_id": "ChIJS1fL-7EKYDQRH0DKaGrKED0"
-  },
-  {
-   "rank": 48,
-   "name": "Mr.KINJO GRAND CATS",
-   "area": "市街地",
-   "place": "浜崎町",
-   "place_id": "ChIJwbfFC-B1YDQRoXqzQScWqzM"
   },
   {
    "rank": 49,
